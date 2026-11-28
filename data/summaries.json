@@ -7772,20 +7772,46 @@
   },
   {
     "date": "2026-11-28",
-    "generatedAt": "2026-11-28T17:36:22.128Z",
+    "generatedAt": "2026-11-28T23:43:21.116Z",
     "articles": [
       {
-        "id": "top-6ab3b40e",
-        "title": "Argentina's bid to stop Falklands oil drilling rejected",
-        "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+        "id": "top-e09b7cc9",
+        "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+        "summary": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.",
         "bullets": [
-          "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to..."
+          "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-11-28T17:11:37.000Z"
+        "publishedAt": "2026-11-28T21:22:56.000Z"
+      },
+      {
+        "id": "top-5729fa51",
+        "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+        "summary": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
+        "bullets": [
+          "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-11-28T21:06:28.000Z"
+      },
+      {
+        "id": "top-36d9fd9e",
+        "title": "'No present quite like a book,' says Queen Camilla in open letter to nation",
+        "summary": "The Queen shares an open letter warning that children are \"missing out on the joy and magic\" of reading.",
+        "bullets": [
+          "The Queen shares an open letter warning that children are \"missing out on the joy and magic\" of reading."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-11-28T22:03:14.000Z"
       },
       {
         "id": "top-be765304",
@@ -7801,43 +7827,17 @@
         "publishedAt": "2026-11-28T16:18:15.000Z"
       },
       {
-        "id": "top-e0919431",
-        "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-        "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+        "id": "top-6ab3b40e",
+        "title": "Argentina's bid to stop Falklands oil drilling rejected",
+        "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
         "bullets": [
-          "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days."
+          "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to..."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-11-28T16:53:20.000Z"
-      },
-      {
-        "id": "top-b2240155",
-        "title": "Swinney insists Scotland's NHS is safe despite hospital scandal",
-        "summary": "The first minister urged people to attend medical appointments after a leaked report highlighted avoidable deaths at NHS Grampian.",
-        "bullets": [
-          "The first minister urged people to attend medical appointments after a leaked report highlighted avoidable deaths at NHS Grampian."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-28T14:43:12.000Z"
-      },
-      {
-        "id": "top-bd21b1a0",
-        "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-        "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-        "bullets": [
-          "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-28T10:34:58.000Z"
+        "publishedAt": "2026-11-28T18:01:05.000Z"
       },
       {
         "id": "tech-4b068698",
@@ -7905,6 +7905,32 @@
         "publishedAt": "2026-11-27T08:00:53.000Z"
       },
       {
+        "id": "ai-84da8c26",
+        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+        "bullets": [
+          "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-11-28T20:45:00.000Z"
+      },
+      {
+        "id": "ai-80b80483",
+        "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+        "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+        "bullets": [
+          "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-11-28T17:46:47.000Z"
+      },
+      {
         "id": "ai-5a75b579",
         "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
         "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
@@ -7945,32 +7971,6 @@
         "publishedAt": "2026-11-26T16:00:00.000Z"
       },
       {
-        "id": "ai-43f8383f",
-        "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-        "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-        "bullets": [
-          "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T22:44:32.000Z"
-      },
-      {
-        "id": "ai-8b455206",
-        "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-        "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-        "bullets": [
-          "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T20:03:27.000Z"
-      },
-      {
         "id": "world-6ab3b40e",
         "title": "Argentina's bid to stop Falklands oil drilling rejected",
         "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
@@ -7981,7 +7981,7 @@
         "sourceUrl": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-11-28T17:11:37.000Z"
+        "publishedAt": "2026-11-28T18:01:05.000Z"
       },
       {
         "id": "world-e0919431",
