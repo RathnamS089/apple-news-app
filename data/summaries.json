@@ -1,273 +1,5 @@
 [
   {
-    "date": "2026-10-31",
-    "generatedAt": "2026-10-31T19:20:20.223Z",
-    "articles": [
-      {
-        "id": "top-339ae7ef",
-        "title": "Ukrainian evacuees reunite with family after years trapped in Russia-occupied city",
-        "summary": "Oleshky residents had been without food, water and electricity, with many resorting to cooking garden weeds to survive.",
-        "bullets": [
-          "Oleshky residents had been without food, water and electricity, with many resorting to cooking garden weeds to survive."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqx2818elrnzo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-10-31T17:53:35.000Z"
-      },
-      {
-        "id": "top-3fd62aa9",
-        "title": "Emotional reunions with loved ones for Oleshky evacuees",
-        "summary": "The BBC's Dan Johnson travelled to the northern Ukrainian border with Belarus after evacuated Oleshky residents arrived in buses and ambulances following a temporary ceasefire.",
-        "bullets": [
-          "The BBC's Dan Johnson travelled to the northern Ukrainian border with Belarus after evacuated Oleshky residents arrived in buses and ambulances..."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cmy83w0jwznpo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-10-31T16:55:47.000Z"
-      },
-      {
-        "id": "top-f0ad8dd1",
-        "title": "Healey risks breaking minimum wage promise for younger workers",
-        "summary": "The Chancellor has suggested that younger workers might not receive the same minimum wage as others before the next election.",
-        "bullets": [
-          "The Chancellor has suggested that younger workers might not receive the same minimum wage as others before the next election."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cv369266644lo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-10-31T17:26:29.000Z"
-      },
-      {
-        "id": "top-e4899a1d",
-        "title": "'It's been killing me!' Celebrity Traitors winners relieved the secret is out",
-        "summary": "The second series of the hit show reached its finale on Friday, attracting a whopping 11.2 million live viewers.",
-        "bullets": [
-          "The second series of the hit show reached its finale on Friday, attracting a whopping 11.2 million live viewers."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4g18l8l4wgo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-10-31T16:49:18.000Z"
-      },
-      {
-        "id": "top-db2cd644",
-        "title": "Crypto firm Binance covers 90% of losses after $6.3bn hack",
-        "summary": "Two analytics firms say they have robust intelligence pointing to a North Korean state-backed group as the likely culprit.",
-        "bullets": [
-          "Two analytics firms say they have robust intelligence pointing to a North Korean state-backed group as the likely culprit."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckpdg3ql4169o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-10-31T16:32:08.000Z"
-      },
-      {
-        "id": "tech-effa2d4d",
-        "title": "Seabirds racing home over the ocean can get jet-lagged",
-        "summary": "A long flight home from feeding grounds messes with birds' internal clocks.",
-        "bullets": [
-          "A long flight home from feeding grounds messes with birds' internal clocks."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/science/2026/10/seabirds-racing-home-over-the-ocean-can-get-jet-lagged/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-10-31T11:15:26.000Z"
-      },
-      {
-        "id": "tech-856c70c6",
-        "title": "The FDA wants to pull its approval of a drug. It’s not so easy.",
-        "summary": "The regulator says Tavneos was approved on the basis of manipulated study data. Should patients still have access to it?",
-        "bullets": [
-          "The regulator says Tavneos was approved on the basis of manipulated study data.",
-          "Should patients still have access to it?"
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/science/2026/10/the-fda-wants-to-pull-its-approval-of-a-drug-its-not-so-easy/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-10-31T11:02:34.000Z"
-      },
-      {
-        "id": "tech-01e28768",
-        "title": "Once again, NASA is asking for ideas to rescue Hubble from certain death",
-        "summary": "The space agency solicited ideas for reboosting Hubble four years ago, but they didn't go anywhere.",
-        "bullets": [
-          "The space agency solicited ideas for reboosting Hubble four years ago, but they didn't go anywhere."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/space/2026/10/think-you-can-save-the-hubble-space-telescope-nasa-wants-to-know/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-10-31T00:07:22.000Z"
-      },
-      {
-        "id": "tech-e3e2e2f9",
-        "title": "Flesh-eating screwworms spread to third state and are attacking pets",
-        "summary": "USDA has identified 74 animal cases in US since parasitic flies invaded in June.",
-        "bullets": [
-          "USDA has identified 74 animal cases in US since parasitic flies invaded in June."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/health/2026/10/flesh-eating-screwworms-are-feasting-on-pets-4-dogs-and-cat-attacked-this-week/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-10-30T22:36:41.000Z"
-      },
-      {
-        "id": "tech-50537cf5",
-        "title": "Oh captain, our captain: Ars staff remembers Patrick Stewart",
-        "summary": "\"For huge numbers of people, I will always be Jean-Luc Picard. ... We created an admirable individual.\"",
-        "bullets": [
-          "\"For huge numbers of people, I will always be Jean-Luc Picard.",
-          "We created an admirable individual.\""
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/culture/2026/10/oh-captain-our-captain-ars-staff-remembers-patrick-stewart/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-10-30T22:21:05.000Z"
-      },
-      {
-        "id": "ai-45229ca6",
-        "title": "OpenAI reportedly lowers funding target for new round",
-        "summary": "OpenAI’s latest funding round doesn't seem to be living up to expectations.",
-        "bullets": [
-          "OpenAI’s latest funding round doesn't seem to be living up to expectations."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-10-31T16:12:55.000Z"
-      },
-      {
-        "id": "ai-3a2d1c0c",
-        "title": "Nvidia weighs playing the cosigner for Nscale’s AI data center in West Virginia",
-        "summary": "When investors get nervous about AI spending, it helps to have the chipmaker that sells the chips offer to cosign the loan.",
-        "bullets": [
-          "When investors get nervous about AI spending, it helps to have the chipmaker that sells the chips offer to cosign the loan."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-10-31T01:20:05.000Z"
-      },
-      {
-        "id": "ai-518611ce",
-        "title": "Ollie, a privacy-focused AI assistant, is shutting down",
-        "summary": "As an increasing number of AI assistants flood the market, the founder of Ollie, an assistant that respected its users' privacy, says it will be shutting down in a week.",
-        "bullets": [
-          "As an increasing number of AI assistants flood the market, the founder of Ollie, an assistant that respected its users' privacy, says it will be..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/10/30/ollie-a-privacy-focused-ai-assistant-is-shutting-down/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-10-30T22:56:13.000Z"
-      },
-      {
-        "id": "ai-4b92c717",
-        "title": "Intel’s stock crashes, knocking $12B from government’s stake",
-        "summary": "Intel is being hurt by PC sales as the AI industry gobbles memory and other components causing PC prices to rise.",
-        "bullets": [
-          "Intel is being hurt by PC sales as the AI industry gobbles memory and other components causing PC prices to rise."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/10/30/intels-stock-crashes-knocking-12b-from-governments-stake/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-10-30T21:54:34.000Z"
-      },
-      {
-        "id": "ai-db99b9da",
-        "title": "Anthropic expected to receive high ‘junk’ rating from credit agencies following IPO, FT report says",
-        "summary": "Blackstone's forecast is just a prediction, but naturally, a high junk rating would make it more difficult and costlier for Anthropic to raise the money to keep funding its massive spending that has undergirded its business.",
-        "bullets": [
-          "Blackstone's forecast is just a prediction, but naturally, a high junk rating would make it more difficult and costlier for Anthropic to raise the money to keep funding its massive spending that has undergirded its business."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/10/30/anthropic-expected-to-receive-high-junk-rating-from-credit-agencies-following-ipo-report-says/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-10-30T21:52:03.000Z"
-      },
-      {
-        "id": "world-339ae7ef",
-        "title": "Ukrainian evacuees reunite with family after years trapped in Russia-occupied city",
-        "summary": "Oleshky residents had been without food, water and electricity, with many resorting to cooking garden weeds to survive.",
-        "bullets": [
-          "Oleshky residents had been without food, water and electricity, with many resorting to cooking garden weeds to survive."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqx2818elrnzo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-10-31T17:53:35.000Z"
-      },
-      {
-        "id": "world-db2cd644",
-        "title": "Crypto firm Binance covers 90% of losses after $6.3bn hack",
-        "summary": "Two analytics firms say they have robust intelligence pointing to a North Korean state-backed group as the likely culprit.",
-        "bullets": [
-          "Two analytics firms say they have robust intelligence pointing to a North Korean state-backed group as the likely culprit."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckpdg3ql4169o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-10-31T16:32:08.000Z"
-      },
-      {
-        "id": "world-56c51663",
-        "title": "More than 5,000 die from Ebola in DR Congo's deadliest outbreak",
-        "summary": "Government data shows that more than 10,000 people have contracted the rare virus.",
-        "bullets": [
-          "Government data shows that more than 10,000 people have contracted the rare virus."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cj5ynryyep2yo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-10-31T15:16:20.000Z"
-      },
-      {
-        "id": "world-5454a1b2",
-        "title": "Police deployed during stand-off over control of top Poland court",
-        "summary": "The escalation came after the government suspended two senior justices and moved to bring criminal charges against them.",
-        "bullets": [
-          "The escalation came after the government suspended two senior justices and moved to bring criminal charges against them."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/crz9824d5e88o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-10-31T01:11:43.000Z"
-      },
-      {
-        "id": "world-ab758071",
-        "title": "Ethiopian PM puts ministers through military training",
-        "summary": "The prime minister has previously emphasised military preparedness as central to his government's ambitions.",
-        "bullets": [
-          "The prime minister has previously emphasised military preparedness as central to his government's ambitions."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmwyv2y7g9l8o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-10-31T14:28:15.000Z"
-      }
-    ]
-  },
-  {
     "date": "2026-11-01",
     "generatedAt": "2026-11-01T19:43:56.664Z",
     "articles": [
@@ -7968,6 +7700,272 @@
         "category": "ai",
         "imageUrl": null,
         "publishedAt": "2026-11-26T20:03:54.000Z"
+      },
+      {
+        "id": "world-89b7b085",
+        "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+        "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+        "bullets": [
+          "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-11-29T14:47:03.000Z"
+      },
+      {
+        "id": "world-093f19a2",
+        "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+        "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+        "bullets": [
+          "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-11-28T23:14:55.000Z"
+      },
+      {
+        "id": "world-5b4f3ab4",
+        "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+        "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+        "bullets": [
+          "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-11-29T02:17:31.000Z"
+      },
+      {
+        "id": "world-43632ad7",
+        "title": "Switzerland votes to ease strict arms export rules",
+        "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+        "bullets": [
+          "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-11-29T14:09:46.000Z"
+      },
+      {
+        "id": "world-64339244",
+        "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+        "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+        "bullets": [
+          "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-11-29T17:36:28.000Z"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "generatedAt": "2026-11-30T00:22:24.844Z",
+    "articles": [
+      {
+        "id": "top-2cbc004a",
+        "title": "DWP deploys extra staff with services still offline after cyber attack",
+        "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
+        "bullets": [
+          "Claimants should call the government helpline if their payments are late or they are concerned about the attack."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-11-29T22:13:56.000Z"
+      },
+      {
+        "id": "top-46fbfeda",
+        "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
+        "summary": "The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter.",
+        "bullets": [
+          "The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-11-29T20:01:22.000Z"
+      },
+      {
+        "id": "top-ae9fab30",
+        "title": "Man charged with 16-year-old girl's murder",
+        "summary": "Milon Matubber is due before magistrates over the death of the teenager at a house in east London.",
+        "bullets": [
+          "Milon Matubber is due before magistrates over the death of the teenager at a house in east London."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-11-29T16:20:02.000Z"
+      },
+      {
+        "id": "top-dd5a93f2",
+        "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
+        "summary": "\"Hello, Mummy. I love you so much\", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary.",
+        "bullets": [
+          "I love you so much\", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-11-29T12:45:33.000Z"
+      },
+      {
+        "id": "top-de88d927",
+        "title": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
+        "summary": "The revamp means teenagers can choose creative or technical options and drop some humanities subjects.",
+        "bullets": [
+          "The revamp means teenagers can choose creative or technical options and drop some humanities subjects."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-11-29T13:38:36.000Z"
+      },
+      {
+        "id": "tech-3736742a",
+        "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+        "summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
+        "bullets": [
+          "Clever production design, wry humor, and stellar performances make this a worthy MCU addition."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-11-29T18:23:27.000Z"
+      },
+      {
+        "id": "tech-4b068698",
+        "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+        "summary": "Kindles are getting costlier faster than they're getting better.",
+        "bullets": [
+          "Kindles are getting costlier faster than they're getting better."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-11-28T12:00:20.000Z"
+      },
+      {
+        "id": "tech-8af8d055",
+        "title": "The best Black Friday deals Ars could find",
+        "summary": "Perhaps some commerce, to help all the Turkey Day leftovers go down easier?",
+        "bullets": [
+          "Perhaps some commerce, to help all the Turkey Day leftovers go down easier?"
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-11-27T17:05:37.000Z"
+      },
+      {
+        "id": "tech-d5209234",
+        "title": "Intel faced a choice: Give Trump 10% or face the consequences",
+        "summary": "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants.",
+        "bullets": [
+          "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-11-27T12:05:01.000Z"
+      },
+      {
+        "id": "tech-57086c32",
+        "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
+        "summary": "We polled the Ars staff about their favorite pickups this year; here's the list.",
+        "bullets": [
+          "We polled the Ars staff about their favorite pickups this year; here's the list."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-11-27T11:30:04.000Z"
+      },
+      {
+        "id": "ai-7eef7009",
+        "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+        "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+        "bullets": [
+          "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-11-29T21:54:57.000Z"
+      },
+      {
+        "id": "ai-740fc43a",
+        "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+        "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+        "bullets": [
+          "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-11-29T21:29:31.000Z"
+      },
+      {
+        "id": "ai-21340ef7",
+        "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+        "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+        "bullets": [
+          "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-11-29T15:36:00.000Z"
+      },
+      {
+        "id": "ai-84da8c26",
+        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+        "bullets": [
+          "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-11-28T20:45:00.000Z"
+      },
+      {
+        "id": "ai-80b80483",
+        "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+        "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+        "bullets": [
+          "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-11-28T17:46:47.000Z"
       },
       {
         "id": "world-89b7b085",
