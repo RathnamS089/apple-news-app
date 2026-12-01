@@ -1,273 +1,5 @@
 [
   {
-    "date": "2026-11-01",
-    "generatedAt": "2026-11-01T19:43:56.664Z",
-    "articles": [
-      {
-        "id": "top-1153459a",
-        "title": "Shops looted as German cost-of-living protests turn violent",
-        "summary": "The protests in cities across Germany - including Berlin, Hamburg and Frankfurt - came on the same day hundreds of thousands also protested in France.",
-        "bullets": [
-          "The protests in cities across Germany - including Berlin, Hamburg and Frankfurt - came on the same day hundreds of thousands also protested in France."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqj34gnd3n30o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-01T11:57:48.000Z"
-      },
-      {
-        "id": "top-14afcfc0",
-        "title": "Five teenagers stabbed at Halloween party",
-        "summary": "Hampshire Police believes an unknown group gained entry to the party at an address in Chandler's Ford.",
-        "bullets": [
-          "Hampshire Police believes an unknown group gained entry to the party at an address in Chandler's Ford."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6n4ed1l2pn1o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-01T15:01:31.000Z"
-      },
-      {
-        "id": "top-ea9e0ae6",
-        "title": "Thousands of jobs at Virgin Media O2 to be cut",
-        "summary": "The broadband provider has not finalised the number of roles to be axed but it will likely be a sizeable chunk of its workforce, the BBC understands.",
-        "bullets": [
-          "The broadband provider has not finalised the number of roles to be axed but it will likely be a sizeable chunk of its workforce, the BBC understands."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6rry8x9d9qko?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-01T16:57:14.000Z"
-      },
-      {
-        "id": "top-b1929d4a",
-        "title": "Nowak family tell of 'unbelievable pain' of seeing footage of dying son handcuffed",
-        "summary": "His family describe the night police told them of his death, and watching him being handcuffed.",
-        "bullets": [
-          "His family describe the night police told them of his death, and watching him being handcuffed."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c68xz297kqleo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-01T17:53:55.000Z"
-      },
-      {
-        "id": "top-7b1101d3",
-        "title": "King to address slavery in Antigua as PM says he is open to possible UK apology",
-        "summary": "King Charles III will deliver a speech to the Commonwealth Heads of Government Meeting on Tuesday as he concludes his nine-day Caribbean tour.",
-        "bullets": [
-          "King Charles III will deliver a speech to the Commonwealth Heads of Government Meeting on Tuesday as he concludes his nine-day Caribbean tour."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq398y0zj9rpo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-01T14:11:35.000Z"
-      },
-      {
-        "id": "tech-effa2d4d",
-        "title": "Seabirds racing home over the ocean can get jet-lagged",
-        "summary": "A long flight home from feeding grounds messes with birds' internal clocks.",
-        "bullets": [
-          "A long flight home from feeding grounds messes with birds' internal clocks."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/science/2026/10/seabirds-racing-home-over-the-ocean-can-get-jet-lagged/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-10-31T11:15:26.000Z"
-      },
-      {
-        "id": "tech-856c70c6",
-        "title": "The FDA wants to pull its approval of a drug. It’s not so easy.",
-        "summary": "The regulator says Tavneos was approved on the basis of manipulated study data. Should patients still have access to it?",
-        "bullets": [
-          "The regulator says Tavneos was approved on the basis of manipulated study data.",
-          "Should patients still have access to it?"
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/science/2026/10/the-fda-wants-to-pull-its-approval-of-a-drug-its-not-so-easy/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-10-31T11:02:34.000Z"
-      },
-      {
-        "id": "tech-01e28768",
-        "title": "Once again, NASA is asking for ideas to rescue Hubble from certain death",
-        "summary": "The space agency solicited ideas for reboosting Hubble four years ago, but they didn't go anywhere.",
-        "bullets": [
-          "The space agency solicited ideas for reboosting Hubble four years ago, but they didn't go anywhere."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/space/2026/10/think-you-can-save-the-hubble-space-telescope-nasa-wants-to-know/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-10-31T00:07:22.000Z"
-      },
-      {
-        "id": "tech-e3e2e2f9",
-        "title": "Flesh-eating screwworms spread to third state and are attacking pets",
-        "summary": "USDA has identified 74 animal cases in US since parasitic flies invaded in June.",
-        "bullets": [
-          "USDA has identified 74 animal cases in US since parasitic flies invaded in June."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/health/2026/10/flesh-eating-screwworms-are-feasting-on-pets-4-dogs-and-cat-attacked-this-week/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-10-30T22:36:41.000Z"
-      },
-      {
-        "id": "tech-50537cf5",
-        "title": "Oh captain, our captain: Ars staff remembers Patrick Stewart",
-        "summary": "\"For huge numbers of people, I will always be Jean-Luc Picard. ... We created an admirable individual.\"",
-        "bullets": [
-          "\"For huge numbers of people, I will always be Jean-Luc Picard.",
-          "We created an admirable individual.\""
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/culture/2026/10/oh-captain-our-captain-ars-staff-remembers-patrick-stewart/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-10-30T22:21:05.000Z"
-      },
-      {
-        "id": "ai-5fae58eb",
-        "title": "Apple CEO says the company doesn’t ‘want to ship AI for AI’s sake’",
-        "summary": "Apple's new CEO defended the company's current position in the AI landscape.",
-        "bullets": [
-          "Apple's new CEO defended the company's current position in the AI landscape."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/10/31/apple-ceo-says-the-company-doesnt-want-to-ship-ai-for-ais-sake/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-10-31T21:41:00.000Z"
-      },
-      {
-        "id": "ai-288410ba",
-        "title": "4 days left: How TechCrunch Founder Summit helps you make more useful connections to scale",
-        "summary": "On November 4 at Boston’s SoWa Power Station, get ready for a full day packed with meaningful networking opportunities, actionable insights, and connections that could change the trajectory of your idea and startup. Register before all prices go up...",
-        "bullets": [
-          "Register before all prices go up at the door."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/10/31/4-days-left-how-techcrunch-founder-summit-helps-you-make-more-useful-connections-to-scale/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-10-31T21:36:07.000Z"
-      },
-      {
-        "id": "ai-f5cbb874",
-        "title": "Judge allows NAACP lawsuit over xAI data center pollution to move forward",
-        "summary": "An NAACP lawsuit accuses the SpaceX-owned AI company of violating the Clean Air Act.",
-        "bullets": [
-          "An NAACP lawsuit accuses the SpaceX-owned AI company of violating the Clean Air Act."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/10/31/judge-allows-naacp-lawsuit-over-xai-data-center-pollution-to-move-forward/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-10-31T21:17:03.000Z"
-      },
-      {
-        "id": "ai-45229ca6",
-        "title": "OpenAI reportedly lowers funding target for new round",
-        "summary": "OpenAI’s latest funding round doesn't seem to be living up to expectations.",
-        "bullets": [
-          "OpenAI’s latest funding round doesn't seem to be living up to expectations."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-10-31T16:12:55.000Z"
-      },
-      {
-        "id": "ai-3a2d1c0c",
-        "title": "Nvidia weighs playing the cosigner for Nscale’s AI data center in West Virginia",
-        "summary": "When investors get nervous about AI spending, it helps to have the chipmaker that sells the chips offer to cosign the loan.",
-        "bullets": [
-          "When investors get nervous about AI spending, it helps to have the chipmaker that sells the chips offer to cosign the loan."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-10-31T01:20:05.000Z"
-      },
-      {
-        "id": "world-1153459a",
-        "title": "Shops looted as German cost-of-living protests turn violent",
-        "summary": "The protests in cities across Germany - including Berlin, Hamburg and Frankfurt - came on the same day hundreds of thousands also protested in France.",
-        "bullets": [
-          "The protests in cities across Germany - including Berlin, Hamburg and Frankfurt - came on the same day hundreds of thousands also protested in France."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqj34gnd3n30o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-01T11:57:48.000Z"
-      },
-      {
-        "id": "world-a35b0e94",
-        "title": "Israeli strikes in Gaza kill eight including child, hospitals say",
-        "summary": "Five officers from the Hamas-run police have been killed in Khan Younis and three people, including a child, killed in Gaza City, officials say.",
-        "bullets": [
-          "Five officers from the Hamas-run police have been killed in Khan Younis and three people, including a child, killed in Gaza City, officials say."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmqln14rrzxvo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-01T17:06:32.000Z"
-      },
-      {
-        "id": "world-338eb38d",
-        "title": "University of Cambridge scientist among those who died in Spanish train crash",
-        "summary": "Marta Shahbazi was an \"inspiring, talented and passionate scientist\", says the laboratory where she worked.",
-        "bullets": [
-          "Marta Shahbazi was an \"inspiring, talented and passionate scientist\", says the laboratory where she worked."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq5ynzvkn1d8o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-01T17:05:18.000Z"
-      },
-      {
-        "id": "world-1f8d92ce",
-        "title": "Armed police start patrols in Sydney after Bondi Beach attack",
-        "summary": "The new police unit is a security measure in response to last year's deadly shooting attack at a Hanukkah festival.",
-        "bullets": [
-          "The new police unit is a security measure in response to last year's deadly shooting attack at a Hanukkah festival."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9kgj7k7ry0ro?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-01T17:56:47.000Z"
-      },
-      {
-        "id": "world-53447736",
-        "title": "Democrat endorses Republican candidate in key Michigan Senate race as party spat escalates",
-        "summary": "Haley Stevens, who lost out on the Democratic Senate nomination to Abdul El-Sayed, endorses his opponent days before the vote.",
-        "bullets": [
-          "Haley Stevens, who lost out on the Democratic Senate nomination to Abdul El-Sayed, endorses his opponent days before the vote."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c95ynzv88n68o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-01T19:17:34.000Z"
-      }
-    ]
-  },
-  {
     "date": "2026-11-02",
     "generatedAt": "2026-11-02T21:44:17.706Z",
     "articles": [
@@ -8031,6 +7763,272 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-11-30T06:29:34.000Z"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "generatedAt": "2026-12-01T05:49:43.360Z",
+    "articles": [
+      {
+        "id": "top-b1c5356e",
+        "title": "US judge pauses Fort Hood attacker's planned execution",
+        "summary": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others.",
+        "bullets": [
+          "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of..."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-01T00:21:48.000Z"
+      },
+      {
+        "id": "top-0f2ac27a",
+        "title": "Post Office Horizon scandal investigation focused on 15 suspects, police say",
+        "summary": "The scandal saw more than 900 sub-postmasters wrongly prosecuted due incorrect information provided by the Horizon computer system.",
+        "bullets": [
+          "The scandal saw more than 900 sub-postmasters wrongly prosecuted due incorrect information provided by the Horizon computer system."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-01T04:37:10.000Z"
+      },
+      {
+        "id": "top-6a0c92f5",
+        "title": "Estonia's border shutdown with Russia poses dilemma for families",
+        "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+        "bullets": [
+          "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-11-30T22:03:24.000Z"
+      },
+      {
+        "id": "top-a9ea2618",
+        "title": "Russell Brand accuser speaks out to criticise use of rape myths in court",
+        "summary": "Saima Afzal has waived her anonymity to speak about her experience to Channel 4 News.",
+        "bullets": [
+          "Saima Afzal has waived her anonymity to speak about her experience to Channel 4 News."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/crx270jgdpjvo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-11-30T22:09:54.000Z"
+      },
+      {
+        "id": "top-72b278f1",
+        "title": "Vital pancreatic cancer drug supplies improve after shortage",
+        "summary": "Creon has been subject to an official serious shortage protocol for more than two years, one of the longest of any medicine.",
+        "bullets": [
+          "Creon has been subject to an official serious shortage protocol for more than two years, one of the longest of any medicine."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gnp09x24lo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-01T00:04:19.000Z"
+      },
+      {
+        "id": "tech-18e19dc7",
+        "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+        "summary": "\"We made our accounting folks extremely ecstatic.\"",
+        "bullets": [
+          "\"We made our accounting folks extremely ecstatic.\""
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-11-30T23:29:26.000Z"
+      },
+      {
+        "id": "tech-89259751",
+        "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+        "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+        "bullets": [
+          "Platform review process can't keep up with \"the recent substantial increase in games.\""
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-11-30T22:19:21.000Z"
+      },
+      {
+        "id": "tech-301f77ac",
+        "title": "China’s new export rules may block US access to robotics hardware",
+        "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+        "bullets": [
+          "US companies like Tesla still depend heavily on China’s robotics supply chain."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-11-30T22:07:30.000Z"
+      },
+      {
+        "id": "tech-ff8cc53f",
+        "title": "Apple launches its first (RED) products in three years",
+        "summary": "(RED) Apple products return for World AIDS day.",
+        "bullets": [
+          "(RED) Apple products return for World AIDS day."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-11-30T21:27:12.000Z"
+      },
+      {
+        "id": "tech-c6265e84",
+        "title": "Amazon takes another shot at productivity software, this time with AI agents",
+        "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+        "bullets": [
+          "AI agents can make edits, leave comments on documents, spreadsheets, presentations."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-11-30T20:13:36.000Z"
+      },
+      {
+        "id": "ai-d6fbcc34",
+        "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+        "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+        "bullets": [
+          "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-11-30T21:17:40.000Z"
+      },
+      {
+        "id": "ai-f6e1a5bb",
+        "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+        "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+        "bullets": [
+          "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-11-30T20:09:28.000Z"
+      },
+      {
+        "id": "ai-0b0b3253",
+        "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+        "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+        "bullets": [
+          "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-11-30T17:00:00.000Z"
+      },
+      {
+        "id": "ai-a8eb46c4",
+        "title": "Google backtracks on controversial AI training policy",
+        "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+        "bullets": [
+          "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-11-30T16:44:41.000Z"
+      },
+      {
+        "id": "ai-94bca86c",
+        "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+        "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+        "bullets": [
+          "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-11-30T16:15:45.000Z"
+      },
+      {
+        "id": "world-07383c76",
+        "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+        "summary": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others.",
+        "bullets": [
+          "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of..."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-01T00:21:48.000Z"
+      },
+      {
+        "id": "world-4ce6997c",
+        "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+        "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+        "bullets": [
+          "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-11-30T15:46:43.000Z"
+      },
+      {
+        "id": "world-0f1d35bb",
+        "title": "What Spain's election means for Europe",
+        "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+        "bullets": [
+          "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-11-30T19:23:04.000Z"
+      },
+      {
+        "id": "world-3a3ebb36",
+        "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+        "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
+        "bullets": [
+          "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-11-30T17:12:42.000Z"
+      },
+      {
+        "id": "world-6a0c92f5",
+        "title": "Estonia's border shutdown with Russia poses dilemma for families",
+        "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+        "bullets": [
+          "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-11-30T22:03:24.000Z"
       }
     ]
   }
