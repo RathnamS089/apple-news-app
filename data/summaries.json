@@ -1,271 +1,5 @@
 [
   {
-    "date": "2026-11-02",
-    "generatedAt": "2026-11-02T21:44:17.706Z",
-    "articles": [
-      {
-        "id": "top-32110467",
-        "title": "Mahmood scraps settlement plans for migrant care workers",
-        "summary": "The home secretary laid out a revised proposal for changing when migrants can claim permanent residency.",
-        "bullets": [
-          "The home secretary laid out a revised proposal for changing when migrants can claim permanent residency."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6lye8g4w7g1o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-02T21:10:12.000Z"
-      },
-      {
-        "id": "top-4f5bc21d",
-        "title": "Shop freezers in seven European countries hit by cyber-attack",
-        "summary": "The temperature of freezers in several shops across Europe reportedly rose to as high as 50C.",
-        "bullets": [
-          "The temperature of freezers in several shops across Europe reportedly rose to as high as 50C."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq1kd1nee80eo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-02T17:38:11.000Z"
-      },
-      {
-        "id": "top-8f643c30",
-        "title": "'All this food is now useless': Piles of rubbish after shop freezers hit by cyber-attack",
-        "summary": "Dozens of supermarkets in seven European countries dumped huge quantities of food after refrigerators and freezers were targeted in a cyber-attack.",
-        "bullets": [
-          "Dozens of supermarkets in seven European countries dumped huge quantities of food after refrigerators and freezers were targeted in a cyber-attack."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cmwyvrgk9p0ro?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-02T17:34:58.000Z"
-      },
-      {
-        "id": "top-83a458e9",
-        "title": "Russian bombing kills 26 people at Ukraine aid centre, Kyiv says",
-        "summary": "Officials say at least nine 3,000kg aerial bombs hit a southern Ukrainian village in what the president called an \"utterly horrific\" attack.",
-        "bullets": [
-          "Officials say at least nine 3,000kg aerial bombs hit a southern Ukrainian village in what the president called an \"utterly horrific\" attack."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cjy56dndlyz0o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-02T21:10:04.000Z"
-      },
-      {
-        "id": "top-b25b5f79",
-        "title": "Copilot in deadly Florida jet crash identified in reports as 20-year-old",
-        "summary": "In air traffic audio, a crew member can be heard shouting: \"We are going to crash into the ground!\"",
-        "bullets": [
-          "In air traffic audio, a crew member can be heard shouting: \"We are going to crash into the ground!\""
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm369yy7lw73o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-02T19:58:34.000Z"
-      },
-      {
-        "id": "tech-a71d94f0",
-        "title": "Googling \"Zelda\" today offers a glimpse of how search worked in 1998",
-        "summary": "\"The flow of time is always cruel.\"",
-        "bullets": [
-          "\"The flow of time is always cruel.\""
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/gaming/2026/11/googles-legend-of-zelda-easter-egg-transports-you-back-to-1998/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-02T19:52:23.000Z"
-      },
-      {
-        "id": "tech-ea0b7ed2",
-        "title": "Most of our measures of a key cognitive process don't agree",
-        "summary": "A big study with very little beyond negative results still gets published.",
-        "bullets": [
-          "A big study with very little beyond negative results still gets published."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/science/2026/11/most-of-our-measures-of-a-key-cognitive-process-dont-agree/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-02T19:13:26.000Z"
-      },
-      {
-        "id": "tech-fe520f9e",
-        "title": "Coming in 2027: Apple’s $1,000 home robot for FaceTime and switching on lights",
-        "summary": "Apple robot backed by CEO John Ternus may have hefty price tag and limited uses.",
-        "bullets": [
-          "Apple robot backed by CEO John Ternus may have hefty price tag and limited uses."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/apple/2026/11/apples-roaming-home-robot-may-do-facetime-switch-lights-on-and-yell-at-your-cat/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-02T18:32:21.000Z"
-      },
-      {
-        "id": "tech-7e90504b",
-        "title": "Claude’s new rules against game cloning won’t stop the AI copying boom",
-        "summary": "The tsunami of imitators is way bigger than any one model maker can stem.",
-        "bullets": [
-          "The tsunami of imitators is way bigger than any one model maker can stem."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/ai/2026/11/claudes-new-rules-against-game-cloning-wont-stop-the-ai-copying-boom/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-02T18:05:31.000Z"
-      },
-      {
-        "id": "tech-69ec7271",
-        "title": "China publicly discloses plan for a lunar landing within three years",
-        "summary": "The plan does not include a mission similar to Apollo 8 or Artemis II.",
-        "bullets": [
-          "The plan does not include a mission similar to Apollo 8 or Artemis II."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/space/2026/11/china-releases-timeline-for-lunar-landing-on-the-moon-targeting-before-2030/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-02T17:09:13.000Z"
-      },
-      {
-        "id": "ai-75bdad3b",
-        "title": "Web host Squarespace lays off 19% of its employees",
-        "summary": "The website builder said that the job losses are part of a broader restructuring of its organization.",
-        "bullets": [
-          "The website builder said that the job losses are part of a broader restructuring of its organization."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/02/web-host-squarespace-lays-off-19-of-its-employees/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-02T19:25:59.000Z"
-      },
-      {
-        "id": "ai-84616a81",
-        "title": "New York Times and other outlets sue web browser Brave over alleged content scraping",
-        "summary": "The New York Times is suing privacy-focused web browser company Brave for allegedly scraping the outlet’s copyrighted content and unlawfully distributing it to its own customers, like Anthropic and Perplexity.",
-        "bullets": [
-          "The New York Times is suing privacy-focused web browser company Brave for allegedly scraping the outlet’s copyrighted content and unlawfully distributing it to its own customers, like Anthropic and Perplexity."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/02/new-york-times-and-other-outlets-sue-web-browser-brave-over-alleged-content-scraping/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-02T19:19:17.000Z"
-      },
-      {
-        "id": "ai-f282ddf4",
-        "title": "42AI comes out of stealth with $62.5M and a world model that can ‘predict human behavior’",
-        "summary": "Here's a question straight out of sci-fi: What if AI could predict what you were going to do before you decided to, even in a completely new situation?",
-        "bullets": [
-          "Here's a question straight out of sci-fi: What if AI could predict what you were going to do before you decided to, even in a completely new..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/02/42ai-comes-out-of-stealth-with-62-5m-and-a-world-model-that-can-predict-human-behavior/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-02T16:30:00.000Z"
-      },
-      {
-        "id": "ai-d0324cea",
-        "title": "Elon Musk throttles Grok Bot limits due to ‘unsustainably high’ costs",
-        "summary": "Musk recently referred to Grok Bot as having \"the fastest growth of a product that I've ever seen in my life.\"",
-        "bullets": [
-          "Musk recently referred to Grok Bot as having \"the fastest growth of a product that I've ever seen in my life.\""
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/02/elon-musk-throttles-grok-bot-limits-due-to-unsustainably-high-costs/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-02T16:23:21.000Z"
-      },
-      {
-        "id": "ai-fcdd9e81",
-        "title": "Omen AI adds liquid know-how in $16 million Aquatic Labs acquisition",
-        "summary": "Two startups tackling the data center water problem are joining forces in a $16 million deal.",
-        "bullets": [
-          "Two startups tackling the data center water problem are joining forces in a $16 million deal."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/02/omen-ai-adds-liquid-know-how-in-16-million-aquatic-labs-acquisition/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-02T15:00:00.000Z"
-      },
-      {
-        "id": "world-83a458e9",
-        "title": "Russian bombing kills 26 people at Ukraine aid centre, Kyiv says",
-        "summary": "Officials say at least nine 3,000kg aerial bombs hit a southern Ukrainian village in what the president called an \"utterly horrific\" attack.",
-        "bullets": [
-          "Officials say at least nine 3,000kg aerial bombs hit a southern Ukrainian village in what the president called an \"utterly horrific\" attack."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cjy56dndlyz0o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-02T21:10:04.000Z"
-      },
-      {
-        "id": "world-b25b5f79",
-        "title": "Copilot in deadly Florida jet crash identified in reports as 20-year-old",
-        "summary": "In air traffic audio, a crew member can be heard shouting: \"We are going to crash into the ground!\"",
-        "bullets": [
-          "In air traffic audio, a crew member can be heard shouting: \"We are going to crash into the ground!\""
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm369yy7lw73o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-02T19:58:34.000Z"
-      },
-      {
-        "id": "world-4f5bc21d",
-        "title": "Shop freezers in seven European countries hit by cyber-attack",
-        "summary": "The temperature of freezers in several shops across Europe reportedly rose to as high as 50C.",
-        "bullets": [
-          "The temperature of freezers in several shops across Europe reportedly rose to as high as 50C."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq1kd1nee80eo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-02T17:38:11.000Z"
-      },
-      {
-        "id": "world-c89a2c83",
-        "title": "Fighting returns to Kherson region after longest Ukraine war ceasefire",
-        "summary": "Though unprecedented, the six-day truce has done little to alter the wider trajectory of a war that continues to grinds on.",
-        "bullets": [
-          "Though unprecedented, the six-day truce has done little to alter the wider trajectory of a war that continues to grinds on."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckg5jlyp66jzo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-02T17:33:19.000Z"
-      },
-      {
-        "id": "world-a48803ca",
-        "title": "Legal challenge to Australia's social media ban to start in High Court",
-        "summary": "A rights group will argue the world-leading policy robs under-16s of their right to free communication.",
-        "bullets": [
-          "A rights group will argue the world-leading policy robs under-16s of their right to free communication."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck79py02p1jlo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-02T19:12:59.000Z"
-      }
-    ]
-  },
-  {
     "date": "2026-11-03",
     "generatedAt": "2026-11-03T23:26:49.065Z",
     "articles": [
@@ -8029,6 +7763,273 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-11-30T22:03:24.000Z"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "generatedAt": "2026-12-02T02:44:02.210Z",
+    "articles": [
+      {
+        "id": "top-f92564d5",
+        "title": "Channel 4 drops Huw Edwards documentary after backlash",
+        "summary": "The broadcaster makes a late U-turn after \"unprecedented levels of concern raised by victims' groups\".",
+        "bullets": [
+          "The broadcaster makes a late U-turn after \"unprecedented levels of concern raised by victims' groups\"."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-01T22:56:51.000Z"
+      },
+      {
+        "id": "top-906f2e37",
+        "title": "Why did Channel 4 pull the Huw Edwards doc at the last minute?",
+        "summary": "BBC special correspondent Lucy Manning analyses what led to the broadcaster stopping the airing of Huw Edwards - Guilty documentary.",
+        "bullets": [
+          "BBC special correspondent Lucy Manning analyses what led to the broadcaster stopping the airing of Huw Edwards - Guilty documentary."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/cr8948g0xe2no?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-01T21:40:26.000Z"
+      },
+      {
+        "id": "top-683dc71c",
+        "title": "England's waste mountains are growing. Why are they so hard to stop?",
+        "summary": "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?",
+        "bullets": [
+          "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?"
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-02T01:19:35.000Z"
+      },
+      {
+        "id": "top-1b966357",
+        "title": "Thousands of one-year-olds invited for flu vaccine across England",
+        "summary": "Some one-year-olds are being offered the nasal flu vaccine this winter to see if it could be offered to all young toddlers across the UK.",
+        "bullets": [
+          "Some one-year-olds are being offered the nasal flu vaccine this winter to see if it could be offered to all young toddlers across the UK."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-02T01:24:37.000Z"
+      },
+      {
+        "id": "top-f94022da",
+        "title": "Judges to be legally required to dispel rape myths under government plans",
+        "summary": "Ministers are bringing forward a proposal after a barrister was accused of using rape myths during Russell Brand's trial.",
+        "bullets": [
+          "Ministers are bringing forward a proposal after a barrister was accused of using rape myths during Russell Brand's trial."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cj752v3zvdxpo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-02T01:22:20.000Z"
+      },
+      {
+        "id": "tech-d1da04a2",
+        "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+        "summary": "The FAA head flagged a tech issue without committing to a better process.",
+        "bullets": [
+          "The FAA head flagged a tech issue without committing to a better process."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-01T22:51:08.000Z"
+      },
+      {
+        "id": "tech-aa3eed83",
+        "title": "German company sets its sights on super heavy rocket after historic launch",
+        "summary": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
+        "bullets": [
+          "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-01T21:21:33.000Z"
+      },
+      {
+        "id": "tech-be7b56cb",
+        "title": "Xerox printers’ QR codes send UK users to Chinese porn",
+        "summary": "Xerox is making new QR code stickers for the affected devices in the UK.",
+        "bullets": [
+          "Xerox is making new QR code stickers for the affected devices in the UK."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-01T21:10:04.000Z"
+      },
+      {
+        "id": "tech-2c6033f2",
+        "title": "Making cement in seconds just needs a really big microwave",
+        "summary": "Approach can also recycle material from ground-up concrete.",
+        "bullets": [
+          "Approach can also recycle material from ground-up concrete."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-01T21:01:18.000Z"
+      },
+      {
+        "id": "tech-e15680a3",
+        "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+        "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+        "bullets": [
+          "New algorithm is wildly impractical.",
+          "Here's why it matters anyway."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-01T19:17:08.000Z"
+      },
+      {
+        "id": "ai-36b80159",
+        "title": "The unfolding Jensen Huang scandal: a timeline",
+        "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+        "bullets": [
+          "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-01T23:45:58.000Z"
+      },
+      {
+        "id": "ai-631a50fd",
+        "title": "You can now use Claude by talking to your Apple Watch",
+        "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+        "bullets": [
+          "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-01T23:25:16.000Z"
+      },
+      {
+        "id": "ai-06bd83b3",
+        "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+        "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+        "bullets": [
+          "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-01T21:31:12.000Z"
+      },
+      {
+        "id": "ai-d8318be4",
+        "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+        "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+        "bullets": [
+          "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-01T21:21:29.000Z"
+      },
+      {
+        "id": "ai-bcc35a55",
+        "title": "There’s a lot of open-source robotics data all of a sudden",
+        "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+        "bullets": [
+          "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-01T20:50:04.000Z"
+      },
+      {
+        "id": "world-4b271cf6",
+        "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+        "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+        "bullets": [
+          "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-01T21:10:26.000Z"
+      },
+      {
+        "id": "world-35642ea3",
+        "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+        "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
+        "bullets": [
+          "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\"."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-01T13:46:27.000Z"
+      },
+      {
+        "id": "world-b424dc45",
+        "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
+        "summary": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
+        "bullets": [
+          "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-01T15:36:57.000Z"
+      },
+      {
+        "id": "world-a7c20d39",
+        "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+        "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
+        "bullets": [
+          "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-01T17:47:29.000Z"
+      },
+      {
+        "id": "world-8acff232",
+        "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+        "summary": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
+        "bullets": [
+          "Many of the defendants have been held for years in prison without charge and without evidence being presented against them."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-01T22:32:29.000Z"
       }
     ]
   }
