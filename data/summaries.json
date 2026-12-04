@@ -1,273 +1,5 @@
 [
   {
-    "date": "2026-11-04",
-    "generatedAt": "2026-11-04T23:43:19.943Z",
-    "articles": [
-      {
-        "id": "top-53450017",
-        "title": "Bowen: Trump's loss limits powers at home, but it will likely be different abroad",
-        "summary": "After bruising midterm results, President Trump will want to show he can still shake the world, the BBC's international editor writes.",
-        "bullets": [
-          "After bruising midterm results, President Trump will want to show he can still shake the world, the BBC's international editor writes."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/crkg7wj8g201o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-04T18:35:07.000Z"
-      },
-      {
-        "id": "top-0cbdf508",
-        "title": "How America voted in maps and charts",
-        "summary": "See the maps and charts that show how America voted in the US midterm elections.",
-        "bullets": [
-          "See the maps and charts that show how America voted in the US midterm elections."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4g1j0n92qdo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-04T09:53:18.000Z"
-      },
-      {
-        "id": "top-ee4d7d92",
-        "title": "What Democrats can and can't do with their new power after taking Congress",
-        "summary": "Democrats can vote legislation through. But Trump still has veto power.",
-        "bullets": [
-          "Democrats can vote legislation through.",
-          "But Trump still has veto power."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq1kdgnn2xdeo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-04T18:01:27.000Z"
-      },
-      {
-        "id": "top-679b6841",
-        "title": "Everything you need to know from the US midterm elections",
-        "summary": "Democrats secured some big wins - and a few historic firsts - earning congratulations from President Trump.",
-        "bullets": [
-          "Democrats secured some big wins - and a few historic firsts - earning congratulations from President Trump."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmr4y92rgd9po?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-04T14:05:42.000Z"
-      },
-      {
-        "id": "top-eaf2ad59",
-        "title": "How voter shifts in Texas helped elect a Democratic senator and governor",
-        "summary": "The BBC's Ros Atkins looks at the state's long track record of voting Republican and what was different in this year's election.",
-        "bullets": [
-          "The BBC's Ros Atkins looks at the state's long track record of voting Republican and what was different in this year's election."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cmy4xz081kxyo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-04T20:21:14.000Z"
-      },
-      {
-        "id": "tech-966723f8",
-        "title": "VMware releases vSphere Express for virtualization on up to 128 cores",
-        "summary": "“We started listening to a lot of our lower-end customers,\" VMware exec says.",
-        "bullets": [
-          "“We started listening to a lot of our lower-end customers,\" VMware exec says."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/information-technology/2026/11/vmware-releases-vsphere-express-for-virtualization-on-up-to-128-cores/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-04T21:38:49.000Z"
-      },
-      {
-        "id": "tech-713f6746",
-        "title": "AMD's record quarter: Data center business doubles, while gaming craters",
-        "summary": "AMD's gaming revenue fell 40 percent in an otherwise record $13.4 billion quarter.",
-        "bullets": [
-          "AMD's gaming revenue fell 40 percent in an otherwise record $13.4 billion quarter."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/11/amds-record-quarter-data-center-business-doubles-while-gaming-craters/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-04T21:29:46.000Z"
-      },
-      {
-        "id": "tech-85206d28",
-        "title": "Big Tech claims voters’ AI backlash is “anti-Trump” not “anti-tech”",
-        "summary": "Tech industry in denial as US overwhelmingly votes to restrict AI, data centers.",
-        "bullets": [
-          "Tech industry in denial as US overwhelmingly votes to restrict AI, data centers."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/tech-policy/2026/11/big-tech-claims-voters-ai-backlash-is-anti-trump-not-anti-tech/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-04T20:55:50.000Z"
-      },
-      {
-        "id": "tech-f2873a48",
-        "title": "After Texas' blue wave, what happens to Elon Musk and SpaceX?",
-        "summary": "\"Data centers in space looking pretty appealing right now.\"",
-        "bullets": [
-          "\"Data centers in space looking pretty appealing right now.\""
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/space/2026/11/elon-musk-moved-spacex-to-red-texas-now-its-blue-what-happens-next/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-04T20:36:05.000Z"
-      },
-      {
-        "id": "tech-aef2fc09",
-        "title": "Ted Cruz aims to stack FCC with Republicans before Democrats take Senate control",
-        "summary": "Cruz and Trump seem to have no plans to fill FCC's empty Democratic seat.",
-        "bullets": [
-          "Cruz and Trump seem to have no plans to fill FCC's empty Democratic seat."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/tech-policy/2026/11/ted-cruz-aims-to-put-another-republican-on-fcc-in-senates-lame-duck-session/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-04T19:08:23.000Z"
-      },
-      {
-        "id": "ai-23dbcbf1",
-        "title": "AI PACs spent millions trying to shape Congress — here’s how they fared",
-        "summary": "AI industry PACs spent millions influencing the 2026 midterms, with mixed results. Political groups are already looking toward the next election cycle.",
-        "bullets": [
-          "AI industry PACs spent millions influencing the 2026 midterms, with mixed results.",
-          "Political groups are already looking toward the next election cycle."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/04/ai-pacs-spent-millions-trying-to-shape-congress-heres-how-they-fared/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-04T22:45:09.000Z"
-      },
-      {
-        "id": "ai-118d4ac9",
-        "title": "Nothing CEO says company’s mysterious AI-first device is dropping next month",
-        "summary": "While it's not yet clear what kind of product the smartphone startup is cooking up, Nothing's CEO said the product is designed to leverage AI for productivity gains.",
-        "bullets": [
-          "While it's not yet clear what kind of product the smartphone startup is cooking up, Nothing's CEO said the product is designed to leverage AI for..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/04/nothing-ceo-says-companys-mysterious-ai-first-device-is-dropping-next-month/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-04T22:13:16.000Z"
-      },
-      {
-        "id": "ai-787e6b9b",
-        "title": "Almost no one uses AI agents to book their Uber, company says",
-        "summary": "During its busiest week last quarter, Uber said only four people booked a ride using an AI agent.",
-        "bullets": [
-          "During its busiest week last quarter, Uber said only four people booked a ride using an AI agent."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/04/almost-no-one-uses-ai-agents-to-book-their-uber-company-says/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-04T21:56:01.000Z"
-      },
-      {
-        "id": "ai-5488338a",
-        "title": "OpenAI is already trying to shape the 2028 election",
-        "summary": "OpenAI’s Chris Lehane wants AI to define the 2028 election, proposing a new social contract that could benefit Americans while also advancing the AI giant’s own business interests.",
-        "bullets": [
-          "OpenAI’s Chris Lehane wants AI to define the 2028 election, proposing a new social contract that could benefit Americans while also advancing the AI..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/04/openai-is-already-trying-to-shape-the-2028-election/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-04T21:25:44.000Z"
-      },
-      {
-        "id": "ai-5fecffa6",
-        "title": "Meta acquires AI coding startup Conductor",
-        "summary": "The startup allows software engineers to deploy teams of agents to work on various aspects of a project simultaneously.",
-        "bullets": [
-          "The startup allows software engineers to deploy teams of agents to work on various aspects of a project simultaneously."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-04T21:10:56.000Z"
-      },
-      {
-        "id": "world-b79b6f64",
-        "title": "'This is a disaster': Angry Republicans blame Trump for midterms defeat",
-        "summary": "Some Republicans tell the BBC the president's focus on his legacy and indifference to voter concerns cost them.",
-        "bullets": [
-          "Some Republicans tell the BBC the president's focus on his legacy and indifference to voter concerns cost them."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6x29rr8djy3o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-04T13:33:30.000Z"
-      },
-      {
-        "id": "world-a9994f11",
-        "title": "US midterm results a 'victory' for Canadians hopeful of tariff relief",
-        "summary": "With Canada-US trade talks back on, Tuesday’s midterm Democratic wave puts pressure on the White House to come to a deal.",
-        "bullets": [
-          "With Canada-US trade talks back on, Tuesday’s midterm Democratic wave puts pressure on the White House to come to a deal."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqev3mw3e0kdo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-04T18:01:31.000Z"
-      },
-      {
-        "id": "world-a2a920fd",
-        "title": "Ukraine says bodycam video shows deadly Russian double-tap bombing",
-        "summary": "At least 40 people were killed and another 30 may still be under the rubble after Monday's attack on a Ukrainian village, Kyiv says.",
-        "bullets": [
-          "At least 40 people were killed and another 30 may still be under the rubble after Monday's attack on a Ukrainian village, Kyiv says."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c98rz6penv86o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-04T22:48:43.000Z"
-      },
-      {
-        "id": "world-efc4d74e",
-        "title": "French blood storage impacted by freezer hacks as theories swirl about culprits",
-        "summary": "The French Blood Establishment (EFS) said cold rooms storing blood were impacted by hackers.",
-        "bullets": [
-          "The French Blood Establishment (EFS) said cold rooms storing blood were impacted by hackers."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c8vgxyvz6y9ro?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-04T16:26:15.000Z"
-      },
-      {
-        "id": "world-22c5346f",
-        "title": "'Most difficult days of my life' for keeper Owono",
-        "summary": "FC Andorra goalkeeper Jesus Owono puts out a statement through his club, expressing his sorrow and pain after Tenerife forward Jesus de Miguel's death.",
-        "bullets": [
-          "FC Andorra goalkeeper Jesus Owono puts out a statement through his club, expressing his sorrow and pain after Tenerife forward Jesus de Miguel's..."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6zxjz40l280o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-04T16:40:38.000Z"
-      }
-    ]
-  },
-  {
     "date": "2026-11-05",
     "generatedAt": "2026-11-05T23:40:44.234Z",
     "articles": [
@@ -8029,6 +7761,272 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-02T20:42:41.000Z"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "generatedAt": "2026-12-04T04:24:15.204Z",
+    "articles": [
+      {
+        "id": "top-a3a03dbe",
+        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+        "bullets": [
+          "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security..."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-03T23:02:31.000Z"
+      },
+      {
+        "id": "top-fcf7d1f3",
+        "title": "What we learned from Jensen Huang's tense Senate hearing",
+        "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
+        "bullets": [
+          "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the..."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-03T22:57:43.000Z"
+      },
+      {
+        "id": "top-54050122",
+        "title": "Russell Brand lodges appeal after rape and sexual assault convictions",
+        "summary": "The disgraced comedian was convicted in November and is currently serving his sentence at HMP Littlehey.",
+        "bullets": [
+          "The disgraced comedian was convicted in November and is currently serving his sentence at HMP Littlehey."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c63egd49k3x5o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-03T22:10:56.000Z"
+      },
+      {
+        "id": "top-2dbb17fa",
+        "title": "Why are tech firms worried about our online security?",
+        "summary": "OpenAI, Anthropic, Microsoft and Google are among eight major tech firms calling for stronger encryption standards.",
+        "bullets": [
+          "OpenAI, Anthropic, Microsoft and Google are among eight major tech firms calling for stronger encryption standards."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/c9rkgrxn0623o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-03T15:30:34.000Z"
+      },
+      {
+        "id": "top-0a1e68ec",
+        "title": "David Jason says online allegations of being sexual predator are 'nasty and false'",
+        "summary": "The Only Fools and Horses star says he wants to \"put the record straight\" about online rumours, which are \"all lies\".",
+        "bullets": [
+          "The Only Fools and Horses star says he wants to \"put the record straight\" about online rumours, which are \"all lies\"."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6x28yxye5eno?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-03T18:44:02.000Z"
+      },
+      {
+        "id": "tech-3802980f",
+        "title": "The NSA's six steps to prepare for post-quantum cryptography",
+        "summary": "Preparing for quantum-safe encryption means securing today's systems.",
+        "bullets": [
+          "Preparing for quantum-safe encryption means securing today's systems."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-03T22:46:16.000Z"
+      },
+      {
+        "id": "tech-d23dec5c",
+        "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+        "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
+        "bullets": [
+          "Researcher still don't know why tick bites sometimes spark deadly allergic reactions."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-03T22:27:30.000Z"
+      },
+      {
+        "id": "tech-39878fb5",
+        "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+        "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+        "bullets": [
+          "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-03T21:38:30.000Z"
+      },
+      {
+        "id": "tech-9386886a",
+        "title": "Two intact royal tombs discovered in Guatemalan jungle",
+        "summary": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
+        "bullets": [
+          "The find could help resolve a longstanding debate about a crucial period in Maya history."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-03T20:35:00.000Z"
+      },
+      {
+        "id": "tech-37923979",
+        "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+        "summary": "Happy Rocky Day!",
+        "bullets": [
+          "Happy Rocky Day!"
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-03T20:22:32.000Z"
+      },
+      {
+        "id": "ai-eb2fdeac",
+        "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+        "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+        "bullets": [
+          "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump,..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-04T00:35:52.000Z"
+      },
+      {
+        "id": "ai-5d0890fa",
+        "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+        "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+        "bullets": [
+          "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-04T00:14:12.000Z"
+      },
+      {
+        "id": "ai-dab5d75b",
+        "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+        "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+        "bullets": [
+          "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-03T22:22:38.000Z"
+      },
+      {
+        "id": "ai-b9bd7634",
+        "title": "The most important indicator in AI hasn’t turned red yet",
+        "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+        "bullets": [
+          "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-03T19:59:55.000Z"
+      },
+      {
+        "id": "ai-735ef03b",
+        "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+        "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+        "bullets": [
+          "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-03T19:52:11.000Z"
+      },
+      {
+        "id": "world-a3a03dbe",
+        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+        "bullets": [
+          "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security..."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-03T23:02:31.000Z"
+      },
+      {
+        "id": "world-c738a54f",
+        "title": "US 'concerned' by reported plans to fund BBC with streaming service fee",
+        "summary": "The UK government has not confirmed recent speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+        "bullets": [
+          "The UK government has not confirmed recent speculation around extra charges for streaming customers who do not watch live TV or use iPlayer."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-04T03:39:36.000Z"
+      },
+      {
+        "id": "world-48074719",
+        "title": "Carney abandons 2030 climate target as his major projects bill advances",
+        "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+        "bullets": [
+          "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key..."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-04T01:41:18.000Z"
+      },
+      {
+        "id": "world-c608349b",
+        "title": "Number of billionaires hits record high, banking giant says",
+        "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+        "bullets": [
+          "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-04T01:51:56.000Z"
+      },
+      {
+        "id": "world-2c0fc87e",
+        "title": "China seeks to regulate relationships between humans and robots",
+        "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+        "bullets": [
+          "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\"."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-03T18:53:03.000Z"
       }
     ]
   }
