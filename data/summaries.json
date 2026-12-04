@@ -7766,8 +7766,21 @@
   },
   {
     "date": "2026-12-04",
-    "generatedAt": "2026-12-04T14:56:31.850Z",
+    "generatedAt": "2026-12-04T22:32:32.203Z",
     "articles": [
+      {
+        "id": "top-515641b1",
+        "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
+        "summary": "Benjamin Day is handed a life sentence for the \"horrific, premeditated\" murder of Maria Saceanu.",
+        "bullets": [
+          "Benjamin Day is handed a life sentence for the \"horrific, premeditated\" murder of Maria Saceanu."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-04T15:32:43.000Z"
+      },
       {
         "id": "top-453e813f",
         "title": "'Dexter' killer binge-watched every episode one summer - months later he murdered a woman",
@@ -7782,21 +7795,21 @@
         "publishedAt": "2026-12-04T13:27:20.000Z"
       },
       {
-        "id": "top-19f7a2ed",
-        "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
-        "summary": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in Sarov.",
+        "id": "top-60cfba8e",
+        "title": "Five killed in explosion at Russian nuclear centre, officials say",
+        "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
         "bullets": [
-          "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in Sarov."
+          "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility."
         ],
         "source": "BBC News",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-04T13:27:11.000Z"
+        "publishedAt": "2026-12-04T18:19:52.000Z"
       },
       {
-        "id": "top-5c683cda",
-        "title": "Watch: What we know about deadly accident at Russian nuclear centre",
+        "id": "top-5d3e5e52",
+        "title": "Watch: What we know about deadly accident at nuclear research centre in Sarov",
         "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
         "bullets": [
           "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said."
@@ -7808,95 +7821,121 @@
         "publishedAt": "2026-12-04T14:19:25.000Z"
       },
       {
-        "id": "top-2f2bfc97",
-        "title": "Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop",
-        "summary": "Parcel thefts from doorsteps almost never results in an arrest, figures from police forces suggest.",
+        "id": "top-dafafa2f",
+        "title": "Moscow's claims of Burnham-Macron call 'a new low', say UK and France",
+        "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
         "bullets": [
-          "Parcel thefts from doorsteps almost never results in an arrest, figures from police forces suggest."
+          "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-04T13:30:23.000Z"
+        "publishedAt": "2026-12-04T18:34:47.000Z"
       },
       {
-        "id": "top-14501270",
-        "title": "Watch: Packages stolen from doorways tracked by BBC",
-        "summary": "Most investigations into doorstep crimes are closed without an identified suspect, police figures suggest.",
+        "id": "tech-7f818490",
+        "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+        "summary": "LA used 100+ people and 2 helicopters in search for man.",
         "bullets": [
-          "Most investigations into doorstep crimes are closed without an identified suspect, police figures suggest."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cm752x3l25eno?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-04T05:59:48.000Z"
-      },
-      {
-        "id": "tech-e82a368d",
-        "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
-        "summary": "Help yourself to prizes by helping us raise money for good causes.",
-        "bullets": [
-          "Help yourself to prizes by helping us raise money for good causes."
+          "LA used 100+ people and 2 helicopters in search for man."
         ],
         "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
         "category": "tech",
         "imageUrl": null,
-        "publishedAt": "2026-12-04T12:00:10.000Z"
+        "publishedAt": "2026-12-04T22:14:15.000Z"
       },
       {
-        "id": "tech-3802980f",
-        "title": "The NSA's six steps to prepare for post-quantum cryptography",
-        "summary": "Preparing for quantum-safe encryption means securing today's systems.",
+        "id": "tech-9d4028e0",
+        "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+        "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
         "bullets": [
-          "Preparing for quantum-safe encryption means securing today's systems."
+          "Jensen Huang wants to believe Nvidia did nothing wrong."
         ],
         "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
         "category": "tech",
         "imageUrl": null,
-        "publishedAt": "2026-12-03T22:46:16.000Z"
+        "publishedAt": "2026-12-04T21:12:07.000Z"
       },
       {
-        "id": "tech-d23dec5c",
-        "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
-        "summary": "Researchers still don't know why tick bites sometimes spark deadly allergic reactions.",
+        "id": "tech-980566f3",
+        "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+        "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
         "bullets": [
-          "Researchers still don't know why tick bites sometimes spark deadly allergic reactions."
+          "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”"
         ],
         "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+        "sourceUrl": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
         "category": "tech",
         "imageUrl": null,
-        "publishedAt": "2026-12-03T22:27:30.000Z"
+        "publishedAt": "2026-12-04T20:37:49.000Z"
       },
       {
-        "id": "tech-39878fb5",
-        "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-        "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+        "id": "tech-709c76ea",
+        "title": "Chrome will stop trusting popular HTTPS certificates in March",
+        "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
         "bullets": [
-          "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold."
+          "Google is suddenly hitting the gas on post-quantum HTTPS."
         ],
         "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+        "sourceUrl": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
         "category": "tech",
         "imageUrl": null,
-        "publishedAt": "2026-12-03T21:38:30.000Z"
+        "publishedAt": "2026-12-04T20:09:20.000Z"
       },
       {
-        "id": "tech-9386886a",
-        "title": "Two intact royal tombs discovered in Guatemalan jungle",
-        "summary": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
+        "id": "tech-e7c699aa",
+        "title": "Ars Live: How to make sure AI benefits society",
+        "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
         "bullets": [
-          "The find could help resolve a longstanding debate about a crucial period in Maya history."
+          "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
         ],
         "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+        "sourceUrl": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
         "category": "tech",
         "imageUrl": null,
-        "publishedAt": "2026-12-03T20:35:00.000Z"
+        "publishedAt": "2026-12-04T19:48:39.000Z"
+      },
+      {
+        "id": "ai-9f795b86",
+        "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+        "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+        "bullets": [
+          "TSMC is going to pour another $100 billion into its new Arizona chip factory."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-04T22:07:35.000Z"
+      },
+      {
+        "id": "ai-2b5d4a9d",
+        "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+        "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+        "bullets": [
+          "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-04T21:02:42.000Z"
+      },
+      {
+        "id": "ai-6eb42576",
+        "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+        "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+        "bullets": [
+          "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-04T18:52:15.000Z"
       },
       {
         "id": "ai-6cbe30c9",
@@ -7925,56 +7964,17 @@
         "publishedAt": "2026-12-04T00:35:52.000Z"
       },
       {
-        "id": "ai-5d0890fa",
-        "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-        "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+        "id": "world-60cfba8e",
+        "title": "Five killed in explosion at Russian nuclear centre, officials say",
+        "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
         "bullets": [
-          "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-12-04T00:14:12.000Z"
-      },
-      {
-        "id": "ai-dab5d75b",
-        "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-        "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-        "bullets": [
-          "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-12-03T22:22:38.000Z"
-      },
-      {
-        "id": "ai-b9bd7634",
-        "title": "The most important indicator in AI hasn’t turned red yet",
-        "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-        "bullets": [
-          "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-12-03T19:59:55.000Z"
-      },
-      {
-        "id": "world-19f7a2ed",
-        "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
-        "summary": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in Sarov.",
-        "bullets": [
-          "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in Sarov."
+          "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility."
         ],
         "source": "BBC News",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-04T13:27:11.000Z"
+        "publishedAt": "2026-12-04T18:19:52.000Z"
       },
       {
         "id": "world-a3ce9588",
@@ -7987,46 +7987,46 @@
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-04T14:36:12.000Z"
+        "publishedAt": "2026-12-04T21:13:36.000Z"
       },
       {
-        "id": "world-f292e450",
-        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-        "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
+        "id": "world-ece9ad7a",
+        "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+        "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
         "bullets": [
-          "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death."
+          "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his..."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-04T04:38:48.000Z"
+        "publishedAt": "2026-12-04T22:26:29.000Z"
       },
       {
-        "id": "world-7e2b6cdd",
-        "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-        "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
+        "id": "world-9d8f5731",
+        "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+        "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
         "bullets": [
-          "There has been a backlash against extending the TV licence to cover streaming services."
+          "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-04T12:00:42.000Z"
+        "publishedAt": "2026-12-04T19:02:19.000Z"
       },
       {
-        "id": "world-5d16af5e",
-        "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-        "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+        "id": "world-1bc7badb",
+        "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+        "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
         "bullets": [
-          "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro."
+          "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-04T04:22:31.000Z"
+        "publishedAt": "2026-12-04T18:34:47.000Z"
       }
     ]
   }
