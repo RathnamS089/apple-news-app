@@ -1,271 +1,5 @@
 [
   {
-    "date": "2026-11-05",
-    "generatedAt": "2026-11-05T23:40:44.234Z",
-    "articles": [
-      {
-        "id": "top-f948612a",
-        "title": "Russell Brand found guilty of rape and sexual assault",
-        "summary": "Brand is told to expect a prison sentence \"of some length\" and faces more rape allegations, it can now be reported.",
-        "bullets": [
-          "Brand is told to expect a prison sentence \"of some length\" and faces more rape allegations, it can now be reported."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckyvrze96y70o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-05T18:28:35.000Z"
-      },
-      {
-        "id": "top-90f2eb28",
-        "title": "Watch: Met Police release Brand interview footage",
-        "summary": "Brand was found guilty of one count of rape and three sexual assaults at Southwark Crown Court.",
-        "bullets": [
-          "Brand was found guilty of one count of rape and three sexual assaults at Southwark Crown Court."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/c693ze38vywxo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-05T16:01:56.000Z"
-      },
-      {
-        "id": "top-61726ecf",
-        "title": "Major tech stocks plunge as US midterms add to fears of AI slowdown",
-        "summary": "The market has been reacting to possible tougher scrutiny of data centre construction and the AI industry following the US midterms",
-        "bullets": [
-          "The market has been reacting to possible tougher scrutiny of data centre construction and the AI industry following the US midterms"
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmn04705rd8jo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-05T23:21:34.000Z"
-      },
-      {
-        "id": "top-a2fdda02",
-        "title": "Henry Nowak’s killer has minimum term increased to 25 years by Court of Appeal",
-        "summary": "Judges ruled Vickrum Digwa's original term was unduly lenient and refused his bid to have it cut.",
-        "bullets": [
-          "Judges ruled Vickrum Digwa's original term was unduly lenient and refused his bid to have it cut."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmwy9z5423p2o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-05T18:53:47.000Z"
-      },
-      {
-        "id": "top-e9fe5194",
-        "title": "California governor commutes sentences for state's 548 death row inmates",
-        "summary": "California has historically had the largest population of people on death row in the US.",
-        "bullets": [
-          "California has historically had the largest population of people on death row in the US."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqrkyyd2j8mvo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-05T23:09:33.000Z"
-      },
-      {
-        "id": "tech-ac93f6de",
-        "title": "Sony revives the original Walkman headphones, adds USB-C",
-        "summary": "Orange ear cushions included.",
-        "bullets": [
-          "Orange ear cushions included."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/11/sony-adds-usb-c-to-its-70s-era-mdr-3-walkman-headphones/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-05T21:56:36.000Z"
-      },
-      {
-        "id": "tech-fe37a5fd",
-        "title": "Google: Schools can keep search while skipping Gemini, but AI search is non-negotiable",
-        "summary": "Google is technically offering schools more choice but not the choices anyone wants.",
-        "bullets": [
-          "Google is technically offering schools more choice but not the choices anyone wants."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/ai/2026/11/google-schools-can-keep-search-while-skipping-gemini-but-ai-search-is-non-negotiable/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-05T21:40:36.000Z"
-      },
-      {
-        "id": "tech-0e616732",
-        "title": "Lawsuit: Man introduced his wife to ChatGPT. She used it to plan his murder.",
-        "summary": "Bitter energy drinks turned out to be ChatGPT-steered poisoning, lawsuit says.",
-        "bullets": [
-          "Bitter energy drinks turned out to be ChatGPT-steered poisoning, lawsuit says."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/tech-policy/2026/11/lawsuit-man-introduced-his-wife-to-chatgpt-she-used-it-to-plan-his-murder/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-05T21:39:40.000Z"
-      },
-      {
-        "id": "tech-85e64583",
-        "title": "BMW bumps battery for the better: The 2027 i7 60 xDrive, driven",
-        "summary": "BMW has updated its flagship sedan with the newest EV and infotainment tech.",
-        "bullets": [
-          "BMW has updated its flagship sedan with the newest EV and infotainment tech."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/cars/2026/11/bmw-bumps-battery-for-the-better-the-2027-i7-60-xdrive-driven/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-05T20:45:50.000Z"
-      },
-      {
-        "id": "tech-cfb946c2",
-        "title": "Software squeezes more data out of Webb Telescope for imaging exoplanets",
-        "summary": "Software optimizes a physical model of the telescope to reduce noise.",
-        "bullets": [
-          "Software optimizes a physical model of the telescope to reduce noise."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/science/2026/11/getting-software-to-help-block-out-a-star-so-we-can-see-exoplanets/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-05T19:59:22.000Z"
-      },
-      {
-        "id": "ai-b0ef8d8a",
-        "title": "Airbnb says it’s launching an AI travel agent in the first half of 2027",
-        "summary": "Airbnb says its upcoming AI agent will help travelers plan trips, compare options, manage bookings, and get assistance throughout their stay.",
-        "bullets": [
-          "Airbnb says its upcoming AI agent will help travelers plan trips, compare options, manage bookings, and get assistance throughout their stay."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/05/airbnb-says-its-launching-an-ai-travel-agent-in-the-first-half-of-2027/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-05T22:40:55.000Z"
-      },
-      {
-        "id": "ai-0b520b8b",
-        "title": "Meta says US users can now video chat with their Muse AI avatar",
-        "summary": "Meta's AI agent can now take calls as a customizable animated avatar, ahead of the launch of a Tamagotchi-like wearable designed to bring Muse to life.",
-        "bullets": [
-          "Meta's AI agent can now take calls as a customizable animated avatar, ahead of the launch of a Tamagotchi-like wearable designed to bring Muse to..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/05/meta-says-us-users-can-now-video-chat-with-their-muse-ai-avatar/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-05T19:48:28.000Z"
-      },
-      {
-        "id": "ai-94530d76",
-        "title": "Meta warns that election backlash against data centers could make AI expansion harder",
-        "summary": "Meta warns that growing political opposition to data centers could threaten future AI investments, as communities push back against massive infrastructure projects.",
-        "bullets": [
-          "Meta warns that growing political opposition to data centers could threaten future AI investments, as communities push back against massive..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/05/metas-warns-that-election-backlash-against-data-centers-could-make-ai-expansion-harder/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-05T19:12:39.000Z"
-      },
-      {
-        "id": "ai-7a333a00",
-        "title": "OpenAI released a new cybersecurity model. Is that enough?",
-        "summary": "OpenAI's newest cybersecurity model comes out as AI labs face scrutiny of their work to protect digital infrastructure.",
-        "bullets": [
-          "OpenAI's newest cybersecurity model comes out as AI labs face scrutiny of their work to protect digital infrastructure."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/05/openai-released-a-new-cybersecurity-model-is-that-enough/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-05T19:06:12.000Z"
-      },
-      {
-        "id": "ai-c9351a52",
-        "title": "OpenAI president Greg Brockman says company could be IPO ready in 2027",
-        "summary": "Speaking at a Wall Street Journal tech conference on Wednesday, the executive touted how the company had been gaining ground in the enterprise market, where rival Anthropic had already successfully made inroads.",
-        "bullets": [
-          "Speaking at a Wall Street Journal tech conference on Wednesday, the executive touted how the company had been gaining ground in the enterprise market, where rival Anthropic had already successfully made inroads."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/05/openai-president-greg-brockman-says-company-could-be-ipo-ready-in-2027/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-05T18:02:27.000Z"
-      },
-      {
-        "id": "world-61726ecf",
-        "title": "Major tech stocks plunge as US midterms add to fears of AI slowdown",
-        "summary": "The market has been reacting to possible tougher scrutiny of data centre construction and the AI industry following the US midterms",
-        "bullets": [
-          "The market has been reacting to possible tougher scrutiny of data centre construction and the AI industry following the US midterms"
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmn04705rd8jo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-05T23:21:34.000Z"
-      },
-      {
-        "id": "world-0189657d",
-        "title": "Hoax bomb threats target European airlines and airports for second time in a week",
-        "summary": "At least 21 flights across Europe are affected in what the UK government calls a \"malicious hoax threat\".",
-        "bullets": [
-          "At least 21 flights across Europe are affected in what the UK government calls a \"malicious hoax threat\"."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmpqg08nz3pqo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-05T17:39:48.000Z"
-      },
-      {
-        "id": "world-e9fe5194",
-        "title": "California governor commutes sentences for state's 548 death row inmates",
-        "summary": "California has historically had the largest population of people on death row in the US.",
-        "bullets": [
-          "California has historically had the largest population of people on death row in the US."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqrkyyd2j8mvo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-05T23:09:33.000Z"
-      },
-      {
-        "id": "world-b9d80696",
-        "title": "French protests see numbers surge as unions join strikes over high cost of living",
-        "summary": "The interior ministry estimates 600,000 people joined protests across France, while the unions say the number was far higher.",
-        "bullets": [
-          "The interior ministry estimates 600,000 people joined protests across France, while the unions say the number was far higher."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckx2qzv835pgo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-05T17:59:53.000Z"
-      },
-      {
-        "id": "world-d2f9358e",
-        "title": "Paraguay President Santiago Peña resigns after bank collapse",
-        "summary": "The move follows a bank collapse and after the lower house of congress voted in favour of pursuing an impeachment trial against him.",
-        "bullets": [
-          "The move follows a bank collapse and after the lower house of congress voted in favour of pursuing an impeachment trial against him."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6p9g39vln3yo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-05T17:40:40.000Z"
-      }
-    ]
-  },
-  {
     "date": "2026-11-06",
     "generatedAt": "2026-11-06T23:13:20.701Z",
     "articles": [
@@ -8027,6 +7761,272 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-04T18:34:47.000Z"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "generatedAt": "2026-12-05T07:55:10.345Z",
+    "articles": [
+      {
+        "id": "top-8531fa5c",
+        "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+        "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+        "bullets": [
+          "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T06:57:02.000Z"
+      },
+      {
+        "id": "top-3182d540",
+        "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
+        "summary": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
+        "bullets": [
+          "Karen Booth carried out operations she was not skilled enough to perform, an investigation found."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T06:05:01.000Z"
+      },
+      {
+        "id": "top-de74fcd1",
+        "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+        "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+        "bullets": [
+          "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of..."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T03:44:06.000Z"
+      },
+      {
+        "id": "top-f8d9d32c",
+        "title": "Militants attack Pakistan mine and seize dozens of hostages including Australians",
+        "summary": "Some 30 people were reportedly taken hostage at the Reko Diq copper mine in southwestern Pakistan.",
+        "bullets": [
+          "Some 30 people were reportedly taken hostage at the Reko Diq copper mine in southwestern Pakistan."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T07:13:38.000Z"
+      },
+      {
+        "id": "top-515641b1",
+        "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
+        "summary": "Benjamin Day is handed a life sentence for the \"horrific, premeditated\" murder of Maria Saceanu.",
+        "bullets": [
+          "Benjamin Day is handed a life sentence for the \"horrific, premeditated\" murder of Maria Saceanu."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-04T15:32:43.000Z"
+      },
+      {
+        "id": "tech-5098851f",
+        "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+        "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+        "bullets": [
+          "Large companies must offer a real person within 15 minutes or schedule a call."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-04T22:52:03.000Z"
+      },
+      {
+        "id": "tech-7f818490",
+        "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+        "summary": "LA used 100+ people and 2 helicopters in search for man.",
+        "bullets": [
+          "LA used 100+ people and 2 helicopters in search for man."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-04T22:14:15.000Z"
+      },
+      {
+        "id": "tech-9d4028e0",
+        "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+        "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+        "bullets": [
+          "Jensen Huang wants to believe Nvidia did nothing wrong."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-04T21:12:07.000Z"
+      },
+      {
+        "id": "tech-980566f3",
+        "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+        "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+        "bullets": [
+          "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”"
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-04T20:37:49.000Z"
+      },
+      {
+        "id": "tech-709c76ea",
+        "title": "Chrome will stop trusting popular HTTPS certificates in March",
+        "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+        "bullets": [
+          "Google is suddenly hitting the gas on post-quantum HTTPS."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-04T20:09:20.000Z"
+      },
+      {
+        "id": "ai-66225712",
+        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+        "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+        "bullets": [
+          "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T01:29:08.000Z"
+      },
+      {
+        "id": "ai-d4489f31",
+        "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+        "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+        "bullets": [
+          "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T00:14:47.000Z"
+      },
+      {
+        "id": "ai-9f795b86",
+        "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+        "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+        "bullets": [
+          "TSMC is going to pour another $100 billion into its new Arizona chip factory."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-04T22:07:35.000Z"
+      },
+      {
+        "id": "ai-2b5d4a9d",
+        "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+        "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+        "bullets": [
+          "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-04T21:02:42.000Z"
+      },
+      {
+        "id": "ai-6eb42576",
+        "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+        "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+        "bullets": [
+          "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-04T18:52:15.000Z"
+      },
+      {
+        "id": "world-de74fcd1",
+        "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+        "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+        "bullets": [
+          "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of..."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T03:44:06.000Z"
+      },
+      {
+        "id": "world-70ee3c9a",
+        "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+        "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+        "bullets": [
+          "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T05:25:10.000Z"
+      },
+      {
+        "id": "world-045aa3c7",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+        "bullets": [
+          "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T03:57:42.000Z"
+      },
+      {
+        "id": "world-ece9ad7a",
+        "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+        "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+        "bullets": [
+          "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his..."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T03:48:08.000Z"
+      },
+      {
+        "id": "world-9d8f5731",
+        "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+        "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+        "bullets": [
+          "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-04T19:02:19.000Z"
       }
     ]
   }
