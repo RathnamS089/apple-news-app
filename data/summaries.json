@@ -7766,8 +7766,21 @@
   },
   {
     "date": "2026-12-05",
-    "generatedAt": "2026-12-05T07:55:10.345Z",
+    "generatedAt": "2026-12-05T18:04:03.088Z",
     "articles": [
+      {
+        "id": "top-fa0dac5d",
+        "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+        "summary": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
+        "bullets": [
+          "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory..."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T12:57:42.000Z"
+      },
       {
         "id": "top-8531fa5c",
         "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
@@ -7779,7 +7792,20 @@
         "sourceUrl": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-05T06:57:02.000Z"
+        "publishedAt": "2026-12-05T10:59:40.000Z"
+      },
+      {
+        "id": "top-844d8057",
+        "title": "Man Utd game goes ahead after fan protest blocked team bus",
+        "summary": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.",
+        "bullets": [
+          "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the..."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T16:38:39.000Z"
       },
       {
         "id": "top-3182d540",
@@ -7792,46 +7818,33 @@
         "sourceUrl": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-05T06:05:01.000Z"
+        "publishedAt": "2026-12-05T08:53:14.000Z"
       },
       {
-        "id": "top-de74fcd1",
-        "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-        "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+        "id": "top-84ea0cba",
+        "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+        "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
         "bullets": [
-          "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of..."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-05T03:44:06.000Z"
-      },
-      {
-        "id": "top-f8d9d32c",
-        "title": "Militants attack Pakistan mine and seize dozens of hostages including Australians",
-        "summary": "Some 30 people were reportedly taken hostage at the Reko Diq copper mine in southwestern Pakistan.",
-        "bullets": [
-          "Some 30 people were reportedly taken hostage at the Reko Diq copper mine in southwestern Pakistan."
+          "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
         ],
         "source": "BBC News",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-05T07:13:38.000Z"
+        "publishedAt": "2026-12-05T17:18:22.000Z"
       },
       {
-        "id": "top-515641b1",
-        "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
-        "summary": "Benjamin Day is handed a life sentence for the \"horrific, premeditated\" murder of Maria Saceanu.",
+        "id": "tech-ffb9421d",
+        "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+        "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
         "bullets": [
-          "Benjamin Day is handed a life sentence for the \"horrific, premeditated\" murder of Maria Saceanu."
+          "Researchers say one in four recommended videos violated TikTok's own safety policies."
         ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+        "category": "tech",
         "imageUrl": null,
-        "publishedAt": "2026-12-04T15:32:43.000Z"
+        "publishedAt": "2026-12-05T12:00:40.000Z"
       },
       {
         "id": "tech-5098851f",
@@ -7886,17 +7899,17 @@
         "publishedAt": "2026-12-04T20:37:49.000Z"
       },
       {
-        "id": "tech-709c76ea",
-        "title": "Chrome will stop trusting popular HTTPS certificates in March",
-        "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+        "id": "ai-689e5b3d",
+        "title": "Jensen Huang does not recall",
+        "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
         "bullets": [
-          "Google is suddenly hitting the gas on post-quantum HTTPS."
+          "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
         ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
-        "category": "tech",
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+        "category": "ai",
         "imageUrl": null,
-        "publishedAt": "2026-12-04T20:09:20.000Z"
+        "publishedAt": "2026-12-05T16:45:11.000Z"
       },
       {
         "id": "ai-66225712",
@@ -7951,43 +7964,30 @@
         "publishedAt": "2026-12-04T21:02:42.000Z"
       },
       {
-        "id": "ai-6eb42576",
-        "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-        "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+        "id": "world-84ea0cba",
+        "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+        "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
         "bullets": [
-          "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-12-04T18:52:15.000Z"
-      },
-      {
-        "id": "world-de74fcd1",
-        "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-        "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
-        "bullets": [
-          "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of..."
+          "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-05T03:44:06.000Z"
+        "publishedAt": "2026-12-05T17:18:22.000Z"
       },
       {
-        "id": "world-70ee3c9a",
-        "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-        "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+        "id": "world-3727c09f",
+        "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+        "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
         "bullets": [
-          "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat."
+          "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-05T05:25:10.000Z"
+        "publishedAt": "2026-12-05T10:04:08.000Z"
       },
       {
         "id": "world-045aa3c7",
@@ -8000,7 +8000,20 @@
         "sourceUrl": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-05T03:57:42.000Z"
+        "publishedAt": "2026-12-05T12:28:39.000Z"
+      },
+      {
+        "id": "world-2e8ce5ff",
+        "title": "Highway tunnel fire in China kills 26, state media reports",
+        "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+        "bullets": [
+          "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T06:05:38.000Z"
       },
       {
         "id": "world-ece9ad7a",
@@ -8014,19 +8027,6 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-05T03:48:08.000Z"
-      },
-      {
-        "id": "world-9d8f5731",
-        "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-        "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
-        "bullets": [
-          "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-04T19:02:19.000Z"
       }
     ]
   }
