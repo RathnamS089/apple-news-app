@@ -1,278 +1,5 @@
 [
   {
-    "date": "2026-11-06",
-    "generatedAt": "2026-11-06T23:13:20.701Z",
-    "articles": [
-      {
-        "id": "top-091ec191",
-        "title": "Meghan's father Thomas Markle appears in court over child sex abuse material",
-        "summary": "The 82-year-old was arrested in Florida after the FBI searched two Los Angeles-area storage units he rented.",
-        "bullets": [
-          "The 82-year-old was arrested in Florida after the FBI searched two Los Angeles-area storage units he rented."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqgkvv8m8pgyo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T21:26:56.000Z"
-      },
-      {
-        "id": "top-42505e95",
-        "title": "Brand's barrister refers himself to regulator after report he confronted journalist",
-        "summary": "Ian Winter allegedly confronted a reporter outside court who had investigated the comedian.",
-        "bullets": [
-          "Ian Winter allegedly confronted a reporter outside court who had investigated the comedian."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c8kgee9yxvn7o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T16:49:31.000Z"
-      },
-      {
-        "id": "top-e511a3b2",
-        "title": "How 2000s lad culture helped Russell Brand to hide in plain sight",
-        "summary": "The behaviour that formed the backdrop to Brand's prosecution also helped elevate him, writes the BBC's media editor Katie Razzall.",
-        "bullets": [
-          "The behaviour that formed the backdrop to Brand's prosecution also helped elevate him, writes the BBC's media editor Katie Razzall."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4g1jqwylvgo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T12:16:44.000Z"
-      },
-      {
-        "id": "top-8902f9cf",
-        "title": "Trump replaces White House chief of staff days after Republicans suffer midterm defeats",
-        "summary": "Miller, considered the architect of Trump's hard-line immigration policy, will move into the role on Monday.",
-        "bullets": [
-          "Miller, considered the architect of Trump's hard-line immigration policy, will move into the role on Monday."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm9qzz5x9g5yo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T20:11:45.000Z"
-      },
-      {
-        "id": "top-5c85c1b3",
-        "title": "New wave of bomb threats hit European airlines",
-        "summary": "No link has been established between the threats against the airlines and those against the media outlets.",
-        "bullets": [
-          "No link has been established between the threats against the airlines and those against the media outlets."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq62yy064vjpo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T15:25:35.000Z"
-      },
-      {
-        "id": "tech-79f76099",
-        "title": "Chainalysis says hackers stole credentials and tokens for all of its customers",
-        "summary": "Company said a \"multifront cyberattack\" included AI agents and an on-path data snatch.",
-        "bullets": [
-          "Company said a \"multifront cyberattack\" included AI agents and an on-path data snatch."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T20:56:41.000Z"
-      },
-      {
-        "id": "tech-03d6c540",
-        "title": "Earth's churning mantle may have created the Great Unconformity",
-        "summary": "Explaining the Great Unconformity, where Cambrian deposits sit on top of older rocks.",
-        "bullets": [
-          "Explaining the Great Unconformity, where Cambrian deposits sit on top of older rocks."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/science/2026/11/earths-churning-mantle-may-have-created-the-great-unconformity/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T20:24:20.000Z"
-      },
-      {
-        "id": "tech-f8cc4159",
-        "title": "Nvidia hardware worth $11.4M vanished between Oakland and Texas",
-        "summary": "6 pallets of hardware vanished en route to Texas, with no arrests 2 months later.",
-        "bullets": [
-          "6 pallets of hardware vanished en route to Texas, with no arrests 2 months later."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/11/nvidia-hardware-worth-11-4m-vanished-between-oakland-and-texas/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T20:05:30.000Z"
-      },
-      {
-        "id": "tech-71afb82b",
-        "title": "Developer ends lucrative screensaver deal with Roku because Fox bought it",
-        "summary": "Developer: “I can’t be part of the Fox world.”",
-        "bullets": [
-          "Developer: “I can’t be part of the Fox world.”"
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/11/artist-pulls-popular-screensaver-from-roku-os-because-of-fox-acquisition/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T19:50:18.000Z"
-      },
-      {
-        "id": "tech-1e4fa00a",
-        "title": "FAA to finally ditch floppy disks in what it calls \"historic\" tech upgrade",
-        "summary": "FAA information display systems to be floppy-free at 435 sites by end of 2028.",
-        "bullets": [
-          "FAA information display systems to be floppy-free at 435 sites by end of 2028."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/tech-policy/2026/11/faa-to-finally-ditch-floppy-disks-in-what-it-calls-historic-tech-upgrade/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T19:12:28.000Z"
-      },
-      {
-        "id": "ai-4fbd5678",
-        "title": "OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation",
-        "summary": "OpenAI has reportedly raised an additional $11 billion as part of a funding round that hasn't closed yet but is expected to in the coming weeks.",
-        "bullets": [
-          "OpenAI has reportedly raised an additional $11 billion as part of a funding round that hasn't closed yet but is expected to in the coming weeks."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T22:53:46.000Z"
-      },
-      {
-        "id": "ai-d69f63c2",
-        "title": "Hundreds of Artex AI hacking tools found publicly exposed to the web",
-        "summary": "Security researchers found hundreds of servers hosting the penetration testing tool Artex exposed to the internet, allowing anyone access to the hacking tool.",
-        "bullets": [
-          "Security researchers found hundreds of servers hosting the penetration testing tool Artex exposed to the internet, allowing anyone access to the..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T18:44:38.000Z"
-      },
-      {
-        "id": "ai-7066086b",
-        "title": "Meta introduces Spaces, a new way to collaborate with your Muse agent",
-        "summary": "Meta's Muse agents continue to get new features and integrations. Spaces promises to be a new way to interact with the AI helpers.",
-        "bullets": [
-          "Meta's Muse agents continue to get new features and integrations.",
-          "Spaces promises to be a new way to interact with the AI helpers."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T18:44:20.000Z"
-      },
-      {
-        "id": "ai-63450cd7",
-        "title": "How a Blue Wave midterm might reshape the AI industry",
-        "summary": "Democrats’ historic victories in this week’s U.S. midterm elections could also transform the tech industry. The public voted on 41 data center-related ballot measures on Tuesday — in all but one, the majority voted to impose more restrictions on...",
-        "bullets": [
-          "Democrats’ historic victories in this week’s U.S.",
-          "midterm elections could also transform the tech industry.",
-          "The public voted on 41 data center-related ballot measures on Tuesday — in all but one, the majority voted to impose more restrictions on data center...",
-          "And even when data centers weren’t on the ballot directly, they were a [&#8230;]"
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/podcast/how-a-blue-wave-midterm-might-reshape-the-ai-industry/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T18:00:00.000Z"
-      },
-      {
-        "id": "ai-081a8791",
-        "title": "After the midterms, is the AI industry in for a rough two years?",
-        "summary": "Democrats’ historic victories in this week’s U.S. midterm elections could also transform the tech industry. The public voted on 41 data center-related ballot measures on Tuesday — in all but one, the majority voted to impose more restrictions on...",
-        "bullets": [
-          "Democrats’ historic victories in this week’s U.S.",
-          "midterm elections could also transform the tech industry.",
-          "The public voted on 41 data center-related ballot measures on Tuesday — in all but one, the majority voted to impose more restrictions on data center...",
-          "And even when data centers weren’t on the ballot directly, they were a [&#8230;]"
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/video/after-the-midterms-is-the-ai-industry-in-for-a-rough-two-years/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T17:23:52.000Z"
-      },
-      {
-        "id": "world-d9531b43",
-        "title": "AI stocks climb after trillions wiped from market values",
-        "summary": "Investors had been selling off tech shares in part due to concerns the Democrat election victory would mean slower AI development.",
-        "bullets": [
-          "Investors had been selling off tech shares in part due to concerns the Democrat election victory would mean slower AI development."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c35ynnpzdq51o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T21:06:25.000Z"
-      },
-      {
-        "id": "world-8d1ef285",
-        "title": "Four midterms takeaways for 2028 White House race",
-        "summary": "The buzz about the presidential election is already under way - here's what we learned this week.",
-        "bullets": [
-          "The buzz about the presidential election is already under way - here's what we learned this week."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq1m41n3v7mmo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T16:12:22.000Z"
-      },
-      {
-        "id": "world-5c7933bd",
-        "title": "Two dead after bus crashes in France, officials say",
-        "summary": "One child and one young adult were killed in the crash, local authorities say, with more injured.",
-        "bullets": [
-          "One child and one young adult were killed in the crash, local authorities say, with more injured."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmly00l4p3lwo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T15:33:52.000Z"
-      },
-      {
-        "id": "world-5c85c1b3",
-        "title": "New wave of bomb threats hit European airlines",
-        "summary": "No link has been established between the threats against the airlines and those against the media outlets.",
-        "bullets": [
-          "No link has been established between the threats against the airlines and those against the media outlets."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq62yy064vjpo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T15:25:35.000Z"
-      },
-      {
-        "id": "world-86453510",
-        "title": "Kenyan doomsday cult leader given life sentence for murdering 191 people",
-        "summary": "Paul Mackenzie ordered his followers to starve their children to death in a forest so they could \"meet Jesus\".",
-        "bullets": [
-          "Paul Mackenzie ordered his followers to starve their children to death in a forest so they could \"meet Jesus\"."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm5yne5984l0o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T14:46:03.000Z"
-      }
-    ]
-  },
-  {
     "date": "2026-11-07",
     "generatedAt": "2026-11-07T19:27:50.847Z",
     "articles": [
@@ -8027,6 +7754,272 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-05T03:48:08.000Z"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "generatedAt": "2026-12-06T00:10:33.218Z",
+    "articles": [
+      {
+        "id": "top-aadcf5ab",
+        "title": "US military executes Fort Hood attacker by firing squad",
+        "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+        "bullets": [
+          "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T21:48:29.000Z"
+      },
+      {
+        "id": "top-fa0dac5d",
+        "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+        "summary": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
+        "bullets": [
+          "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory..."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T12:57:42.000Z"
+      },
+      {
+        "id": "top-61601e0e",
+        "title": "Watch: What we know about attack on Pakistan mine",
+        "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+        "bullets": [
+          "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities..."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T22:59:01.000Z"
+      },
+      {
+        "id": "top-53657ea1",
+        "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+        "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+        "bullets": [
+          "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T20:56:26.000Z"
+      },
+      {
+        "id": "top-acb78b5f",
+        "title": "After the Burnham bounce, is this week the government's first wobble?",
+        "summary": "After the delay to the decision on Rosebank oil field, some are wondering if Burnham has the appetite for the tough stuff, writes Laura Kuenssberg",
+        "bullets": [
+          "After the delay to the decision on Rosebank oil field, some are wondering if Burnham has the appetite for the tough stuff, writes Laura Kuenssberg"
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T13:30:12.000Z"
+      },
+      {
+        "id": "tech-19073012",
+        "title": "US official: China tested a new kind of space weapon nobody else has",
+        "summary": "\"China appears to have done something the United States has not done.\"",
+        "bullets": [
+          "\"China appears to have done something the United States has not done.\""
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T20:24:32.000Z"
+      },
+      {
+        "id": "tech-ffb9421d",
+        "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+        "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
+        "bullets": [
+          "Researchers say one in four recommended videos violated TikTok's own safety policies."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T12:00:40.000Z"
+      },
+      {
+        "id": "tech-5098851f",
+        "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+        "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+        "bullets": [
+          "Large companies must offer a real person within 15 minutes or schedule a call."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-04T22:52:03.000Z"
+      },
+      {
+        "id": "tech-7f818490",
+        "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+        "summary": "LA used 100+ people and 2 helicopters in search for man.",
+        "bullets": [
+          "LA used 100+ people and 2 helicopters in search for man."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-04T22:14:15.000Z"
+      },
+      {
+        "id": "tech-9d4028e0",
+        "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+        "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+        "bullets": [
+          "Jensen Huang wants to believe Nvidia did nothing wrong."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-04T21:12:07.000Z"
+      },
+      {
+        "id": "ai-4de2fd8e",
+        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+        "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+        "bullets": [
+          "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T20:22:40.000Z"
+      },
+      {
+        "id": "ai-eca9a869",
+        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+        "bullets": [
+          "YouTube stopped short of removing or fully demonetizing AI-generated music."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T18:51:03.000Z"
+      },
+      {
+        "id": "ai-689e5b3d",
+        "title": "Jensen Huang does not recall",
+        "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+        "bullets": [
+          "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T16:45:11.000Z"
+      },
+      {
+        "id": "ai-66225712",
+        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+        "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+        "bullets": [
+          "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T01:29:08.000Z"
+      },
+      {
+        "id": "ai-d4489f31",
+        "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+        "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+        "bullets": [
+          "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T00:14:47.000Z"
+      },
+      {
+        "id": "world-aadcf5ab",
+        "title": "US military executes Fort Hood attacker by firing squad",
+        "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+        "bullets": [
+          "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T21:48:29.000Z"
+      },
+      {
+        "id": "world-84ea0cba",
+        "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+        "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+        "bullets": [
+          "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T23:09:51.000Z"
+      },
+      {
+        "id": "world-3727c09f",
+        "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+        "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+        "bullets": [
+          "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T10:04:08.000Z"
+      },
+      {
+        "id": "world-b3aefd8f",
+        "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+        "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+        "bullets": [
+          "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T20:46:13.000Z"
+      },
+      {
+        "id": "world-045aa3c7",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+        "bullets": [
+          "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T19:04:15.000Z"
       }
     ]
   }
