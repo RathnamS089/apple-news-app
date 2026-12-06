@@ -7759,7 +7759,7 @@
   },
   {
     "date": "2026-12-06",
-    "generatedAt": "2026-12-06T00:10:33.218Z",
+    "generatedAt": "2026-12-06T07:40:58.574Z",
     "articles": [
       {
         "id": "top-aadcf5ab",
@@ -7775,56 +7775,57 @@
         "publishedAt": "2026-12-05T21:48:29.000Z"
       },
       {
-        "id": "top-fa0dac5d",
-        "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-        "summary": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
+        "id": "top-2feb5951",
+        "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+        "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
         "bullets": [
-          "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory..."
+          "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-05T12:57:42.000Z"
+        "publishedAt": "2026-12-06T02:39:16.000Z"
       },
       {
-        "id": "top-61601e0e",
-        "title": "Watch: What we know about attack on Pakistan mine",
-        "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+        "id": "top-a92fc920",
+        "title": "Idea to add BBC fee to streaming subscriptions is unfair, says Badenoch",
+        "summary": "The Conservative leader is calling for ministers to \"go back to the drawing board\" about how to fund the corporation.",
         "bullets": [
-          "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities..."
+          "The Conservative leader is calling for ministers to \"go back to the drawing board\" about how to fund the corporation."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-05T22:59:01.000Z"
+        "publishedAt": "2026-12-06T07:24:48.000Z"
       },
       {
-        "id": "top-53657ea1",
-        "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-        "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+        "id": "top-57092c4c",
+        "title": "Chaos and confusion at the Man United game that almost didn't happen",
+        "summary": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
         "bullets": [
-          "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency."
+          "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against..."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-05T20:56:26.000Z"
+        "publishedAt": "2026-12-05T22:58:35.000Z"
       },
       {
-        "id": "top-acb78b5f",
-        "title": "After the Burnham bounce, is this week the government's first wobble?",
-        "summary": "After the delay to the decision on Rosebank oil field, some are wondering if Burnham has the appetite for the tough stuff, writes Laura Kuenssberg",
+        "id": "top-52b9e684",
+        "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+        "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
         "bullets": [
-          "After the delay to the decision on Rosebank oil field, some are wondering if Burnham has the appetite for the tough stuff, writes Laura Kuenssberg"
+          "Big Tech allied itself with Trump's Republicans.",
+          "Soon, the Democrats will control Congress - and executives are rethinking"
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-05T13:30:12.000Z"
+        "publishedAt": "2026-12-06T01:04:36.000Z"
       },
       {
         "id": "tech-19073012",
@@ -7957,6 +7958,19 @@
         "publishedAt": "2026-12-05T00:14:47.000Z"
       },
       {
+        "id": "world-e8775341",
+        "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
+        "summary": "It is not clear if Nafiz Sabih, the fifth head of Hamas's military wing since the start of the Gaza war, was killed in the strike.",
+        "bullets": [
+          "It is not clear if Nafiz Sabih, the fifth head of Hamas's military wing since the start of the Gaza war, was killed in the strike."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-06T07:26:23.000Z"
+      },
+      {
         "id": "world-aadcf5ab",
         "title": "US military executes Fort Hood attacker by firing squad",
         "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
@@ -7970,6 +7984,19 @@
         "publishedAt": "2026-12-05T21:48:29.000Z"
       },
       {
+        "id": "world-b6c3f270",
+        "title": "Surfer dies in shark attack in eastern Australia",
+        "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+        "bullets": [
+          "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-06T03:04:45.000Z"
+      },
+      {
         "id": "world-84ea0cba",
         "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
         "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
@@ -7980,7 +8007,7 @@
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-05T23:09:51.000Z"
+        "publishedAt": "2026-12-06T03:21:21.000Z"
       },
       {
         "id": "world-3727c09f",
@@ -7994,32 +8021,6 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-05T10:04:08.000Z"
-      },
-      {
-        "id": "world-b3aefd8f",
-        "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
-        "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-        "bullets": [
-          "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-05T20:46:13.000Z"
-      },
-      {
-        "id": "world-045aa3c7",
-        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-        "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-        "bullets": [
-          "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-05T19:04:15.000Z"
       }
     ]
   }
