@@ -7759,73 +7759,98 @@
   },
   {
     "date": "2026-12-06",
-    "generatedAt": "2026-12-06T07:40:58.574Z",
+    "generatedAt": "2026-12-06T17:56:21.336Z",
     "articles": [
       {
-        "id": "top-aadcf5ab",
-        "title": "US military executes Fort Hood attacker by firing squad",
-        "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+        "id": "top-42b16d29",
+        "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+        "summary": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
         "bullets": [
-          "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-05T21:48:29.000Z"
-      },
-      {
-        "id": "top-2feb5951",
-        "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-        "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
-        "bullets": [
-          "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-06T02:39:16.000Z"
-      },
-      {
-        "id": "top-a92fc920",
-        "title": "Idea to add BBC fee to streaming subscriptions is unfair, says Badenoch",
-        "summary": "The Conservative leader is calling for ministers to \"go back to the drawing board\" about how to fund the corporation.",
-        "bullets": [
-          "The Conservative leader is calling for ministers to \"go back to the drawing board\" about how to fund the corporation."
+          "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster."
         ],
         "source": "BBC News",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-06T07:24:48.000Z"
+        "publishedAt": "2026-12-06T15:00:43.000Z"
       },
       {
-        "id": "top-57092c4c",
-        "title": "Chaos and confusion at the Man United game that almost didn't happen",
-        "summary": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
+        "id": "top-1a6f5744",
+        "title": "Business secretary warns against laws to slow AI development",
+        "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
         "bullets": [
-          "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against..."
+          "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-05T22:58:35.000Z"
+        "publishedAt": "2026-12-06T14:43:37.000Z"
       },
       {
-        "id": "top-52b9e684",
-        "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-        "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+        "id": "top-b4532664",
+        "title": "Police probe part of Lucy Letby investigation",
+        "summary": "The Met Police are asked to look at one \"specific aspect\" of the original Lucy Letby investigation.",
         "bullets": [
-          "Big Tech allied itself with Trump's Republicans.",
-          "Soon, the Democrats will control Congress - and executives are rethinking"
+          "The Met Police are asked to look at one \"specific aspect\" of the original Lucy Letby investigation."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-06T01:04:36.000Z"
+        "publishedAt": "2026-12-06T14:06:13.000Z"
+      },
+      {
+        "id": "top-f9c404bf",
+        "title": "Two men arrested after girl dies crossing Channel",
+        "summary": "Two men, aged 23 and 26, are being held on suspicion of manslaughter, Kent Police says.",
+        "bullets": [
+          "Two men, aged 23 and 26, are being held on suspicion of manslaughter, Kent Police says."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-06T13:48:30.000Z"
+      },
+      {
+        "id": "top-588cebd6",
+        "title": "One year on from Bondi Beach shooting, Australia remembers",
+        "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+        "bullets": [
+          "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-06T13:04:25.000Z"
+      },
+      {
+        "id": "tech-4740fe8f",
+        "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+        "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+        "bullets": [
+          "\"We will transform you from tools of the military into symbols of prosperity.\""
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-06T17:29:12.000Z"
+      },
+      {
+        "id": "tech-8120c544",
+        "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+        "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+        "bullets": [
+          "Waiting four more months isn't an option for developers “on the cusp of insolvency.\""
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-06T12:15:42.000Z"
       },
       {
         "id": "tech-19073012",
@@ -7867,30 +7892,17 @@
         "publishedAt": "2026-12-04T22:52:03.000Z"
       },
       {
-        "id": "tech-7f818490",
-        "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
-        "summary": "LA used 100+ people and 2 helicopters in search for man.",
+        "id": "ai-68a93b8a",
+        "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
         "bullets": [
-          "LA used 100+ people and 2 helicopters in search for man."
+          "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
         ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
-        "category": "tech",
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+        "category": "ai",
         "imageUrl": null,
-        "publishedAt": "2026-12-04T22:14:15.000Z"
-      },
-      {
-        "id": "tech-9d4028e0",
-        "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
-        "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
-        "bullets": [
-          "Jensen Huang wants to believe Nvidia did nothing wrong."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-12-04T21:12:07.000Z"
+        "publishedAt": "2026-12-06T16:32:36.000Z"
       },
       {
         "id": "ai-4de2fd8e",
@@ -7945,82 +7957,69 @@
         "publishedAt": "2026-12-05T01:29:08.000Z"
       },
       {
-        "id": "ai-d4489f31",
-        "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-        "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+        "id": "world-66e39026",
+        "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+        "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
         "bullets": [
-          "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue..."
+          "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration."
         ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-        "category": "ai",
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-05T00:14:47.000Z"
+        "publishedAt": "2026-12-06T10:51:18.000Z"
       },
       {
-        "id": "world-e8775341",
-        "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
-        "summary": "It is not clear if Nafiz Sabih, the fifth head of Hamas's military wing since the start of the Gaza war, was killed in the strike.",
+        "id": "world-4bacca64",
+        "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+        "summary": "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.",
         "bullets": [
-          "It is not clear if Nafiz Sabih, the fifth head of Hamas's military wing since the start of the Gaza war, was killed in the strike."
+          "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-06T16:08:49.000Z"
+      },
+      {
+        "id": "world-33ab20ac",
+        "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+        "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+        "bullets": [
+          "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-06T16:45:33.000Z"
+      },
+      {
+        "id": "world-22381543",
+        "title": "Hamas military chief killed in overnight Gaza strike",
+        "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+        "bullets": [
+          "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\"."
         ],
         "source": "BBC News",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-06T07:26:23.000Z"
+        "publishedAt": "2026-12-06T12:17:02.000Z"
       },
       {
-        "id": "world-aadcf5ab",
-        "title": "US military executes Fort Hood attacker by firing squad",
-        "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+        "id": "world-08b992a9",
+        "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+        "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
         "bullets": [
-          "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
+          "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-05T21:48:29.000Z"
-      },
-      {
-        "id": "world-b6c3f270",
-        "title": "Surfer dies in shark attack in eastern Australia",
-        "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
-        "bullets": [
-          "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-06T03:04:45.000Z"
-      },
-      {
-        "id": "world-84ea0cba",
-        "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-        "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-        "bullets": [
-          "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-06T03:21:21.000Z"
-      },
-      {
-        "id": "world-3727c09f",
-        "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-        "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-        "bullets": [
-          "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-05T10:04:08.000Z"
+        "publishedAt": "2026-12-06T16:45:42.000Z"
       }
     ]
   }
