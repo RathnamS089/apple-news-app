@@ -1,275 +1,5 @@
 [
   {
-    "date": "2026-11-07",
-    "generatedAt": "2026-11-07T19:27:50.847Z",
-    "articles": [
-      {
-        "id": "top-05aaa751",
-        "title": "What we know about Krakow mass shooting so far",
-        "summary": "At least six people were killed by a gunman in military fatigues who opened fire in Poland's second largest city.",
-        "bullets": [
-          "At least six people were killed by a gunman in military fatigues who opened fire in Poland's second largest city."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmd7q15drwgeo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-07T18:22:11.000Z"
-      },
-      {
-        "id": "top-896862f6",
-        "title": "UK cannot 'cherry pick' EU single market deal, Barnier tells BBC",
-        "summary": "The former Brexit negotiator says EU countries would reject any British attempts to follow economic rules \"a la carte\".",
-        "bullets": [
-          "The former Brexit negotiator says EU countries would reject any British attempts to follow economic rules \"a la carte\"."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9kgjj206nzpo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-07T15:19:35.000Z"
-      },
-      {
-        "id": "top-f07223c6",
-        "title": "Andy Burnham wants to get closer to the EU - but he shouldn't expect a smooth ride",
-        "summary": "Laura Kuenssberg talks to government insiders about the prime minister opening the conversation about the UK rejoining the EU.",
-        "bullets": [
-          "Laura Kuenssberg talks to government insiders about the prime minister opening the conversation about the UK rejoining the EU."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwjdmm0z74plo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-07T17:32:42.000Z"
-      },
-      {
-        "id": "top-ec9d3556",
-        "title": "Tens of thousands of tents flooded after heavy rains in Gaza",
-        "summary": "Heavy rain has flooded temporary shelters used by Palestinians displaced during Israel's war with Hamas.",
-        "bullets": [
-          "Heavy rain has flooded temporary shelters used by Palestinians displaced during Israel's war with Hamas."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cx240e5py64jo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-07T16:25:55.000Z"
-      },
-      {
-        "id": "top-b717ec7f",
-        "title": "'Dana, please take the job!' - Trump asks UFC boss to be White House press secretary",
-        "summary": "The BBC has asked the White House and TKO Holdings, the parent company of UFC, for comment.",
-        "bullets": [
-          "The BBC has asked the White House and TKO Holdings, the parent company of UFC, for comment."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cvze47p9jeexo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-07T19:06:45.000Z"
-      },
-      {
-        "id": "tech-cd7b91da",
-        "title": "The Bantu expansion changed Africa. Scientists are still tracing how.",
-        "summary": "Genes and archaeology are revealing how Bantu speakers spread across much of Africa.",
-        "bullets": [
-          "Genes and archaeology are revealing how Bantu speakers spread across much of Africa."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/science/2026/11/the-migration-that-transformed-africas-languages-genes-and-cultures/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-07T12:15:55.000Z"
-      },
-      {
-        "id": "tech-e27f1cc2",
-        "title": "British soldier ignored order to pull his SIM card, then got blackmailed",
-        "summary": "Soldier told repeatedly to lock down devices before deploying, got sextorted, court-martialed.",
-        "bullets": [
-          "Soldier told repeatedly to lock down devices before deploying, got sextorted, court-martialed."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/security/2026/11/british-soldier-ignored-order-to-pull-his-sim-card-then-got-blackmailed/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-07T11:00:34.000Z"
-      },
-      {
-        "id": "tech-be9c8b7f",
-        "title": "Doctors pull knife from man's eye that went through his brain—and he's fine now",
-        "summary": "It's the exact path, not the apparent severity that matters most, doctors say.",
-        "bullets": [
-          "It's the exact path, not the apparent severity that matters most, doctors say."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/health/2026/11/man-unexpectedly-recovers-from-a-knife-wound-through-his-eye-and-brain/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T23:09:45.000Z"
-      },
-      {
-        "id": "tech-5e51512e",
-        "title": "Ships loiter near subsea cables amid Iran's warnings to Trump",
-        "summary": "Iran threatened to attack subsea cables if US escalates military strikes again.",
-        "bullets": [
-          "Iran threatened to attack subsea cables if US escalates military strikes again."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/11/ships-loiter-near-subsea-cables-amid-irans-warnings-to-trump/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T22:41:37.000Z"
-      },
-      {
-        "id": "tech-e46380c2",
-        "title": "Re-releases of Wing Commander, Ultima titles hit Steam and GOG",
-        "summary": "It's mostly bad news from EA lately, but preservation efforts are nice to see.",
-        "bullets": [
-          "It's mostly bad news from EA lately, but preservation efforts are nice to see."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/gaming/2026/11/ea-producer-tells-the-inside-story-behind-new-wing-commander-remasters/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T22:08:47.000Z"
-      },
-      {
-        "id": "ai-ec38d371",
-        "title": "Crusoe sells troubled Wyoming data center project to Google",
-        "summary": "The deal highlights the challenges of developing massive AI data centers.",
-        "bullets": [
-          "The deal highlights the challenges of developing massive AI data centers."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-07T01:40:28.000Z"
-      },
-      {
-        "id": "ai-4fbd5678",
-        "title": "OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation",
-        "summary": "OpenAI has reportedly raised an additional $11 billion as part of a funding round that hasn't closed yet but is expected to in the coming weeks.",
-        "bullets": [
-          "OpenAI has reportedly raised an additional $11 billion as part of a funding round that hasn't closed yet but is expected to in the coming weeks."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T22:53:46.000Z"
-      },
-      {
-        "id": "ai-d69f63c2",
-        "title": "Hundreds of Artex AI hacking tools found publicly exposed to the web",
-        "summary": "Security researchers found hundreds of servers hosting the penetration testing tool Artex exposed to the internet, allowing anyone access to the hacking tool.",
-        "bullets": [
-          "Security researchers found hundreds of servers hosting the penetration testing tool Artex exposed to the internet, allowing anyone access to the..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T18:44:38.000Z"
-      },
-      {
-        "id": "ai-7066086b",
-        "title": "Meta introduces Spaces, a new way to collaborate with your Muse agent",
-        "summary": "Meta's Muse agents continue to get new features and integrations. Spaces promises to be a new way to interact with the AI helpers.",
-        "bullets": [
-          "Meta's Muse agents continue to get new features and integrations.",
-          "Spaces promises to be a new way to interact with the AI helpers."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T18:44:20.000Z"
-      },
-      {
-        "id": "ai-63450cd7",
-        "title": "How a Blue Wave midterm might reshape the AI industry",
-        "summary": "Democrats’ historic victories in this week’s U.S. midterm elections could also transform the tech industry. The public voted on 41 data center-related ballot measures on Tuesday — in all but one, the majority voted to impose more restrictions on...",
-        "bullets": [
-          "Democrats’ historic victories in this week’s U.S.",
-          "midterm elections could also transform the tech industry.",
-          "The public voted on 41 data center-related ballot measures on Tuesday — in all but one, the majority voted to impose more restrictions on data center...",
-          "And even when data centers weren’t on the ballot directly, they were a [&#8230;]"
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/podcast/how-a-blue-wave-midterm-might-reshape-the-ai-industry/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-06T18:00:00.000Z"
-      },
-      {
-        "id": "world-05aaa751",
-        "title": "What we know about Krakow mass shooting so far",
-        "summary": "At least six people were killed by a gunman in military fatigues who opened fire in Poland's second largest city.",
-        "bullets": [
-          "At least six people were killed by a gunman in military fatigues who opened fire in Poland's second largest city."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmd7q15drwgeo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-07T18:22:11.000Z"
-      },
-      {
-        "id": "world-6f28de80",
-        "title": "No clear winner after tight New Zealand general election",
-        "summary": "Weeks of coalition talks could follow after preliminary results pointed to a highly divided national parliament.",
-        "bullets": [
-          "Weeks of coalition talks could follow after preliminary results pointed to a highly divided national parliament."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c3ewev11g1e0o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-07T15:56:28.000Z"
-      },
-      {
-        "id": "world-d66b002a",
-        "title": "US offers $20m reward for information about Iran's nuclear programme",
-        "summary": "Donald Trump has repeatedly raised the prospecting of renewing strikes against Iran's nuclear facilities.",
-        "bullets": [
-          "Donald Trump has repeatedly raised the prospecting of renewing strikes against Iran's nuclear facilities."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6d091ev3p0jo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-07T18:14:38.000Z"
-      },
-      {
-        "id": "world-e793a7db",
-        "title": "Houthis say at least 25 killed in Saudi air strike",
-        "summary": "Saudi Arabia, which leads a coalition fighting the Houthis in Yemen, has not commented.",
-        "bullets": [
-          "Saudi Arabia, which leads a coalition fighting the Houthis in Yemen, has not commented."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c65yn1v99ypmo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-07T17:09:24.000Z"
-      },
-      {
-        "id": "world-896862f6",
-        "title": "UK cannot 'cherry pick' EU single market deal, Barnier tells BBC",
-        "summary": "The former Brexit negotiator says EU countries would reject any British attempts to follow economic rules \"a la carte\".",
-        "bullets": [
-          "The former Brexit negotiator says EU countries would reject any British attempts to follow economic rules \"a la carte\"."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9kgjj206nzpo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-07T15:19:35.000Z"
-      }
-    ]
-  },
-  {
     "date": "2026-11-08",
     "generatedAt": "2026-11-08T22:10:37.006Z",
     "articles": [
@@ -8020,6 +7750,272 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-06T16:45:42.000Z"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "generatedAt": "2026-12-07T00:18:40.919Z",
+    "articles": [
+      {
+        "id": "top-287d073d",
+        "title": "Eisenkot says he's ready to form Israeli government",
+        "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+        "bullets": [
+          "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-06T22:43:46.000Z"
+      },
+      {
+        "id": "top-853acfe5",
+        "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
+        "summary": "A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules.",
+        "bullets": [
+          "A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-06T18:46:09.000Z"
+      },
+      {
+        "id": "top-42b16d29",
+        "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+        "summary": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
+        "bullets": [
+          "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-06T15:00:43.000Z"
+      },
+      {
+        "id": "top-1a6f5744",
+        "title": "Business secretary warns against laws to slow AI development",
+        "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+        "bullets": [
+          "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-06T14:43:37.000Z"
+      },
+      {
+        "id": "top-b4532664",
+        "title": "Police probe part of Lucy Letby investigation",
+        "summary": "The Met Police are asked to look at one \"specific aspect\" of the original Lucy Letby investigation.",
+        "bullets": [
+          "The Met Police are asked to look at one \"specific aspect\" of the original Lucy Letby investigation."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-06T14:06:13.000Z"
+      },
+      {
+        "id": "tech-4740fe8f",
+        "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+        "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+        "bullets": [
+          "\"We will transform you from tools of the military into symbols of prosperity.\""
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-06T17:29:12.000Z"
+      },
+      {
+        "id": "tech-8120c544",
+        "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+        "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+        "bullets": [
+          "Waiting four more months isn't an option for developers “on the cusp of insolvency.\""
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-06T12:15:42.000Z"
+      },
+      {
+        "id": "tech-19073012",
+        "title": "US official: China tested a new kind of space weapon nobody else has",
+        "summary": "\"China appears to have done something the United States has not done.\"",
+        "bullets": [
+          "\"China appears to have done something the United States has not done.\""
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T20:24:32.000Z"
+      },
+      {
+        "id": "tech-ffb9421d",
+        "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+        "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
+        "bullets": [
+          "Researchers say one in four recommended videos violated TikTok's own safety policies."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T12:00:40.000Z"
+      },
+      {
+        "id": "tech-5098851f",
+        "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+        "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+        "bullets": [
+          "Large companies must offer a real person within 15 minutes or schedule a call."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-04T22:52:03.000Z"
+      },
+      {
+        "id": "ai-5134f737",
+        "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+        "bullets": [
+          "Anything is recommending that its app-building customers migrate to rival Replit."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-06T21:42:49.000Z"
+      },
+      {
+        "id": "ai-48e4dfa0",
+        "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+        "summary": "This was probably inevitable.",
+        "bullets": [
+          "This was probably inevitable."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-06T21:03:40.000Z"
+      },
+      {
+        "id": "ai-1a9cecc7",
+        "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+        "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+        "bullets": [
+          "attorney general appeared on multiple Sunday news shows to defend Nvidia."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-06T20:29:22.000Z"
+      },
+      {
+        "id": "ai-68a93b8a",
+        "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+        "bullets": [
+          "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-06T16:32:36.000Z"
+      },
+      {
+        "id": "ai-4de2fd8e",
+        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+        "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+        "bullets": [
+          "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-05T20:22:40.000Z"
+      },
+      {
+        "id": "world-287d073d",
+        "title": "Eisenkot says he's ready to form Israeli government",
+        "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+        "bullets": [
+          "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-06T22:43:46.000Z"
+      },
+      {
+        "id": "world-588cebd6",
+        "title": "One year on from Bondi Beach shooting, Australia remembers",
+        "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+        "bullets": [
+          "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-06T13:04:25.000Z"
+      },
+      {
+        "id": "world-4bacca64",
+        "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+        "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+        "bullets": [
+          "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\"."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-06T18:02:44.000Z"
+      },
+      {
+        "id": "world-33ab20ac",
+        "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+        "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+        "bullets": [
+          "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-06T16:45:33.000Z"
+      },
+      {
+        "id": "world-22381543",
+        "title": "Hamas military chief killed in overnight Gaza strike",
+        "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+        "bullets": [
+          "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\"."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-06T12:17:02.000Z"
       }
     ]
   }
