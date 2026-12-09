@@ -1,272 +1,5 @@
 [
   {
-    "date": "2026-11-09",
-    "generatedAt": "2026-11-09T19:52:00.669Z",
-    "articles": [
-      {
-        "id": "top-bd8ba617",
-        "title": "Russell Brand sentenced to 10-and-a-half years in prison for rape and sexual assault",
-        "summary": "The disgraced entertainer was sentenced on Monday following a four-week trial at Southwark Crown Court.",
-        "bullets": [
-          "The disgraced entertainer was sentenced on Monday following a four-week trial at Southwark Crown Court."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckzd6dl18dmyo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-09T17:31:08.000Z"
-      },
-      {
-        "id": "top-1368eae2",
-        "title": "Watch: Moment judge sentences Brand in court",
-        "summary": "Russell Brand was sentenced for rape and three counts of sexual assault at Southwark Crown Court on Monday.",
-        "bullets": [
-          "Russell Brand was sentenced for rape and three counts of sexual assault at Southwark Crown Court on Monday."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/c6vg7gnjjlj8o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-09T15:18:04.000Z"
-      },
-      {
-        "id": "top-3add0ebc",
-        "title": "France accuses Iran of supermarket fridge hacking",
-        "summary": "The cyber-attack last month saw fridges and freezers in hundreds of supermarkets across France heated up.",
-        "bullets": [
-          "The cyber-attack last month saw fridges and freezers in hundreds of supermarkets across France heated up."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmg474vk6dyqo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-09T16:55:07.000Z"
-      },
-      {
-        "id": "top-7be4ef6f",
-        "title": "Nvidia shares tumble over investigation into Huang's affair with alleged Chinese spy",
-        "summary": "The share price dropped wiped hundreds of billions of dollars from the value of Nvidia.",
-        "bullets": [
-          "The share price dropped wiped hundreds of billions of dollars from the value of Nvidia."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6zxjx01vyleo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-09T18:11:11.000Z"
-      },
-      {
-        "id": "top-3a48d18b",
-        "title": "Civil servant who secretly held five jobs found guilty of fraud",
-        "summary": "Kashim Chowdhury had secretly held multiple public sector jobs on full-time salaries.",
-        "bullets": [
-          "Kashim Chowdhury had secretly held multiple public sector jobs on full-time salaries."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm70pgnx891do?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-09T17:17:16.000Z"
-      },
-      {
-        "id": "tech-d9ccea4b",
-        "title": "Claude Code is accidentally exposing secrets all over GitHub",
-        "summary": "\"Do not ask again\" prompt leads to passwords, API keys, and more being shared.",
-        "bullets": [
-          "\"Do not ask again\" prompt leads to passwords, API keys, and more being shared."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/ai/2026/11/claude-code-settings-files-expose-thousands-of-secrets-on-github/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-09T17:24:26.000Z"
-      },
-      {
-        "id": "tech-f3e1a05f",
-        "title": "SpaceX now fundamentally an \"infrastructure company,\" senior official says",
-        "summary": "\"Grok analyzing the same video is 99.9 percent perfect.\"",
-        "bullets": [
-          "\"Grok analyzing the same video is 99.9 percent perfect.\""
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/space/2026/11/spacex-now-fundamentally-an-infrastructure-company-senior-official-says/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-09T15:39:21.000Z"
-      },
-      {
-        "id": "tech-42f1e61f",
-        "title": "Nvidia CEO's affair becomes a national security problem",
-        "summary": "Nvidia is probing whether Chinese intelligence targeted its CEO through an affair.",
-        "bullets": [
-          "Nvidia is probing whether Chinese intelligence targeted its CEO through an affair."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/tech-policy/2026/11/ceo-jensen-huang-admits-affair-as-nvidia-probes-possible-chinese-espionage/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-09T15:23:20.000Z"
-      },
-      {
-        "id": "tech-284652e5",
-        "title": "F1 in Brazil: You’ve got to keep your tires alive",
-        "summary": "A topsy-turvy grid and intermittent rain resulted in a very entertaining race.",
-        "bullets": [
-          "A topsy-turvy grid and intermittent rain resulted in a very entertaining race."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/cars/2026/11/f1-in-brazil-drivers-at-their-very-best-in-tricky-conditions/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-09T15:16:31.000Z"
-      },
-      {
-        "id": "tech-e8697730",
-        "title": "New Democratic Congress will likely strip the gilding from Trump's Golden Dome",
-        "summary": "\"There’s no doubt that whatever it’s going to be called, it won’t be called Golden Dome.\"",
-        "bullets": [
-          "\"There’s no doubt that whatever it’s going to be called, it won’t be called Golden Dome.\""
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/space/2026/11/new-democratic-congress-will-likely-strip-the-gilding-from-trumps-golden-dome/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-09T12:00:05.000Z"
-      },
-      {
-        "id": "ai-ab346b45",
-        "title": "Anthropic releases new Mythos and Fable models amid RSI concerns",
-        "summary": "Anthropic says the new models \"show improvements in areas like coding, reasoning, and vision,\" as well as in communicating more clearly with users.",
-        "bullets": [
-          "Anthropic says the new models \"show improvements in areas like coding, reasoning, and vision,\" as well as in communicating more clearly with users."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-09T19:24:51.000Z"
-      },
-      {
-        "id": "ai-f1c7414c",
-        "title": "Jensen Huang’s affair with alleged Chinese spy puts Nvidia’s China ambitions under scrutiny",
-        "summary": "Jensen Huang’s alleged affair with a suspected Chinese spy threatens to complicate Nvidia’s lobbying efforts to loosen U.S. chip export restrictions and maintain access to China’s lucrative AI market.",
-        "bullets": [
-          "Jensen Huang’s alleged affair with a suspected Chinese spy threatens to complicate Nvidia’s lobbying efforts to loosen U.S.",
-          "chip export restrictions and maintain access to China’s lucrative AI market."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/09/jensen-huangs-affair-with-alleged-chinese-spy-puts-nvidias-china-ambitions-under-scrutiny/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-09T18:09:52.000Z"
-      },
-      {
-        "id": "ai-06d5c449",
-        "title": "Meta releases Muse Ember, a new lightweight model for agent execution",
-        "summary": "At 10 cents per million input tokens, Ember is significantly cheaper than frontier competitors like Haiku and Luna.",
-        "bullets": [
-          "At 10 cents per million input tokens, Ember is significantly cheaper than frontier competitors like Haiku and Luna."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/09/meta-releases-muse-ember-a-new-lightweight-model-for-agent-execution/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-09T18:00:00.000Z"
-      },
-      {
-        "id": "ai-0780ead5",
-        "title": "Anthropic joins AI’s natural gas frenzy, buys $3.4B worth of turbines",
-        "summary": "Anthropic bought billions of dollars' worth of natural gas turbines in a deal that could give it buyer's remorse.",
-        "bullets": [
-          "Anthropic bought billions of dollars' worth of natural gas turbines in a deal that could give it buyer's remorse."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/09/anthropic-joins-ais-natural-gas-frenzy-buys-3-4b-worth-of-turbines/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-09T16:56:54.000Z"
-      },
-      {
-        "id": "ai-bc347aec",
-        "title": "Medium’s new TK app brings AI assistance directly into the writing process",
-        "summary": "Medium's new writing app embraces AI-assisted writing, despite growing controversy over the technology's role in publishing.",
-        "bullets": [
-          "Medium's new writing app embraces AI-assisted writing, despite growing controversy over the technology's role in publishing."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/09/mediums-new-tk-app-brings-ai-assistance-directly-into-the-writing-process/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-09T16:12:28.000Z"
-      },
-      {
-        "id": "world-3add0ebc",
-        "title": "France accuses Iran of supermarket fridge hacking",
-        "summary": "The cyber-attack last month saw fridges and freezers in hundreds of supermarkets across France heated up.",
-        "bullets": [
-          "The cyber-attack last month saw fridges and freezers in hundreds of supermarkets across France heated up."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmg474vk6dyqo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-09T16:55:07.000Z"
-      },
-      {
-        "id": "world-7be4ef6f",
-        "title": "Nvidia shares tumble over investigation into Huang's affair with alleged Chinese spy",
-        "summary": "The share price dropped wiped hundreds of billions of dollars from the value of Nvidia.",
-        "bullets": [
-          "The share price dropped wiped hundreds of billions of dollars from the value of Nvidia."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6zxjx01vyleo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-09T18:11:11.000Z"
-      },
-      {
-        "id": "world-76858815",
-        "title": "Trump questions midterm elections integrity after previously accepting results",
-        "summary": "Trump made the claims, without evidence, on Truth Social on Monday.",
-        "bullets": [
-          "Trump made the claims, without evidence, on Truth Social on Monday."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck79p9350zp9o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-09T17:47:29.000Z"
-      },
-      {
-        "id": "world-88b65a82",
-        "title": "Turkey steel factory blast kills at least 16 people",
-        "summary": "Eyewitnesses say the explosion shook the ground, with one believing an earthquake had hit near the Habas Demir Celik plant in Aliaga.",
-        "bullets": [
-          "Eyewitnesses say the explosion shook the ground, with one believing an earthquake had hit near the Habas Demir Celik plant in Aliaga."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq2d6d5z9y5jo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-09T18:04:01.000Z"
-      },
-      {
-        "id": "world-468e9d36",
-        "title": "Republican congressman to force impeachment vote on Defence Secretary Hegseth",
-        "summary": "The effort will likely fail, but Representative Thomas Massie wants to push Trump to fire Hegseth before Democrats can launch their own impeachment process.",
-        "bullets": [
-          "The effort will likely fail, but Representative Thomas Massie wants to push Trump to fire Hegseth before Democrats can launch their own impeachment..."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwr5y58jjp8ro?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-09T19:39:33.000Z"
-      }
-    ]
-  },
-  {
     "date": "2026-11-10",
     "generatedAt": "2026-11-10T21:19:25.569Z",
     "articles": [
@@ -8004,6 +7737,275 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-08T18:23:44.000Z"
+      },
+      {
+        "id": "world-f70f7f77",
+        "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+        "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+        "bullets": [
+          "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-08T17:18:43.000Z"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "generatedAt": "2026-12-09T05:51:18.612Z",
+    "articles": [
+      {
+        "id": "top-b88d3cb4",
+        "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+        "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+        "bullets": [
+          "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-09T05:46:52.000Z"
+      },
+      {
+        "id": "top-83267e14",
+        "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+        "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+        "bullets": [
+          "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-09T01:52:49.000Z"
+      },
+      {
+        "id": "top-f0214ebb",
+        "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+        "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+        "bullets": [
+          "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-08T23:21:10.000Z"
+      },
+      {
+        "id": "top-ad9821e4",
+        "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+        "summary": "Water pollution tests carried out along the Thames show E.coli spikes over the last year.",
+        "bullets": [
+          "Water pollution tests carried out along the Thames show E.coli spikes over the last year."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-09T01:21:51.000Z"
+      },
+      {
+        "id": "top-dfb7eac2",
+        "title": "Councils say local government shake-up has cost millions and delayed decisions",
+        "summary": "Under paused plans the current system of county, district and borough councils would be replaced by unitary authorities in many areas.",
+        "bullets": [
+          "Under paused plans the current system of county, district and borough councils would be replaced by unitary authorities in many areas."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-09T01:18:02.000Z"
+      },
+      {
+        "id": "tech-1c6f7563",
+        "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+        "summary": "In a bear vs. human vs. worms matchup, the worms have a sinister edge.",
+        "bullets": [
+          "worms matchup, the worms have a sinister edge."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-08T23:27:28.000Z"
+      },
+      {
+        "id": "tech-d75f99af",
+        "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+        "summary": "Microsoft hands migration control to IT administrators.",
+        "bullets": [
+          "Microsoft hands migration control to IT administrators."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-08T23:09:00.000Z"
+      },
+      {
+        "id": "tech-d550b9f5",
+        "title": "US government loosens block on wind power approvals",
+        "summary": "The recent infrastructure law may be driving the approvals.",
+        "bullets": [
+          "The recent infrastructure law may be driving the approvals."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-08T20:14:43.000Z"
+      },
+      {
+        "id": "tech-eeb48d8b",
+        "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+        "summary": "Utah gambling ban survives despite lawsuits filed by Kalshi and US government.",
+        "bullets": [
+          "Utah gambling ban survives despite lawsuits filed by Kalshi and US government."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-08T20:04:38.000Z"
+      },
+      {
+        "id": "tech-52eb9b29",
+        "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+        "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+        "bullets": [
+          "Amazon’s new delivery robots are part of a broader push into robotics, drones."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-08T19:53:50.000Z"
+      },
+      {
+        "id": "ai-ab2ff25a",
+        "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+        "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+        "bullets": [
+          "A whole list of reasons killed the merger.",
+          "Even so, these companies will continue to get closer."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-08T23:54:44.000Z"
+      },
+      {
+        "id": "ai-bdd74cfc",
+        "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+        "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+        "bullets": [
+          "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't...",
+          "It is calling for immediate regulation of AI labs building dangerous models."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-08T23:06:51.000Z"
+      },
+      {
+        "id": "ai-13327632",
+        "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+        "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+        "bullets": [
+          "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within...",
+          "“And we think that's a huge missing link within agents today”"
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-08T20:32:13.000Z"
+      },
+      {
+        "id": "ai-a86c157a",
+        "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+        "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+        "bullets": [
+          "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-08T20:08:46.000Z"
+      },
+      {
+        "id": "ai-cc843c5c",
+        "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+        "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+        "bullets": [
+          "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-08T19:45:07.000Z"
+      },
+      {
+        "id": "world-f954a8cb",
+        "title": "World on borrowed time with AI safety, Microsoft warns",
+        "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+        "bullets": [
+          "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-08T17:47:05.000Z"
+      },
+      {
+        "id": "world-fb9bbdc6",
+        "title": "Far right takes power in German state for first time since World War Two",
+        "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+        "bullets": [
+          "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-08T16:56:50.000Z"
+      },
+      {
+        "id": "world-c86d32c7",
+        "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+        "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+        "bullets": [
+          "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-08T18:58:15.000Z"
+      },
+      {
+        "id": "world-9ad36369",
+        "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+        "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+        "bullets": [
+          "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a..."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-08T19:15:56.000Z"
       },
       {
         "id": "world-f70f7f77",
