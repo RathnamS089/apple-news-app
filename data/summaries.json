@@ -1,273 +1,5 @@
 [
   {
-    "date": "2026-11-10",
-    "generatedAt": "2026-11-10T21:19:25.569Z",
-    "articles": [
-      {
-        "id": "top-8fef2cfe",
-        "title": "US Army soldier suspected of spying for Russia arrested in UK",
-        "summary": "The 41-year-old senior soldier is accused of national security offences and is being questioned in London.",
-        "bullets": [
-          "The 41-year-old senior soldier is accused of national security offences and is being questioned in London."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6d7q77xgw0vo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-10T20:20:04.000Z"
-      },
-      {
-        "id": "top-ba35f9b8",
-        "title": "David Walliams accused of sexual misconduct after losing injunction bid",
-        "summary": "ITN and the Guardian allege the comedian preyed on teenage girls and young women. He has denied all allegations.",
-        "bullets": [
-          "ITN and the Guardian allege the comedian preyed on teenage girls and young women.",
-          "He has denied all allegations."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckn8w8p9370zo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-10T20:20:11.000Z"
-      },
-      {
-        "id": "top-745f72be",
-        "title": "Watch: What we know about the allegations against Walliams",
-        "summary": "The author and comedian recently lost a court battle trying to block publication of the allegations.",
-        "bullets": [
-          "The author and comedian recently lost a court battle trying to block publication of the allegations."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cmn9r90wyq2lo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-10T19:35:17.000Z"
-      },
-      {
-        "id": "top-2e8a4948",
-        "title": "Meghan's father Thomas Markle detained for allegedly cutting off ankle monitor, officials say",
-        "summary": "The 82-year-old was placed under house detention in Florida last week after being charged over possession of child sex abuse material.",
-        "bullets": [
-          "The 82-year-old was placed under house detention in Florida last week after being charged over possession of child sex abuse material."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9j3433zy4vro?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-10T20:53:33.000Z"
-      },
-      {
-        "id": "top-0a3beace",
-        "title": "Inside devastated front-line city that Russia wants Ukraine to give up",
-        "summary": "The BBC gains rare access to a specialist drone unit defending the eastern city of Slovyansk from heavy Russian fire.",
-        "bullets": [
-          "The BBC gains rare access to a specialist drone unit defending the eastern city of Slovyansk from heavy Russian fire."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq0memrywvzro?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-10T17:00:11.000Z"
-      },
-      {
-        "id": "tech-d757d200",
-        "title": "Google Fi adds support for a second 5G network, won't say which one",
-        "summary": "Fi has always supported T-Mobile, but the new one? Google won't say.",
-        "bullets": [
-          "Fi has always supported T-Mobile, but the new one?"
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/google/2026/11/google-fi-adds-support-for-a-second-5g-network-wont-say-which-one/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-10T19:35:59.000Z"
-      },
-      {
-        "id": "tech-39fcd94d",
-        "title": "Pixel phones getting new icon styles, Create My Widget, and more in November Pixel Drop",
-        "summary": "Spruce up your home screen with expanded custom icons and AI-generated widgets.",
-        "bullets": [
-          "Spruce up your home screen with expanded custom icons and AI-generated widgets."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/11/november-pixel-drop-brings-gemini-intelligence-to-pixel-10-family/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-10T19:00:26.000Z"
-      },
-      {
-        "id": "tech-4623eb02",
-        "title": "Free video-streaming service Tubi lets users share curated watchlists now",
-        "summary": "User-based recommendations could make it easier to find stuff to watch on Tubi.",
-        "bullets": [
-          "User-based recommendations could make it easier to find stuff to watch on Tubi."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/11/free-video-streaming-service-tubi-lets-users-share-curated-watchlists-now/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-10T18:39:16.000Z"
-      },
-      {
-        "id": "tech-5c141077",
-        "title": "Steam Deck performance gets a reality check with Valve's new FPS data",
-        "summary": "Benchmark tools for generic gaming rigs could be coming soon.",
-        "bullets": [
-          "Benchmark tools for generic gaming rigs could be coming soon."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/gaming/2026/11/steam-deck-performance-gets-a-reality-check-with-valves-new-fps-data/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-10T17:26:44.000Z"
-      },
-      {
-        "id": "tech-81f6348e",
-        "title": "High oil prices have led to a dip in global carbon emissions",
-        "summary": "Bucking recent trends, fossil fuel emissions look to be down 0.4 percent.",
-        "bullets": [
-          "Bucking recent trends, fossil fuel emissions look to be down 0.4 percent."
-        ],
-        "source": "Ars Technica - All content",
-        "sourceUrl": "https://arstechnica.com/science/2026/11/carbon-emissions-are-down-this-year-but-that-probably-wont-last/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-10T16:29:27.000Z"
-      },
-      {
-        "id": "ai-a6cff093",
-        "title": "OpenAI Acquires Odessia, travel startup created by Sonder founder",
-        "summary": "OpenAI has not yet said what its plans are for the future of travel. But Sonder founder Francis Davidson is a well-known figure in the travel industry.",
-        "bullets": [
-          "OpenAI has not yet said what its plans are for the future of travel.",
-          "But Sonder founder Francis Davidson is a well-known figure in the travel industry."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/10/openai-acquires-odessia-travel-startup-created-by-sonder-founder/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-10T21:08:52.000Z"
-      },
-      {
-        "id": "ai-9020f526",
-        "title": "OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect",
-        "summary": "New York is preparing to enforce its sweeping AI safety law, requiring major developers like OpenAI and Anthropic to register, disclose safety practices, and report critical incidents or face fines.",
-        "bullets": [
-          "New York is preparing to enforce its sweeping AI safety law, requiring major developers like OpenAI and Anthropic to register, disclose safety..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-10T20:52:13.000Z"
-      },
-      {
-        "id": "ai-a530cb73",
-        "title": "All 7 Anthropic founders will each cash out about $250M in IPO",
-        "summary": "Each of the seven co-founders plans to sell exactly the same number of shares in the IPO, which would bring each of them about $250 million in cash at the midpoint of the price range while leaving the group in control of the company.",
-        "bullets": [
-          "Each of the seven co-founders plans to sell exactly the same number of shares in the IPO, which would bring each of them about $250 million in cash at the midpoint of the price range while leaving the group in control of the company."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/10/all-7-anthropic-founders-will-each-cash-out-about-250m-in-ipo/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-10T19:57:52.000Z"
-      },
-      {
-        "id": "ai-656c0403",
-        "title": "Oura to acquire AI-native primary care startup Counsel Health for $625M",
-        "summary": "The deal comes a few weeks after Oura postponed its up to $2.2 billion IPO indefinitely, citing “uncertainty in the IPO market.”",
-        "bullets": [
-          "The deal comes a few weeks after Oura postponed its up to $2.2 billion IPO indefinitely, citing “uncertainty in the IPO market.”"
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/10/oura-to-acquire-ai-native-primary-care-startup-counsel-health-for-625m/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-10T19:23:34.000Z"
-      },
-      {
-        "id": "ai-5b180605",
-        "title": "PSI is trying to make a business out of AI-driven scientific discovery",
-        "summary": "PSI used an unreleased Anthropic model to answer a fundamental question about quantum computing that scientists have pursued for nearly two decades.",
-        "bullets": [
-          "PSI used an unreleased Anthropic model to answer a fundamental question about quantum computing that scientists have pursued for nearly two decades."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/10/psi-is-trying-to-make-a-business-out-of-ai-driven-scientific-discovery/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-10T19:03:52.000Z"
-      },
-      {
-        "id": "world-2e8a4948",
-        "title": "Meghan's father Thomas Markle detained for allegedly cutting off ankle monitor, officials say",
-        "summary": "The 82-year-old was placed under house detention in Florida last week after being charged over possession of child sex abuse material.",
-        "bullets": [
-          "The 82-year-old was placed under house detention in Florida last week after being charged over possession of child sex abuse material."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9j3433zy4vro?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-10T20:53:33.000Z"
-      },
-      {
-        "id": "world-3dd8b448",
-        "title": "Malaysia's disgraced former PM leaves jail for house arrest after embezzling millions",
-        "summary": "Najib Razak was convicted for his role in the billion-dollar scandal involving the 1MDB sovereign wealth fund.",
-        "bullets": [
-          "Najib Razak was convicted for his role in the billion-dollar scandal involving the 1MDB sovereign wealth fund."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cxnv0v4yln7do?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-10T18:33:51.000Z"
-      },
-      {
-        "id": "world-4a7ef0e2",
-        "title": "Israel's new parliament sworn in as leaders compete to form government",
-        "summary": "Benjamin Netanyahu's main political rival, Gadi Eisenkot, has first chance to build a new government and oust the prime minister.",
-        "bullets": [
-          "Benjamin Netanyahu's main political rival, Gadi Eisenkot, has first chance to build a new government and oust the prime minister."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/crd939lpzjp9o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-10T17:03:16.000Z"
-      },
-      {
-        "id": "world-e35b37a2",
-        "title": "Violence erupts in Bangladesh as ousted PM's supporters stage protest",
-        "summary": "Supporters of Sheikh Hasina want her to return from exile in India.",
-        "bullets": [
-          "Supporters of Sheikh Hasina want her to return from exile in India."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwkg5g5pjpyko?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-10T19:26:42.000Z"
-      },
-      {
-        "id": "world-5c969193",
-        "title": "Spain's king and queen attend memorial service for rail crash victims",
-        "summary": "Sixty-nine people died in the collision near Toledo two weeks ago and 28 are still in hospital.",
-        "bullets": [
-          "Sixty-nine people died in the collision near Toledo two weeks ago and 28 are still in hospital."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckjwew54yd4wo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-10T20:46:40.000Z"
-      }
-    ]
-  },
-  {
     "date": "2026-11-11",
     "generatedAt": "2026-11-11T17:12:16.751Z",
     "articles": [
@@ -8017,6 +7749,274 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-09T15:45:58.000Z"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "generatedAt": "2026-12-10T09:43:42.462Z",
+    "articles": [
+      {
+        "id": "top-e642a396",
+        "title": "Every pregnant woman in England to have named midwifery team in maternity overhaul",
+        "summary": "The £70m investment in maternity care follows a series of scandals that led to hundreds of families suffering avoidable deaths and injuries.",
+        "bullets": [
+          "The £70m investment in maternity care follows a series of scandals that led to hundreds of families suffering avoidable deaths and injuries."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-10T09:30:17.000Z"
+      },
+      {
+        "id": "top-4abfc422",
+        "title": "Next year 'virtually certain' to be world's hottest on record, says Met Office",
+        "summary": "The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.",
+        "bullets": [
+          "The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-10T00:31:09.000Z"
+      },
+      {
+        "id": "top-480347b5",
+        "title": "Why this super El Niño is raising new questions about our changing climate",
+        "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
+        "bullets": [
+          "A whopper, a monster, and on steroids.",
+          "But is human-caused climate change making El Niño stronger?"
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-10T00:27:23.000Z"
+      },
+      {
+        "id": "top-cc93707b",
+        "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+        "summary": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
+        "bullets": [
+          "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-10T05:49:20.000Z"
+      },
+      {
+        "id": "top-6f61838e",
+        "title": "Inside the BBC funding crisis: Could it still clinch the deal it wants?",
+        "summary": "The last week has marked a real existential threat for the BBC, writes Katie Razzall, but some insiders hope it could still pull off a coup.",
+        "bullets": [
+          "The last week has marked a real existential threat for the BBC, writes Katie Razzall, but some insiders hope it could still pull off a coup."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-09T21:52:36.000Z"
+      },
+      {
+        "id": "tech-1b585bdd",
+        "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+        "summary": "\"There is a time for many words, and there is also a time for sleep.\"",
+        "bullets": [
+          "\"There is a time for many words, and there is also a time for sleep.\""
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-09T23:04:03.000Z"
+      },
+      {
+        "id": "tech-5d97f1af",
+        "title": "Microsoft finally addresses years of complaints about Windows Search",
+        "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
+        "bullets": [
+          "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-09T22:18:23.000Z"
+      },
+      {
+        "id": "tech-f14e4462",
+        "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
+        "summary": "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances.",
+        "bullets": [
+          "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-09T21:49:28.000Z"
+      },
+      {
+        "id": "tech-55ef2db1",
+        "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
+        "summary": "Also: New teaser for Apple TV's Neuromancer, an adaptation of William Gibson's seminal novel.",
+        "bullets": [
+          "Also: New teaser for Apple TV's Neuromancer, an adaptation of William Gibson's seminal novel."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-09T21:29:30.000Z"
+      },
+      {
+        "id": "tech-f2436e45",
+        "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+        "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+        "bullets": [
+          "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-09T21:15:28.000Z"
+      },
+      {
+        "id": "ai-1bb3a9ae",
+        "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+        "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+        "bullets": [
+          "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-10T02:00:00.000Z"
+      },
+      {
+        "id": "ai-01e1f048",
+        "title": "Nvidia just issued a slew of new warnings about problems with its business",
+        "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+        "bullets": [
+          "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-10T00:38:14.000Z"
+      },
+      {
+        "id": "ai-f026100f",
+        "title": "Former product chief at X launches trust infrastructure startup called Foil",
+        "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+        "bullets": [
+          "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-09T22:26:39.000Z"
+      },
+      {
+        "id": "ai-91dc2b79",
+        "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+        "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+        "bullets": [
+          "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-09T22:19:32.000Z"
+      },
+      {
+        "id": "ai-5393642f",
+        "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+        "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+        "bullets": [
+          "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-09T21:48:56.000Z"
+      },
+      {
+        "id": "world-cc93707b",
+        "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+        "summary": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
+        "bullets": [
+          "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-10T05:49:20.000Z"
+      },
+      {
+        "id": "world-480347b5",
+        "title": "Why this super El Niño is raising new questions about our changing climate",
+        "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
+        "bullets": [
+          "A whopper, a monster, and on steroids.",
+          "But is human-caused climate change making El Niño stronger?"
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-10T00:27:23.000Z"
+      },
+      {
+        "id": "world-34c5a2ca",
+        "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+        "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
+        "bullets": [
+          "Huang's conduct has led to several investigations into Nvidia's operations."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-10T03:59:52.000Z"
+      },
+      {
+        "id": "world-39743a14",
+        "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+        "summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
+        "bullets": [
+          "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-10T07:27:46.000Z"
+      },
+      {
+        "id": "world-5818d85a",
+        "title": "Chinese graduates are paying to secure office jobs - only to find they may have been scammed",
+        "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+        "bullets": [
+          "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-09T23:05:22.000Z"
       }
     ]
   }
