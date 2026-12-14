@@ -1,272 +1,5 @@
 [
   {
-    "date": "2026-11-14",
-    "generatedAt": "2026-11-14T22:29:21.331Z",
-    "articles": [
-      {
-        "id": "top-f7862b8f",
-        "title": "US has floated Ukraine ceding Donbas for Nato membership, Zelensky says",
-        "summary": "The US has not confirmed the Ukrainian president's comments which follow meetings US envoys had with him and Russia's Vladimir Putin.",
-        "bullets": [
-          "The US has not confirmed the Ukrainian president's comments which follow meetings US envoys had with him and Russia's Vladimir Putin."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwvg2l312ylqo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-14T20:41:45.000Z"
-      },
-      {
-        "id": "top-0293c5eb",
-        "title": "Young people should have legal guarantee of job or training, Milburn tells BBC",
-        "summary": "The author of a major review on youth unemployment, due next week, acknowledges the change would mean some young people losing out on benefits.",
-        "bullets": [
-          "The author of a major review on youth unemployment, due next week, acknowledges the change would mean some young people losing out on benefits."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c69vwp09d7vvo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-14T13:48:37.000Z"
-      },
-      {
-        "id": "top-49addd5f",
-        "title": "Neets review won't be for the faint-hearted - and will test Burnham's appetite for a welfare fight",
-        "summary": "Milburn is not the first to try and fix the Neets problem - so what’s different this time round, asks Laura Kuenssberg.",
-        "bullets": [
-          "Milburn is not the first to try and fix the Neets problem - so what’s different this time round, asks Laura Kuenssberg."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmg46qgkl7r4o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-14T12:22:43.000Z"
-      },
-      {
-        "id": "top-0af1ea28",
-        "title": "Noel Fielding 'appalled' by jokes he made with Russell Brand",
-        "summary": "The Great British Bake Off presenter says he has not been in contact with the convicted rapist \"for many years\".",
-        "bullets": [
-          "The Great British Bake Off presenter says he has not been in contact with the convicted rapist \"for many years\"."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw808ll7x093o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-14T14:46:26.000Z"
-      },
-      {
-        "id": "top-2ecc0b27",
-        "title": "'Can you believe it?': SpaceX catches part of its Starship rocket on return to Earth",
-        "summary": "SpaceX has performed the historic catch using mechanical arms nicknamed \"chopsticks\".",
-        "bullets": [
-          "SpaceX has performed the historic catch using mechanical arms nicknamed \"chopsticks\"."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cwlym2gy3y3eo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-14T22:09:40.000Z"
-      },
-      {
-        "id": "tech-1fd8d38e",
-        "title": "James Webb telescope finds ice older than the star it orbits",
-        "summary": "Radiation and collisions reshape the planetary building materials.",
-        "bullets": [
-          "Radiation and collisions reshape the planetary building materials."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/science/2026/11/james-webb-telescope-finds-ice-older-than-the-star-it-orbits/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-14T12:15:48.000Z"
-      },
-      {
-        "id": "tech-7623ebae",
-        "title": "Winemakers are learning that conservation can be good for business",
-        "summary": "Healthy soils, native plants, and fewer chemicals are helping vineyards adapt.",
-        "bullets": [
-          "Healthy soils, native plants, and fewer chemicals are helping vineyards adapt."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/science/2026/11/winemakers-are-learning-that-conservation-can-be-good-for-business/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-14T12:05:51.000Z"
-      },
-      {
-        "id": "tech-50d9aeb2",
-        "title": "Starship flight 15 powers to orbit—setting up a possible catch on Saturday",
-        "summary": "One way or another, the company will get some more data on Saturday.",
-        "bullets": [
-          "One way or another, the company will get some more data on Saturday."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/space/2026/11/starship-flight-15-powers-to-orbit-setting-up-a-possible-catch-on-saturday/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-14T00:49:13.000Z"
-      },
-      {
-        "id": "tech-398d6eb6",
-        "title": "FAA has lifted its third-ever nationwide ground stop",
-        "summary": "Secretary of Transportation Sean Duffy blamed obsolete equipment for the outage.",
-        "bullets": [
-          "Secretary of Transportation Sean Duffy blamed obsolete equipment for the outage."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/tech-policy/2026/11/faa-orders-third-nationwide-ground-stop-in-its-history/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-13T23:17:38.000Z"
-      },
-      {
-        "id": "tech-aa56f5ca",
-        "title": "Millions of Americans are not taking their GLP-1 drugs as prescribed",
-        "summary": "Cost and access barriers are pushing people to modified use and unapproved versions.",
-        "bullets": [
-          "Cost and access barriers are pushing people to modified use and unapproved versions."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/health/2026/11/millions-in-us-use-unapproved-glp-1s-and-use-them-in-unapproved-ways/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-13T21:59:01.000Z"
-      },
-      {
-        "id": "ai-6bfc6511",
-        "title": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
-        "summary": "The petition had attracted more than 115,000 signatures as of Saturday afternoon.",
-        "bullets": [
-          "The petition had attracted more than 115,000 signatures as of Saturday afternoon."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-14T21:41:22.000Z"
-      },
-      {
-        "id": "ai-713f4681",
-        "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-        "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-        "bullets": [
-          "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-14T17:30:00.000Z"
-      },
-      {
-        "id": "ai-cd360eaf",
-        "title": "Asian governments react to Nvidia CEO Jensen Huang’s exit",
-        "summary": "Some governments moved to confirm chip supply commitments, while others are monitoring the impact on local projects or addressing ongoing investigations.",
-        "bullets": [
-          "Some governments moved to confirm chip supply commitments, while others are monitoring the impact on local projects or addressing ongoing..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/14/asian-governments-react-to-nvidia-ceo-jensen-huangs-exit/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-14T16:34:15.000Z"
-      },
-      {
-        "id": "ai-1ce4c391",
-        "title": "Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say",
-        "summary": "Nvidia poured tens of billions into AI startups under Huang. Without him at the helm, founders and VCs are bracing for smaller checks and lower valuations.",
-        "bullets": [
-          "Nvidia poured tens of billions into AI startups under Huang.",
-          "Without him at the helm, founders and VCs are bracing for smaller checks and lower valuations."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-13T22:43:00.000Z"
-      },
-      {
-        "id": "ai-f65f9383",
-        "title": "AI agent startup LangChain hits $3B valuation",
-        "summary": "LangChain now claims 7,000 customers of its model and platform agnostic agent management tool LangSmith.",
-        "bullets": [
-          "LangChain now claims 7,000 customers of its model and platform agnostic agent management tool LangSmith."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-13T19:37:57.000Z"
-      },
-      {
-        "id": "world-5261ed6d",
-        "title": "Copper wire upgrade caused nationwide flight suspension, US transport secretary says",
-        "summary": "The US government is trying to find out whether the chaos was caused by \"incompetence\" or faulty equipment.",
-        "bullets": [
-          "The US government is trying to find out whether the chaos was caused by \"incompetence\" or faulty equipment."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6wy9lynq4qno?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-14T19:12:25.000Z"
-      },
-      {
-        "id": "world-f7862b8f",
-        "title": "US has floated Ukraine ceding Donbas for Nato membership, Zelensky says",
-        "summary": "The US has not confirmed the Ukrainian president's comments which follow meetings US envoys had with him and Russia's Vladimir Putin.",
-        "bullets": [
-          "The US has not confirmed the Ukrainian president's comments which follow meetings US envoys had with him and Russia's Vladimir Putin."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwvg2l312ylqo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-14T20:41:45.000Z"
-      },
-      {
-        "id": "world-8cc9b658",
-        "title": "Italy fines Meta €805m over accessing users' photos",
-        "summary": "The social media giant is accused of not informing 20 million users it had access to their photos.",
-        "bullets": [
-          "The social media giant is accused of not informing 20 million users it had access to their photos."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwn83gxemk35o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-14T18:28:06.000Z"
-      },
-      {
-        "id": "world-2ecc0b27",
-        "title": "'Can you believe it?': SpaceX catches part of its Starship rocket on return to Earth",
-        "summary": "SpaceX has performed the historic catch using mechanical arms nicknamed \"chopsticks\".",
-        "bullets": [
-          "SpaceX has performed the historic catch using mechanical arms nicknamed \"chopsticks\"."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cwlym2gy3y3eo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-14T22:09:40.000Z"
-      },
-      {
-        "id": "world-14a8acd6",
-        "title": "Philippines wins first Eurovision Song Contest Asia",
-        "summary": "Front-runner Carmelle emerges victorious with her women's empowerment anthem Sobra-Sobra.",
-        "bullets": [
-          "Front-runner Carmelle emerges victorious with her women's empowerment anthem Sobra-Sobra."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqrlgnx9dx6eo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-14T18:17:58.000Z"
-      }
-    ]
-  },
-  {
     "date": "2026-11-15",
     "generatedAt": "2026-11-15T22:53:04.210Z",
     "articles": [
@@ -8018,6 +7751,273 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-13T16:43:12.000Z"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "generatedAt": "2026-12-14T14:17:03.475Z",
+    "articles": [
+      {
+        "id": "top-855559c3",
+        "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+        "summary": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.",
+        "bullets": [
+          "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-14T12:36:25.000Z"
+      },
+      {
+        "id": "top-4f3ed295",
+        "title": "Woman raped by strangers after husband drugged her tells BBC it could happen to anyone",
+        "summary": "In an exclusive interview with BBC Newsnight, Joanne Young, who was also raped by her husband, says she previously thought her 20-year marriage had been \"happy\".",
+        "bullets": [
+          "In an exclusive interview with BBC Newsnight, Joanne Young, who was also raped by her husband, says she previously thought her 20-year marriage had..."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c3grek95n90xo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-14T06:00:13.000Z"
+      },
+      {
+        "id": "top-4d27460e",
+        "title": "Watch Joanne Young in BBC interview: 'I could have died'",
+        "summary": "The mother tells BBC Newsnight she never suspected her husband's sexual abuse, and that what happened to her \"could happen to anybody\".",
+        "bullets": [
+          "The mother tells BBC Newsnight she never suspected her husband's sexual abuse, and that what happened to her \"could happen to anybody\"."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-14T06:02:20.000Z"
+      },
+      {
+        "id": "top-ff2ba34d",
+        "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+        "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+        "bullets": [
+          "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-14T14:14:09.000Z"
+      },
+      {
+        "id": "top-acc77e6f",
+        "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+        "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+        "bullets": [
+          "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-14T12:31:22.000Z"
+      },
+      {
+        "id": "tech-219a4ad5",
+        "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+        "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+        "bullets": [
+          "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-14T12:00:59.000Z"
+      },
+      {
+        "id": "tech-4f21c940",
+        "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+        "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
+        "bullets": [
+          "As \"Super El Niño” breaks records, an early-warning model can help detect disease."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-13T12:05:14.000Z"
+      },
+      {
+        "id": "tech-c4cc335d",
+        "title": "For sale: Custom space program, ready to launch",
+        "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
+        "bullets": [
+          "Countries no longer need a national space program.",
+          "What does that mean for geopolitics?"
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-12T12:11:14.000Z"
+      },
+      {
+        "id": "tech-035df743",
+        "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+        "summary": "95,000 pages: A transcription odyssey.",
+        "bullets": [
+          "95,000 pages: A transcription odyssey."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-12T11:00:57.000Z"
+      },
+      {
+        "id": "tech-7d752507",
+        "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+        "summary": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
+        "bullets": [
+          "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-11T22:44:19.000Z"
+      },
+      {
+        "id": "ai-6e480493",
+        "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+        "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+        "bullets": [
+          "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-13T21:51:05.000Z"
+      },
+      {
+        "id": "ai-408b8bca",
+        "title": "Claude users’ biggest request is AI safety",
+        "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+        "bullets": [
+          "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-13T19:33:17.000Z"
+      },
+      {
+        "id": "ai-e0acc1fd",
+        "title": "There’s more to the AI viking slop that’s circulating the internet",
+        "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+        "bullets": [
+          "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-13T16:00:00.000Z"
+      },
+      {
+        "id": "ai-26988e6d",
+        "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+        "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+        "bullets": [
+          "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-13T15:00:00.000Z"
+      },
+      {
+        "id": "ai-0a931115",
+        "title": "Google may have paused its work with data labeling startup Mercor",
+        "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+        "bullets": [
+          "The news is ostensibly unrelated to accusations about Mercor's business in China."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-12T20:50:56.000Z"
+      },
+      {
+        "id": "world-ef4e1151",
+        "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+        "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+        "bullets": [
+          "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-14T09:43:56.000Z"
+      },
+      {
+        "id": "world-ff2ba34d",
+        "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+        "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+        "bullets": [
+          "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-14T14:14:09.000Z"
+      },
+      {
+        "id": "world-071db516",
+        "title": "Burnham says he will call out Putin if he joins G20 via video",
+        "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+        "bullets": [
+          "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-14T09:15:49.000Z"
+      },
+      {
+        "id": "world-4b092ed1",
+        "title": "Race to find survivors as dozens feared trapped in India coal mine",
+        "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+        "bullets": [
+          "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-14T06:57:45.000Z"
+      },
+      {
+        "id": "world-64b64a63",
+        "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+        "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+        "bullets": [
+          "Violence has also raised concerns ahead of the January 2027 presidential election."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-14T14:11:36.000Z"
       }
     ]
   }
