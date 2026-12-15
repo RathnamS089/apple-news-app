@@ -1,272 +1,5 @@
 [
   {
-    "date": "2026-11-15",
-    "generatedAt": "2026-11-15T22:53:04.210Z",
-    "articles": [
-      {
-        "id": "top-7283615a",
-        "title": "Staggered age of consent to be discussed after Brand case, minister says",
-        "summary": "A woman who alleges she was raped by the jailed comedian when she was 16 is campaigning to see relationships between 16-and 17-year-olds and adults made illegal.",
-        "bullets": [
-          "A woman who alleges she was raped by the jailed comedian when she was 16 is campaigning to see relationships between 16-and 17-year-olds and adults..."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwdr1dmn563do?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-15T17:15:46.000Z"
-      },
-      {
-        "id": "top-c093ee2e",
-        "title": "Man and woman die and four arrested after police pursuit crash in Leeds",
-        "summary": "Four people have been arrested on suspicion of causing death by dangerous driving, police say.",
-        "bullets": [
-          "Four people have been arrested on suspicion of causing death by dangerous driving, police say."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm3eg8x9zkvno?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-15T12:38:28.000Z"
-      },
-      {
-        "id": "top-28a9bc98",
-        "title": "Zelensky urges US and Musk to lift Starlink restrictions and be on 'right side of history'",
-        "summary": "The Ukrainian president says the slowed-down internet is making it difficult to stop Russian attacks.",
-        "bullets": [
-          "The Ukrainian president says the slowed-down internet is making it difficult to stop Russian attacks."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6m25zg88k45o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-15T19:32:39.000Z"
-      },
-      {
-        "id": "top-250ba00f",
-        "title": "Prince Harry praises war veterans on surprise visit to Ukraine",
-        "summary": "He has been showing support for injured veterans in Ukraine and praising the country's resilience.",
-        "bullets": [
-          "He has been showing support for injured veterans in Ukraine and praising the country's resilience."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c60evn992jq8o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-15T22:00:13.000Z"
-      },
-      {
-        "id": "top-8a262afc",
-        "title": "UK will have 'voice' but no vote on EU food rules in Brexit reset",
-        "summary": "EU minister Hamish Falconer insists Britain would have some influence on policy as part of a new deal.",
-        "bullets": [
-          "EU minister Hamish Falconer insists Britain would have some influence on policy as part of a new deal."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6wy4l8nl42wo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-15T22:00:24.000Z"
-      },
-      {
-        "id": "tech-19c2ee49",
-        "title": "How the world’s fires changed while humanity hit pause",
-        "summary": "COVID-19 lockdowns cut global fire activity by 12.3 percent.",
-        "bullets": [
-          "COVID-19 lockdowns cut global fire activity by 12.3 percent."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/science/2026/11/how-the-worlds-fires-changed-while-humanity-hit-pause/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-15T12:07:34.000Z"
-      },
-      {
-        "id": "tech-68f18a8d",
-        "title": "SpaceX returned its Starship rocket on Saturday—but there's a catch",
-        "summary": "It felt like stepping into the future.",
-        "bullets": [
-          "It felt like stepping into the future."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/space/2026/11/with-starship-catch-spacex-still-shows-it-can-dazzle-the-world/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-15T00:40:59.000Z"
-      },
-      {
-        "id": "tech-1fd8d38e",
-        "title": "James Webb telescope finds ice older than the star it orbits",
-        "summary": "Radiation and collisions reshape the planetary building materials.",
-        "bullets": [
-          "Radiation and collisions reshape the planetary building materials."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/science/2026/11/james-webb-telescope-finds-ice-older-than-the-star-it-orbits/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-14T12:15:48.000Z"
-      },
-      {
-        "id": "tech-7623ebae",
-        "title": "Winemakers are learning that conservation can be good for business",
-        "summary": "Healthy soils, native plants, and fewer chemicals are helping vineyards adapt.",
-        "bullets": [
-          "Healthy soils, native plants, and fewer chemicals are helping vineyards adapt."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/science/2026/11/winemakers-are-learning-that-conservation-can-be-good-for-business/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-14T12:05:51.000Z"
-      },
-      {
-        "id": "tech-50d9aeb2",
-        "title": "Starship flight 15 powers to orbit—setting up a possible catch on Saturday",
-        "summary": "One way or another, the company will get some more data on Saturday.",
-        "bullets": [
-          "One way or another, the company will get some more data on Saturday."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/space/2026/11/starship-flight-15-powers-to-orbit-setting-up-a-possible-catch-on-saturday/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-14T00:49:13.000Z"
-      },
-      {
-        "id": "ai-5477d564",
-        "title": "Is bad news for Jensen Huang also bad news for the AI industry?",
-        "summary": "\"Jensen is Nvidia, right? And so much of this economy is riding on Nvidia.\"",
-        "bullets": [
-          "\"Jensen is Nvidia, right?",
-          "And so much of this economy is riding on Nvidia.\""
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/15/is-bad-news-for-jensen-huang-also-bad-news-for-the-ai-industry/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-15T21:56:35.000Z"
-      },
-      {
-        "id": "ai-696ee02a",
-        "title": "SNL gathers all the tech tycoons for a lesson in dating and spycraft",
-        "summary": "While awkward, creepy tech executives have become a recurring theme on Saturday Night Live, this week’s episode gave the cast a chance to show off all their impressions at once.",
-        "bullets": [
-          "While awkward, creepy tech executives have become a recurring theme on Saturday Night Live, this week’s episode gave the cast a chance to show off..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/15/snl-gathers-all-the-tech-tycoons-for-a-lesson-in-dating-and-spycraft/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-15T20:20:57.000Z"
-      },
-      {
-        "id": "ai-e0cf8f5a",
-        "title": "Where was Nvidia’s security team?",
-        "summary": "Nvidia’s security chief quietly left in August, and now that CEO Jensen Huang has stepped down over his relationships, including one with an executive at a company suspected of funneling chips to China, a former intelligence officer says it’s the...",
-        "bullets": [
-          "Nvidia’s security chief quietly left in August, and now that CEO Jensen Huang has stepped down over his relationships, including one with an executive at a company suspected of funneling chips to China, a former intelligence officer says it’s the..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/14/where-was-nvidias-security-team/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-15T00:08:07.000Z"
-      },
-      {
-        "id": "ai-6bfc6511",
-        "title": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
-        "summary": "The petition had attracted more than 115,000 signatures as of Saturday afternoon.",
-        "bullets": [
-          "The petition had attracted more than 115,000 signatures as of Saturday afternoon."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-14T21:41:22.000Z"
-      },
-      {
-        "id": "ai-713f4681",
-        "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-        "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-        "bullets": [
-          "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-14T17:30:00.000Z"
-      },
-      {
-        "id": "world-28a9bc98",
-        "title": "Zelensky urges US and Musk to lift Starlink restrictions and be on 'right side of history'",
-        "summary": "The Ukrainian president says the slowed-down internet is making it difficult to stop Russian attacks.",
-        "bullets": [
-          "The Ukrainian president says the slowed-down internet is making it difficult to stop Russian attacks."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6m25zg88k45o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-15T19:32:39.000Z"
-      },
-      {
-        "id": "world-978c41e5",
-        "title": "South Korea's top scorer in tax accountancy exam admits cheating",
-        "summary": "Han Won-seok, 34, confessed to using a hidden camera and AI to get a near-perfect mark on the significant test.",
-        "bullets": [
-          "Han Won-seok, 34, confessed to using a hidden camera and AI to get a near-perfect mark on the significant test."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckvg2ezvpe08o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-15T13:37:45.000Z"
-      },
-      {
-        "id": "world-f7b4f7fb",
-        "title": "Pope Leo rides in helicopter cockpit during Peru trip",
-        "summary": "The Pope took to the skies before arriving in Cusco on the penultimate day of his Latin America tour.",
-        "bullets": [
-          "The Pope took to the skies before arriving in Cusco on the penultimate day of his Latin America tour."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/c6pw4rl00lrjo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-15T18:38:11.000Z"
-      },
-      {
-        "id": "world-0032fe0d",
-        "title": "Suspected China spy linked to Nvidia's ex-boss left in 2025, Megaspeed says",
-        "summary": "The Nvidia scandal has raised questions over whether advanced AI chips ended up in China, despite US restrictions.",
-        "bullets": [
-          "The Nvidia scandal has raised questions over whether advanced AI chips ended up in China, despite US restrictions."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmdx1vpprk9vo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-15T22:24:20.000Z"
-      },
-      {
-        "id": "world-dcab76ed",
-        "title": "Czechs rally against plan to switch funding of public media",
-        "summary": "Protesters say the move will stifle media freedom, while the government insists broadcasters need to cut costs.",
-        "bullets": [
-          "Protesters say the move will stifle media freedom, while the government insists broadcasters need to cut costs."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm8e0knr7604o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-15T21:03:40.000Z"
-      }
-    ]
-  },
-  {
     "date": "2026-11-16",
     "generatedAt": "2026-11-16T19:39:27.490Z",
     "articles": [
@@ -8018,6 +7751,272 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-14T14:11:36.000Z"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "generatedAt": "2026-12-15T12:02:35.231Z",
+    "articles": [
+      {
+        "id": "top-93b5b7b9",
+        "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+        "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+        "bullets": [
+          "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-15T11:52:01.000Z"
+      },
+      {
+        "id": "top-082efd53",
+        "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
+        "summary": "The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.",
+        "bullets": [
+          "The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-15T10:02:22.000Z"
+      },
+      {
+        "id": "top-06d5dfca",
+        "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
+        "summary": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
+        "bullets": [
+          "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\"."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-15T11:43:25.000Z"
+      },
+      {
+        "id": "top-b644289b",
+        "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+        "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+        "bullets": [
+          "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-15T10:24:52.000Z"
+      },
+      {
+        "id": "top-de39c7b8",
+        "title": "'Some of them I do not like': Trump on G20 leaders",
+        "summary": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
+        "bullets": [
+          "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-15T07:42:28.000Z"
+      },
+      {
+        "id": "tech-34c4562c",
+        "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+        "summary": "The NemesIIS fallout is still very much in play.",
+        "bullets": [
+          "The NemesIIS fallout is still very much in play."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-14T21:38:06.000Z"
+      },
+      {
+        "id": "tech-daea09be",
+        "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+        "summary": "\"The booster is meant to land with tiny residuals.\"",
+        "bullets": [
+          "\"The booster is meant to land with tiny residuals.\""
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-14T21:28:02.000Z"
+      },
+      {
+        "id": "tech-2a6c6550",
+        "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+        "summary": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
+        "bullets": [
+          "Apple ignores citizenship, requires developers to remove apps to reinstate accounts."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-14T21:18:21.000Z"
+      },
+      {
+        "id": "tech-a3443e38",
+        "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
+        "summary": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
+        "bullets": [
+          "The 1970s action series was a global sensation, rocketing the actor to mega-stardom."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-14T21:00:25.000Z"
+      },
+      {
+        "id": "tech-d343acd6",
+        "title": "The looming shortage of astronaut transportation is no longer theoretical",
+        "summary": "Only Vast Space has secured transportation for its mission to the ISS.",
+        "bullets": [
+          "Only Vast Space has secured transportation for its mission to the ISS."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-14T20:12:41.000Z"
+      },
+      {
+        "id": "ai-cd8f75f1",
+        "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+        "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+        "bullets": [
+          "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-15T00:46:47.000Z"
+      },
+      {
+        "id": "ai-a06ca2a4",
+        "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+        "summary": "Perplexity's pivot to enterprise AI is working.",
+        "bullets": [
+          "Perplexity's pivot to enterprise AI is working."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-14T20:41:52.000Z"
+      },
+      {
+        "id": "ai-b8d3b631",
+        "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+        "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+        "bullets": [
+          "Skydive allows you to control your computer by speaking to OpenAI's models directly."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-14T19:38:11.000Z"
+      },
+      {
+        "id": "ai-78bbe36a",
+        "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+        "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+        "bullets": [
+          "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-14T19:32:28.000Z"
+      },
+      {
+        "id": "ai-5e5ede60",
+        "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+        "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+        "bullets": [
+          "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-14T17:00:00.000Z"
+      },
+      {
+        "id": "world-b644289b",
+        "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+        "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+        "bullets": [
+          "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-15T10:24:52.000Z"
+      },
+      {
+        "id": "world-c82419d6",
+        "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+        "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+        "bullets": [
+          "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-15T08:47:52.000Z"
+      },
+      {
+        "id": "world-c2edd0cf",
+        "title": "US signs trade deals with Vietnam and India at G20",
+        "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+        "bullets": [
+          "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-15T04:05:57.000Z"
+      },
+      {
+        "id": "world-9d4dda21",
+        "title": "Hope and anguish as Indian miners remain trapped since Sunday",
+        "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
+        "bullets": [
+          "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-15T07:53:41.000Z"
+      },
+      {
+        "id": "world-c7dd2cb2",
+        "title": "Venezuela pardons more than 1,000 people detained over political protests",
+        "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
+        "bullets": [
+          "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-15T11:21:45.000Z"
       }
     ]
   }
