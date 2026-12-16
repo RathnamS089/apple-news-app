@@ -1,272 +1,5 @@
 [
   {
-    "date": "2026-11-16",
-    "generatedAt": "2026-11-16T19:39:27.490Z",
-    "articles": [
-      {
-        "id": "top-c5bf5b8a",
-        "title": "Russell Brand prison message 'appalling' and being investigated, No 10 says",
-        "summary": "Brand's wife read out comments from the comedian on their podcast in which the convicted rapist said he was \"not guilty of the offences I have been jailed for\".",
-        "bullets": [
-          "Brand's wife read out comments from the comedian on their podcast in which the convicted rapist said he was \"not guilty of the offences I have been..."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm9d7pe8y559o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-16T18:22:22.000Z"
-      },
-      {
-        "id": "top-83701c46",
-        "title": "When will we see Robert Pattinson as Bond in cinemas?",
-        "summary": "Robert Pattinson has been announced as the next James Bond, becoming the seventh actor to take up the mantle of 007.",
-        "bullets": [
-          "Robert Pattinson has been announced as the next James Bond, becoming the seventh actor to take up the mantle of 007."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cmd91xjd9zk2o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-16T17:18:54.000Z"
-      },
-      {
-        "id": "top-22d90fcf",
-        "title": "Create more jobs for under-25s by cutting National Insurance, key report urges",
-        "summary": "Some parents are so desperate for their children to find a job that they've offered to pay their wages, one hairdresser has told the BBC.",
-        "bullets": [
-          "Some parents are so desperate for their children to find a job that they've offered to pay their wages, one hairdresser has told the BBC."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6p9dzmj514ko?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-16T13:19:33.000Z"
-      },
-      {
-        "id": "top-ab63fe80",
-        "title": "Lindsay Clancy to face retrial next year for deaths of her three children",
-        "summary": "The 36-year-old's first trial this year fell apart when a 12-person jury failed to reach a verdict.",
-        "bullets": [
-          "The 36-year-old's first trial this year fell apart when a 12-person jury failed to reach a verdict."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5y1v8de35go?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-16T19:30:30.000Z"
-      },
-      {
-        "id": "top-f6e09da2",
-        "title": "Forensic expert says his analysis raises doubts about how Epstein died",
-        "summary": "Professor Michael Freeman tells BBC Newsnight that he believes the convicted sex offender's injuries are consistent with a homicide.",
-        "bullets": [
-          "Professor Michael Freeman tells BBC Newsnight that he believes the convicted sex offender's injuries are consistent with a homicide."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c5n4exg1kkmyo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-16T19:19:18.000Z"
-      },
-      {
-        "id": "tech-02942a9f",
-        "title": "Meet the new James Bond: Robert Pattinson",
-        "summary": "Producers cite \"his fearlessness as an actor, his self-deprecating wit\" and continual reinvention as factors.",
-        "bullets": [
-          "Producers cite \"his fearlessness as an actor, his self-deprecating wit\" and continual reinvention as factors."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/culture/2026/11/meet-the-new-james-bond-robert-pattinson/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-16T19:36:25.000Z"
-      },
-      {
-        "id": "tech-b78c9f68",
-        "title": "US moves to cut China’s remote access to AI chips",
-        "summary": "Trump bets China won’t mind US blocking remote access to AI chips.",
-        "bullets": [
-          "Trump bets China won’t mind US blocking remote access to AI chips."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/tech-policy/2026/11/us-moves-to-cut-chinas-remote-access-to-ai-chips/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-16T19:10:09.000Z"
-      },
-      {
-        "id": "tech-7688a298",
-        "title": "US now \"comfortable\" with children dying of measles as death toll hits 10",
-        "summary": "International authorities will announce US lost its elimination status Tuesday.",
-        "bullets": [
-          "International authorities will announce US lost its elimination status Tuesday."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/health/2026/11/us-now-comfortable-with-children-dying-of-measles-as-death-toll-hits-10/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-16T16:39:29.000Z"
-      },
-      {
-        "id": "tech-6d9d98c1",
-        "title": "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
-        "summary": "Huang is weighing a return just days after resigning amid a deepening scandal.",
-        "bullets": [
-          "Huang is weighing a return just days after resigning amid a deepening scandal."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/ai/2026/11/jensen-huang-allies-build-a-war-room-to-get-him-back-at-nvidia/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-16T14:06:16.000Z"
-      },
-      {
-        "id": "tech-76d7a1a2",
-        "title": "Mercedes' clever new driving assist handles complex traffic like a champ",
-        "summary": "The point-to-point driver assist is coming to the US and Germany in 2027.",
-        "bullets": [
-          "The point-to-point driver assist is coming to the US and Germany in 2027."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/cars/2026/11/mercedes-clever-new-driving-assist-handles-complex-traffic-like-a-champ/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-16T14:00:05.000Z"
-      },
-      {
-        "id": "ai-48af60df",
-        "title": "Trump says ex-Nvidia CEO Jensen Huang’s affair with an alleged Chinese spy did not threaten national security",
-        "summary": "Trump contradicted his own government's intelligence officials, who reportedly concluded that Alice Huang is a Chinese spy.",
-        "bullets": [
-          "Trump contradicted his own government's intelligence officials, who reportedly concluded that Alice Huang is a Chinese spy."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/16/trump-says-ex-nvidia-ceo-jensen-huangs-affair-with-an-alleged-chinese-spy-did-not-threaten-national-security/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-16T19:12:02.000Z"
-      },
-      {
-        "id": "ai-339a8997",
-        "title": "Sam Altman on Nvidia without Jensen Huang: the industry will be ‘fine’",
-        "summary": "OpenAI CEO Sam Altman acknowledged the special role Nvidia CEO Jensen Huang has played in the AI boom, but ultimately thinks the industry will be “fine” without him at the helm.",
-        "bullets": [
-          "OpenAI CEO Sam Altman acknowledged the special role Nvidia CEO Jensen Huang has played in the AI boom, but ultimately thinks the industry will be..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/16/sam-altman-on-nvidia-without-jensen-huang-the-industry-will-be-fine/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-16T18:11:10.000Z"
-      },
-      {
-        "id": "ai-3e0f6888",
-        "title": "FBI says Artex AI open-source hacking tool used to breach networks in ‘under three hours’",
-        "summary": "The FBI says that the open-source hacking tool was used in cyberattacks targeting a U.S. IT giant and the South Korean financial industry.",
-        "bullets": [
-          "The FBI says that the open-source hacking tool was used in cyberattacks targeting a U.S.",
-          "IT giant and the South Korean financial industry."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-16T17:36:43.000Z"
-      },
-      {
-        "id": "ai-2966f915",
-        "title": "Jordan Belfort’s new AI voice startup, Tone, wants to sell like the ‘Wolf of Wall Street’",
-        "summary": "Belfort claims his AI sales voice can already close deals almost as well as the best human salespeople, and he thinks it will catch up in a year.",
-        "bullets": [
-          "Belfort claims his AI sales voice can already close deals almost as well as the best human salespeople, and he thinks it will catch up in a year."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/16/jordan-belforts-new-ai-voice-startup-tone-wants-to-sell-like-the-wolf-of-wall-street/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-16T17:10:00.000Z"
-      },
-      {
-        "id": "ai-3d233918",
-        "title": "OpenAI will embed safety researchers to investigate AI subversion",
-        "summary": "OpenAI will embed six Apollo Research evaluators to investigate whether its AI models engage in subversive behavior, but restrictions on access and disclosure raise questions about their independence.",
-        "bullets": [
-          "OpenAI will embed six Apollo Research evaluators to investigate whether its AI models engage in subversive behavior, but restrictions on access and disclosure raise questions about their independence."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/16/openai-will-embed-apollo-researchers-to-investigate-ai-subversion/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-16T17:02:43.000Z"
-      },
-      {
-        "id": "world-fabc7bf7",
-        "title": "Five EU countries announce migrant deportation centre in Rwanda",
-        "summary": "Germany, Denmark, Austria, Greece and the Netherlands have announced a \"return hub\" for failed asylum seekers.",
-        "bullets": [
-          "Germany, Denmark, Austria, Greece and the Netherlands have announced a \"return hub\" for failed asylum seekers."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw987343352go?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-16T16:27:24.000Z"
-      },
-      {
-        "id": "world-968db250",
-        "title": "Yemeni forces retreat to defend port city from Houthis",
-        "summary": "Saudi-backed forces say they are moving troops from the Bab al-Mandab Strait to protect the interim capital, Aden.",
-        "bullets": [
-          "Saudi-backed forces say they are moving troops from the Bab al-Mandab Strait to protect the interim capital, Aden."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqvg2xgyvnjpo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-16T11:09:38.000Z"
-      },
-      {
-        "id": "world-ca1a9b4f",
-        "title": "Trump backs return of ex-Nvidia boss after 'Bring Jensen Back' campaign launched",
-        "summary": "A number of tech figures want the board of the AI chip giant to give Jensen Huang his job back.",
-        "bullets": [
-          "A number of tech figures want the board of the AI chip giant to give Jensen Huang his job back."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cry49plv8v3go?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-16T19:16:52.000Z"
-      },
-      {
-        "id": "world-8cfa4966",
-        "title": "Landmark Crimea bridge hit as Russia reports biggest Ukrainian drone attack of war",
-        "summary": "Russia said Ukraine had launched over 2,000 drones over the course of a day, while Kyiv came under a record 17 air raid alerts.",
-        "bullets": [
-          "Russia said Ukraine had launched over 2,000 drones over the course of a day, while Kyiv came under a record 17 air raid alerts."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckx27v6dpjz0o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-16T14:58:12.000Z"
-      },
-      {
-        "id": "world-83701c46",
-        "title": "When will we see Robert Pattinson as Bond in cinemas?",
-        "summary": "Robert Pattinson has been announced as the next James Bond, becoming the seventh actor to take up the mantle of 007.",
-        "bullets": [
-          "Robert Pattinson has been announced as the next James Bond, becoming the seventh actor to take up the mantle of 007."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cmd91xjd9zk2o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-16T17:18:54.000Z"
-      }
-    ]
-  },
-  {
     "date": "2026-11-17",
     "generatedAt": "2026-11-17T16:06:18.298Z",
     "articles": [
@@ -8017,6 +7750,272 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-15T11:21:45.000Z"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "generatedAt": "2026-12-16T05:59:11.174Z",
+    "articles": [
+      {
+        "id": "top-c0700ffa",
+        "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
+        "summary": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+        "bullets": [
+          "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-15T22:00:03.000Z"
+      },
+      {
+        "id": "top-a072866f",
+        "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
+        "summary": "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.",
+        "bullets": [
+          "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-15T22:17:57.000Z"
+      },
+      {
+        "id": "top-1d569ad2",
+        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+        "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+        "bullets": [
+          "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI..."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-16T05:53:15.000Z"
+      },
+      {
+        "id": "top-844ab1b6",
+        "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+        "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+        "bullets": [
+          "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-15T18:22:58.000Z"
+      },
+      {
+        "id": "top-1314e300",
+        "title": "US immigration agent charged with murder over Alex Pretti shooting",
+        "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
+        "bullets": [
+          "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-16T00:07:01.000Z"
+      },
+      {
+        "id": "tech-707308ba",
+        "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+        "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
+        "bullets": [
+          "The $800 test raises concerns about scary false positives and dangerous false negatives."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-15T23:33:33.000Z"
+      },
+      {
+        "id": "tech-d8529908",
+        "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+        "summary": "Cases of the parasitic flies have tripled since the start of November.",
+        "bullets": [
+          "Cases of the parasitic flies have tripled since the start of November."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-15T19:44:38.000Z"
+      },
+      {
+        "id": "tech-06a88241",
+        "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+        "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+        "bullets": [
+          "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-15T18:49:20.000Z"
+      },
+      {
+        "id": "tech-c75b407e",
+        "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+        "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+        "bullets": [
+          "The DeepMind team believes Lyria 4 can be an element of your creative expression."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-15T18:00:31.000Z"
+      },
+      {
+        "id": "tech-1d327f34",
+        "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
+        "summary": "AG: Prediction market regulator \"cannot rewrite law to take control of sports betting.\"",
+        "bullets": [
+          "AG: Prediction market regulator \"cannot rewrite law to take control of sports betting.\""
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-15T17:39:31.000Z"
+      },
+      {
+        "id": "ai-269fff24",
+        "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+        "summary": "Muse app will be available only on iOS in India at launch",
+        "bullets": [
+          "Muse app will be available only on iOS in India at launch"
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-16T03:42:00.000Z"
+      },
+      {
+        "id": "ai-7a5ad1dc",
+        "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+        "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+        "bullets": [
+          "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-15T23:48:41.000Z"
+      },
+      {
+        "id": "ai-126a3b50",
+        "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+        "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+        "bullets": [
+          "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-15T23:35:00.000Z"
+      },
+      {
+        "id": "ai-30ad552b",
+        "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+        "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+        "bullets": [
+          "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-15T21:34:10.000Z"
+      },
+      {
+        "id": "ai-9a7d36d2",
+        "title": "A new kind of cyberattack is targeting coding agents",
+        "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+        "bullets": [
+          "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-15T20:49:47.000Z"
+      },
+      {
+        "id": "world-1d569ad2",
+        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+        "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+        "bullets": [
+          "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI..."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-16T05:53:15.000Z"
+      },
+      {
+        "id": "world-5c63cc4a",
+        "title": "G20 exposes rifts between Trump and allies on Russia",
+        "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+        "bullets": [
+          "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-16T01:44:27.000Z"
+      },
+      {
+        "id": "world-0e2c6311",
+        "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+        "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+        "bullets": [
+          "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-15T21:32:38.000Z"
+      },
+      {
+        "id": "world-4e2631eb",
+        "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+        "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+        "bullets": [
+          "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-15T18:02:43.000Z"
+      },
+      {
+        "id": "world-89e82315",
+        "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+        "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+        "bullets": [
+          "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-15T17:02:38.000Z"
       }
     ]
   }
