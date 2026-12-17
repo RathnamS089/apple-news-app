@@ -1,273 +1,5 @@
 [
   {
-    "date": "2026-11-17",
-    "generatedAt": "2026-11-17T16:06:18.298Z",
-    "articles": [
-      {
-        "id": "top-36dc96c0",
-        "title": "Watch: What's in the Milburn review?",
-        "summary": "The government-backed review proposes changes to tax, welfare and education to help get young people into work.",
-        "bullets": [
-          "The government-backed review proposes changes to tax, welfare and education to help get young people into work."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/c3j4r9jgkynzo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-17T11:30:06.000Z"
-      },
-      {
-        "id": "top-eb747311",
-        "title": "At a glance: Key proposals from Milburn's Neets report",
-        "summary": "A major review proposes widespread changes to help get young people into work across the UK.",
-        "bullets": [
-          "A major review proposes widespread changes to help get young people into work across the UK."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq074grvdpz2o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-17T11:31:40.000Z"
-      },
-      {
-        "id": "top-5688ec09",
-        "title": "Why Milburn's Neets reforms will only save £200m a year by 2036",
-        "summary": "Milburn's plan to help young people promises to save money from the UK's welfare bill. BBC Verify has taken a look at the numbers.",
-        "bullets": [
-          "Milburn's plan to help young people promises to save money from the UK's welfare bill.",
-          "BBC Verify has taken a look at the numbers."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6205wlz8vn0o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-17T13:15:59.000Z"
-      },
-      {
-        "id": "top-8a4e708f",
-        "title": "Out of work and not in college: How quickly could Milburn's plans help you?",
-        "summary": "The government-backed report says its recommendations could help 440,000 young people into work by 2036.",
-        "bullets": [
-          "The government-backed report says its recommendations could help 440,000 young people into work by 2036."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6x2wnz3k7lno?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-17T14:43:05.000Z"
-      },
-      {
-        "id": "top-98bc4bb5",
-        "title": "Putin's Crimea bridge partly collapses as Zelensky hails 'unprecedented' attack by Ukraine",
-        "summary": "Ukraine says the missile and drone attack on the strategic bridge in the Russian-annexed Crimea took weeks to plan.",
-        "bullets": [
-          "Ukraine says the missile and drone attack on the strategic bridge in the Russian-annexed Crimea took weeks to plan."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw772jk4rvmxo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-17T13:01:11.000Z"
-      },
-      {
-        "id": "tech-f6331d1d",
-        "title": "House Democrats promise a US return to global climate talks",
-        "summary": "A new House majority can push climate policy, but a full US return remains uncertain.",
-        "bullets": [
-          "A new House majority can push climate policy, but a full US return remains uncertain."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/tech-policy/2026/11/house-democrats-promise-a-us-return-to-global-climate-talks/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-17T15:32:43.000Z"
-      },
-      {
-        "id": "tech-0b6dbda2",
-        "title": "Ars Live: What do drone strikes on data centers mean for the future? Talk at 1 pm EST today",
-        "summary": "Ars Live discussion is happening today, November 17, at 1 pm Eastern Time.",
-        "bullets": [
-          "Ars Live discussion is happening today, November 17, at 1 pm Eastern Time."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/11/ars-live-can-the-cloud-survive-drone-strikes-on-data-centers/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-17T15:28:59.000Z"
-      },
-      {
-        "id": "tech-24e0e125",
-        "title": "Grok Bot took unapproved actions, ignored orders to stop, and then denied it",
-        "summary": "AI agent takes unapproved actions even when laptop lid is closed and told not to.",
-        "bullets": [
-          "AI agent takes unapproved actions even when laptop lid is closed and told not to."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-17T14:00:29.000Z"
-      },
-      {
-        "id": "tech-acf2949f",
-        "title": "Artist brings old Space Shuttle tank back to life",
-        "summary": "\"It's definitely the largest art project I've ever worked on.\"",
-        "bullets": [
-          "\"It's definitely the largest art project I've ever worked on.\""
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/space/2026/11/how-an-artist-gave-shape-to-a-space-shuttles-new-towering-exhibit/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-17T12:15:54.000Z"
-      },
-      {
-        "id": "tech-65dd582a",
-        "title": "Robo-soldier startup backed by Eric Trump misses payroll, may collapse",
-        "summary": "Robotics startup misses payroll a year after CEO used funds for luxury home.",
-        "bullets": [
-          "Robotics startup misses payroll a year after CEO used funds for luxury home."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/ai/2026/11/robo-soldier-startup-backed-by-eric-trump-misses-payroll-may-collapse/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-16T22:58:27.000Z"
-      },
-      {
-        "id": "ai-d3464d97",
-        "title": "Voyage Labs raises $12 million for a specialized AI travel assistant",
-        "summary": "Planning a trip is a favorite demo for personal AI assistants: you can try it with Muse, or with Gemini or half a dozen other choices. But while most pitches use travel-planning as part of a general-purpose agent pitch, a new startup from a Google...",
-        "bullets": [
-          "Planning a trip is a favorite demo for personal AI assistants: you can try it with Muse, or with Gemini or half a dozen other choices.",
-          "But while most pitches use travel-planning as part of a general-purpose agent pitch, a new startup from a Google Maps alum is betting that a..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/17/voyage-labs-raises-12-million-for-a-specialized-ai-travel-assistant/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-17T15:00:00.000Z"
-      },
-      {
-        "id": "ai-32c8cb30",
-        "title": "Isomorphic Labs raises $5B as it looks to take drug candidates to clinical trials",
-        "summary": "Isomorphic Labs, the AI drug-discovery platform that was spun out of Google’s DeepMind in 2021, has raised $5 Billion in a Series C funding round.",
-        "bullets": [
-          "Isomorphic Labs, the AI drug-discovery platform that was spun out of Google’s DeepMind in 2021, has raised $5 Billion in a Series C funding round."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-17T14:50:58.000Z"
-      },
-      {
-        "id": "ai-e7d13f89",
-        "title": "Science Corporation’s brain tech is worth $3.5 billion after new funding",
-        "summary": "Science Corp raised a $400 million Series D to scale up its anti-blindness business.",
-        "bullets": [
-          "Science Corp raised a $400 million Series D to scale up its anti-blindness business."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/17/science-corporations-brain-tech-is-worth-3-5-billion-after-new-funding/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-17T14:26:46.000Z"
-      },
-      {
-        "id": "ai-25d23def",
-        "title": "Nvidia’s first big move after Jensen Huang’s exit targets national security",
-        "summary": "The new standing committee will give board-level oversight of national security policies, export control compliance, and global trade risks, the company said.",
-        "bullets": [
-          "The new standing committee will give board-level oversight of national security policies, export control compliance, and global trade risks, the..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/17/nvidias-first-big-move-after-jensen-huangs-exit-targets-national-security/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-17T14:05:30.000Z"
-      },
-      {
-        "id": "ai-b3b103d9",
-        "title": "Spotify’s new tool aims to stop deepfakes from being attributed to real artists",
-        "summary": "The update comes as Billboard reported last month that Sony Music had requested the removal of more than 260,000 deepfake songs from digital platforms, nearly double the number the label disclosed in March.",
-        "bullets": [
-          "The update comes as Billboard reported last month that Sony Music had requested the removal of more than 260,000 deepfake songs from digital platforms, nearly double the number the label disclosed in March."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/17/spotifys-new-tool-aims-to-stop-deepfakes-from-being-attributed-to-real-artists/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-17T14:00:00.000Z"
-      },
-      {
-        "id": "world-98bc4bb5",
-        "title": "Putin's Crimea bridge partly collapses as Zelensky hails 'unprecedented' attack by Ukraine",
-        "summary": "Ukraine says the missile and drone attack on the strategic bridge in the Russian-annexed Crimea took weeks to plan.",
-        "bullets": [
-          "Ukraine says the missile and drone attack on the strategic bridge in the Russian-annexed Crimea took weeks to plan."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw772jk4rvmxo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-17T13:01:11.000Z"
-      },
-      {
-        "id": "world-2d1a29cc",
-        "title": "How the attack on Crimean Bridge unfolded",
-        "summary": "One of the key symbols of Russia's occupation of Ukraine has suffered major damage after a seven-stage attack by Kyiv.",
-        "bullets": [
-          "One of the key symbols of Russia's occupation of Ukraine has suffered major damage after a seven-stage attack by Kyiv."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/crz9dgz28zwdo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-17T15:38:10.000Z"
-      },
-      {
-        "id": "world-9161670e",
-        "title": "Palestinian woman, 72, shot dead by Israeli settlers in West Bank, health ministry says",
-        "summary": "Palestinians say there was an attack by settlers in al-Duyuk al-Tahta, while the Israeli military says the settlers fired after being attacked.",
-        "bullets": [
-          "Palestinians say there was an attack by settlers in al-Duyuk al-Tahta, while the Israeli military says the settlers fired after being attacked."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqrlg377638yo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-17T15:36:11.000Z"
-      },
-      {
-        "id": "world-68f77380",
-        "title": "Nvidia partner Megaspeed being investigated by US government over chip exports",
-        "summary": "The Singapore-based company is suspected of helping to ship high-end AI chips from tech giant Nvidia to China, violating US export rules.",
-        "bullets": [
-          "The Singapore-based company is suspected of helping to ship high-end AI chips from tech giant Nvidia to China, violating US export rules."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmn504nq5033o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-17T11:17:32.000Z"
-      },
-      {
-        "id": "world-8e14a86e",
-        "title": "Indian woman gang-raped while pregnant in 2002 'heartbroken' after two perpetrators bailed",
-        "summary": "Bilkis Bano has spoken of her \"pain, shock and disbelief\" at the top court order and vowed to fight back.",
-        "bullets": [
-          "Bilkis Bano has spoken of her \"pain, shock and disbelief\" at the top court order and vowed to fight back."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cr868wd2qg18o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-17T09:27:44.000Z"
-      }
-    ]
-  },
-  {
     "date": "2026-11-18",
     "generatedAt": "2026-11-18T20:36:44.423Z",
     "articles": [
@@ -8017,6 +7749,272 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-16T14:21:56.000Z"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "generatedAt": "2026-12-17T00:10:31.578Z",
+    "articles": [
+      {
+        "id": "top-c3051556",
+        "title": "New BBC licence fee plan for every household set out by culture secretary",
+        "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+        "bullets": [
+          "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-16T21:27:42.000Z"
+      },
+      {
+        "id": "top-f5747b92",
+        "title": "What does the new BBC funding plan mean for you?",
+        "summary": "The proposed changes will come into force at the start of 2028, when the BBC's new Royal Charter begins.",
+        "bullets": [
+          "The proposed changes will come into force at the start of 2028, when the BBC's new Royal Charter begins."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-16T16:00:47.000Z"
+      },
+      {
+        "id": "top-4418534b",
+        "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+        "summary": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+        "bullets": [
+          "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\"."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-16T22:31:12.000Z"
+      },
+      {
+        "id": "top-aec65b59",
+        "title": "Man who plotted terror attacks jailed for 20 years",
+        "summary": "Ilyas Akhtar's preparations had \"reached an advanced stage and were near completion\", a court hears.",
+        "bullets": [
+          "Ilyas Akhtar's preparations had \"reached an advanced stage and were near completion\", a court hears."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-16T18:44:57.000Z"
+      },
+      {
+        "id": "top-2e14ee0e",
+        "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+        "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+        "bullets": [
+          "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-16T20:46:34.000Z"
+      },
+      {
+        "id": "tech-ce5a2fdf",
+        "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+        "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+        "bullets": [
+          "LG explains why its TV firmware mentions reviews-site \"RTINGS.\""
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-16T19:46:55.000Z"
+      },
+      {
+        "id": "tech-89dc5f19",
+        "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+        "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+        "bullets": [
+          "US tech firms found Russian recruiters using their AI and social media tools."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-16T18:47:34.000Z"
+      },
+      {
+        "id": "tech-102e58a1",
+        "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+        "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+        "bullets": [
+          "FTC gets Google to cave to parents’ demands on AI search in schools."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-16T17:49:10.000Z"
+      },
+      {
+        "id": "tech-75310e8d",
+        "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+        "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+        "bullets": [
+          "US president offered to export more semiconductors despite scrutiny over Nvidia scandal."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-16T15:14:56.000Z"
+      },
+      {
+        "id": "tech-f5fe1435",
+        "title": "Everyone's pivoting to military space—except this deep space startup",
+        "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
+        "bullets": [
+          "Can one build a profitable space company whose primary purpose is space exploration?"
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-16T14:43:16.000Z"
+      },
+      {
+        "id": "ai-8454b169",
+        "title": "Google launches Titanium, its first dedicated frontier cyber model",
+        "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+        "bullets": [
+          "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-16T22:01:11.000Z"
+      },
+      {
+        "id": "ai-abc92c73",
+        "title": "State AGs say they don’t need new laws to rein in frontier AI",
+        "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+        "bullets": [
+          "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-16T20:48:54.000Z"
+      },
+      {
+        "id": "ai-36b80159",
+        "title": "The unfolding Jensen Huang scandal: a timeline",
+        "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+        "bullets": [
+          "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-16T20:40:00.000Z"
+      },
+      {
+        "id": "ai-abdcbd32",
+        "title": "Muse arrives on Meta AI glasses in the US",
+        "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+        "bullets": [
+          "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-16T20:38:07.000Z"
+      },
+      {
+        "id": "ai-98d35f7a",
+        "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+        "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+        "bullets": [
+          "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-16T19:13:34.000Z"
+      },
+      {
+        "id": "world-2e14ee0e",
+        "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+        "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+        "bullets": [
+          "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-16T20:46:34.000Z"
+      },
+      {
+        "id": "world-20fe5cd2",
+        "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+        "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+        "bullets": [
+          "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-16T14:22:58.000Z"
+      },
+      {
+        "id": "world-2e8428ea",
+        "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+        "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+        "bullets": [
+          "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-16T21:50:42.000Z"
+      },
+      {
+        "id": "world-5eaf2a26",
+        "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+        "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+        "bullets": [
+          "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-16T14:21:56.000Z"
+      },
+      {
+        "id": "world-2792cf69",
+        "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+        "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+        "bullets": [
+          "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-16T19:26:16.000Z"
       }
     ]
   }
