@@ -7754,34 +7754,8 @@
   },
   {
     "date": "2026-12-17",
-    "generatedAt": "2026-12-17T00:10:31.578Z",
+    "generatedAt": "2026-12-17T05:58:06.405Z",
     "articles": [
-      {
-        "id": "top-c3051556",
-        "title": "New BBC licence fee plan for every household set out by culture secretary",
-        "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
-        "bullets": [
-          "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-16T21:27:42.000Z"
-      },
-      {
-        "id": "top-f5747b92",
-        "title": "What does the new BBC funding plan mean for you?",
-        "summary": "The proposed changes will come into force at the start of 2028, when the BBC's new Royal Charter begins.",
-        "bullets": [
-          "The proposed changes will come into force at the start of 2028, when the BBC's new Royal Charter begins."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-16T16:00:47.000Z"
-      },
       {
         "id": "top-4418534b",
         "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
@@ -7796,30 +7770,56 @@
         "publishedAt": "2026-12-16T22:31:12.000Z"
       },
       {
-        "id": "top-aec65b59",
-        "title": "Man who plotted terror attacks jailed for 20 years",
-        "summary": "Ilyas Akhtar's preparations had \"reached an advanced stage and were near completion\", a court hears.",
+        "id": "top-6e80cb45",
+        "title": "UK to have warmest year ever in 2026, Met Office says",
+        "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
         "bullets": [
-          "Ilyas Akhtar's preparations had \"reached an advanced stage and were near completion\", a court hears."
+          "This year is expected to beat the record average annual temperature for the second year in a row."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-16T18:44:57.000Z"
+        "publishedAt": "2026-12-17T00:51:09.000Z"
       },
       {
-        "id": "top-2e14ee0e",
-        "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-        "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+        "id": "top-54f1ddb8",
+        "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+        "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
         "bullets": [
-          "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
+          "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-16T20:46:34.000Z"
+        "publishedAt": "2026-12-17T00:59:09.000Z"
+      },
+      {
+        "id": "top-696657b6",
+        "title": "Britain's tap water is overwhelmingly safe. So why are some people worried?",
+        "summary": "Concerns about tap water are believed to be fuelling Britain's thirst for bottled. Are they justified?",
+        "bullets": [
+          "Concerns about tap water are believed to be fuelling Britain's thirst for bottled."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cke89rm31487o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-17T01:02:16.000Z"
+      },
+      {
+        "id": "top-a701b272",
+        "title": "Miscarriage of justice victims deserve payouts for failings, report urges",
+        "summary": "Wrongly convicted people have faced an almost impossible test by having to prove their innocence in order to get a payout, the Law Commission says.",
+        "bullets": [
+          "Wrongly convicted people have faced an almost impossible test by having to prove their innocence in order to get a payout, the Law Commission says."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck868z8017p6o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-17T01:09:39.000Z"
       },
       {
         "id": "tech-ce5a2fdf",
@@ -7887,6 +7887,45 @@
         "publishedAt": "2026-12-16T14:43:16.000Z"
       },
       {
+        "id": "ai-3b9e08c4",
+        "title": "How Higgsfield built a fast-growing business around AI video",
+        "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+        "bullets": [
+          "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-17T04:53:24.000Z"
+      },
+      {
+        "id": "ai-ffa32efc",
+        "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+        "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+        "bullets": [
+          "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-17T01:09:22.000Z"
+      },
+      {
+        "id": "ai-802a043c",
+        "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+        "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+        "bullets": [
+          "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-17T00:21:58.000Z"
+      },
+      {
         "id": "ai-8454b169",
         "title": "Google launches Titanium, its first dedicated frontier cyber model",
         "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
@@ -7902,9 +7941,9 @@
       {
         "id": "ai-abc92c73",
         "title": "State AGs say they don’t need new laws to rein in frontier AI",
-        "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+        "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
         "bullets": [
-          "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation."
+          "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation."
         ],
         "source": "AI News & Artificial Intelligence | TechCrunch",
         "sourceUrl": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
@@ -7913,43 +7952,17 @@
         "publishedAt": "2026-12-16T20:48:54.000Z"
       },
       {
-        "id": "ai-36b80159",
-        "title": "The unfolding Jensen Huang scandal: a timeline",
-        "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+        "id": "world-1672a8f6",
+        "title": "Trump vetoes Epstein files bill minutes before deadline",
+        "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
         "bullets": [
-          "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
+          "The bill would have become a law compelling his administration to release more files connected to the late sex offender."
         ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-        "category": "ai",
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-16T20:40:00.000Z"
-      },
-      {
-        "id": "ai-abdcbd32",
-        "title": "Muse arrives on Meta AI glasses in the US",
-        "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-        "bullets": [
-          "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-12-16T20:38:07.000Z"
-      },
-      {
-        "id": "ai-98d35f7a",
-        "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-        "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-        "bullets": [
-          "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-12-16T19:13:34.000Z"
+        "publishedAt": "2026-12-17T05:07:15.000Z"
       },
       {
         "id": "world-2e14ee0e",
@@ -7962,7 +7975,7 @@
         "sourceUrl": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-16T20:46:34.000Z"
+        "publishedAt": "2026-12-17T04:43:02.000Z"
       },
       {
         "id": "world-20fe5cd2",
@@ -7978,6 +7991,19 @@
         "publishedAt": "2026-12-16T14:22:58.000Z"
       },
       {
+        "id": "world-54f1ddb8",
+        "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+        "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+        "bullets": [
+          "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-17T00:59:09.000Z"
+      },
+      {
         "id": "world-2e8428ea",
         "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
         "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
@@ -7989,32 +8015,6 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-16T21:50:42.000Z"
-      },
-      {
-        "id": "world-5eaf2a26",
-        "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-        "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-        "bullets": [
-          "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-16T14:21:56.000Z"
-      },
-      {
-        "id": "world-2792cf69",
-        "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-        "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-        "bullets": [
-          "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-16T19:26:16.000Z"
       }
     ]
   }
