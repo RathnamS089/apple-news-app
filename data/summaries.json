@@ -7754,37 +7754,50 @@
   },
   {
     "date": "2026-12-18",
-    "generatedAt": "2026-12-18T09:43:06.198Z",
+    "generatedAt": "2026-12-18T17:44:40.858Z",
     "articles": [
       {
-        "id": "top-3ca62870",
-        "title": "Palace statement was 'reasonable', Burnham says",
-        "summary": "The prime minister says the statement released by Buckingham Palace following his announcement was \"very reasonable\".",
+        "id": "top-d2dac5a6",
+        "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
+        "summary": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
         "bullets": [
-          "The prime minister says the statement released by Buckingham Palace following his announcement was \"very reasonable\"."
+          "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\"."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-18T08:37:28.000Z"
+        "publishedAt": "2026-12-18T16:03:19.000Z"
       },
       {
-        "id": "top-8d5b6dc0",
-        "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-        "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+        "id": "top-e5ae518c",
+        "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
+        "summary": "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.",
         "bullets": [
-          "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+          "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-18T05:44:39.000Z"
+        "publishedAt": "2026-12-18T16:36:56.000Z"
       },
       {
-        "id": "top-2c3dcfca",
-        "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+        "id": "top-62817754",
+        "title": "Sir Ranulph Fiennes' wife has power of attorney suspended over 'welfare concerns'",
+        "summary": "Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.",
+        "bullets": [
+          "Concerns had been raised by relatives about the welfare of the 82-year-old British explorer."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T16:29:25.000Z"
+      },
+      {
+        "id": "top-b1af8009",
+        "title": "Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto",
         "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
         "bullets": [
           "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher."
@@ -7796,102 +7809,102 @@
         "publishedAt": "2026-12-18T02:38:57.000Z"
       },
       {
-        "id": "top-fa782975",
-        "title": "How one AI tool is supercharging hacking",
-        "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+        "id": "top-95b5fe8a",
+        "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+        "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
         "bullets": [
-          "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-18T00:32:48.000Z"
-      },
-      {
-        "id": "top-73c99e88",
-        "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-        "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
-        "bullets": [
-          "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene."
+          "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
         ],
         "source": "BBC News",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-18T09:30:56.000Z"
+        "publishedAt": "2026-12-18T15:16:26.000Z"
       },
       {
-        "id": "tech-bd23956d",
-        "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-        "summary": "OpenAI canceled plans to unveil the gadget this year.",
+        "id": "tech-c96c86e7",
+        "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+        "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
         "bullets": [
-          "OpenAI canceled plans to unveil the gadget this year."
+          "A raft of reports document that more than 100 sites have been infected in recent weeks."
         ],
         "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+        "sourceUrl": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
         "category": "tech",
         "imageUrl": null,
-        "publishedAt": "2026-12-17T21:45:45.000Z"
+        "publishedAt": "2026-12-18T17:23:52.000Z"
       },
       {
-        "id": "tech-416065bc",
-        "title": "Celebrate the holidays with this nanoscale Christmas tree",
-        "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+        "id": "tech-97063587",
+        "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+        "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
         "bullets": [
-          "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape."
+          "A new program offers up to $100 million to pursue biology conjectures generated by Claude."
         ],
         "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
         "category": "tech",
         "imageUrl": null,
-        "publishedAt": "2026-12-17T20:51:14.000Z"
+        "publishedAt": "2026-12-18T17:00:22.000Z"
       },
       {
-        "id": "tech-f86c2f42",
-        "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
-        "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
+        "id": "tech-a0145284",
+        "title": "Edible \"battery noodles\" used to power implants",
+        "summary": "A biodegradable battery noodle can link up with devices in the digestive tract.",
         "bullets": [
-          "Memory production for Apple's in-house modems is expected to begin in 2028."
+          "A biodegradable battery noodle can link up with devices in the digestive tract."
         ],
         "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
         "category": "tech",
         "imageUrl": null,
-        "publishedAt": "2026-12-17T19:51:27.000Z"
+        "publishedAt": "2026-12-18T17:00:17.000Z"
       },
       {
-        "id": "tech-0d948c56",
-        "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-        "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+        "id": "tech-09344ecc",
+        "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+        "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
         "bullets": [
-          "With AIbyME, the new monitors can have an area dedicated to a chatbot."
+          "Gemini Helium outclasses Hydrogen while using fewer tokens."
         ],
         "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+        "sourceUrl": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
         "category": "tech",
         "imageUrl": null,
-        "publishedAt": "2026-12-17T19:18:22.000Z"
+        "publishedAt": "2026-12-18T16:33:45.000Z"
       },
       {
-        "id": "tech-4b5f24d9",
-        "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
-        "summary": "TikTok plans to appeal the Digital Services Act ruling.",
+        "id": "tech-7e87d08a",
+        "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
+        "summary": "Is one-handed use obsolete?",
         "bullets": [
-          "TikTok plans to appeal the Digital Services Act ruling."
+          "Is one-handed use obsolete?"
         ],
         "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
         "category": "tech",
         "imageUrl": null,
-        "publishedAt": "2026-12-17T18:46:25.000Z"
+        "publishedAt": "2026-12-18T15:47:52.000Z"
       },
       {
-        "id": "ai-50c521d1",
-        "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-        "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+        "id": "ai-8bc04c01",
+        "title": "OpenAI adds live video chat to ChatGPT",
+        "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
         "bullets": [
-          "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
+          "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T16:00:00.000Z"
+      },
+      {
+        "id": "ai-9360d4c0",
+        "title": "Thinking Machines launches its real-time AI model in limited preview",
+        "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+        "bullets": [
+          "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
         ],
         "source": "AI News & Artificial Intelligence | TechCrunch",
         "sourceUrl": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
@@ -7939,30 +7952,43 @@
         "publishedAt": "2026-12-17T20:58:38.000Z"
       },
       {
-        "id": "ai-d3b6a37f",
-        "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-        "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+        "id": "world-95b5fe8a",
+        "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+        "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
         "bullets": [
-          "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-12-17T20:52:29.000Z"
-      },
-      {
-        "id": "world-8d5b6dc0",
-        "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-        "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-        "bullets": [
-          "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+          "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-18T05:44:39.000Z"
+        "publishedAt": "2026-12-18T15:16:26.000Z"
+      },
+      {
+        "id": "world-2ce59a61",
+        "title": "Justin Timberlake tells documentary he was abused as a toddler",
+        "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+        "bullets": [
+          "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T12:49:23.000Z"
+      },
+      {
+        "id": "world-47ff3354",
+        "title": "German states back commission to assess possible ban on far-right AfD",
+        "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+        "bullets": [
+          "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T15:51:58.000Z"
       },
       {
         "id": "world-730834d1",
@@ -7978,43 +8004,17 @@
         "publishedAt": "2026-12-18T08:22:27.000Z"
       },
       {
-        "id": "world-73c99e88",
-        "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-        "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
+        "id": "world-19446b8b",
+        "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+        "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
         "bullets": [
-          "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene."
+          "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-18T09:30:56.000Z"
-      },
-      {
-        "id": "world-b51c9c6c",
-        "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-        "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
-        "bullets": [
-          "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-18T03:13:59.000Z"
-      },
-      {
-        "id": "world-22d1a663",
-        "title": "We have never seen this many cyber-attacks. This is why they're happening",
-        "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-        "bullets": [
-          "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-18T00:32:48.000Z"
+        "publishedAt": "2026-12-18T07:48:21.000Z"
       }
     ]
   }
