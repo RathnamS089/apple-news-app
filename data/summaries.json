@@ -1,271 +1,5 @@
 [
   {
-    "date": "2026-11-18",
-    "generatedAt": "2026-11-18T20:36:44.423Z",
-    "articles": [
-      {
-        "id": "top-2385e1ef",
-        "title": "Inside the old gas pipeline where Ukraine is fighting an underground war with Russia",
-        "summary": "Watch: The BBC's Jonathan Beale joins Ukrainian forces taking the battle below ground and out of sight of Russian drones.",
-        "bullets": [
-          "Watch: The BBC's Jonathan Beale joins Ukrainian forces taking the battle below ground and out of sight of Russian drones."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/c8p3vw4q6nzzo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-18T17:00:40.000Z"
-      },
-      {
-        "id": "top-e668f094",
-        "title": "'The drones don't fly here' - BBC reports from Ukraine's new front line",
-        "summary": "Ukrainian forces are fighting Russian troops in an old Soviet tunnel in the Kharkiv region.",
-        "bullets": [
-          "Ukrainian forces are fighting Russian troops in an old Soviet tunnel in the Kharkiv region."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c32l507ev4v4o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-18T17:00:04.000Z"
-      },
-      {
-        "id": "top-c7ef547b",
-        "title": "Steve Rosenberg: Historic talks with Xi and Trump are a coup for Putin",
-        "summary": "Thursday's meeting between the leaders of US, China and Russia will give Vladimir Putin a big stage - but it does not bring him closer to winning the war in Ukraine.",
-        "bullets": [
-          "Thursday's meeting between the leaders of US, China and Russia will give Vladimir Putin a big stage - but it does not bring him closer to winning the..."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9n70gd320mpo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-18T10:53:21.000Z"
-      },
-      {
-        "id": "top-440bc8ec",
-        "title": "Typical energy bill forecast to go up by £443 a year from January as inflation rate rises again",
-        "summary": "Energy bills are expected to jump by 26% a year for a typical household as UK inflation hits its highest rate for a year.",
-        "bullets": [
-          "Energy bills are expected to jump by 26% a year for a typical household as UK inflation hits its highest rate for a year."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmy498kdkx3xo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-18T13:17:06.000Z"
-      },
-      {
-        "id": "top-89d8e288",
-        "title": "Heating bills, chocolate and cat food: What the inflation figures mean for you",
-        "summary": "Prices are rising at their fastest pace for a year in the UK, and higher energy costs are on the way.",
-        "bullets": [
-          "Prices are rising at their fastest pace for a year in the UK, and higher energy costs are on the way."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckq6eg55n221o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-18T13:10:01.000Z"
-      },
-      {
-        "id": "tech-8d7e6375",
-        "title": "Best Buy sells Blu-rays online and in-store again",
-        "summary": "Popular titles like The Odyssey are being “sold & shipped by Best Buy.\"",
-        "bullets": [
-          "Popular titles like The Odyssey are being “sold &#038; shipped by Best Buy.\""
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/11/best-buy-sells-blu-rays-again-after-quitting-the-business-in-2024/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-18T19:31:17.000Z"
-      },
-      {
-        "id": "tech-c64a868d",
-        "title": "Muse privacy invasions are freaking out Meta staffers, internal chats show",
-        "summary": "Erratic Muse outputs sharing random bank, bitcoin balances aren’t real, Meta says.",
-        "bullets": [
-          "Erratic Muse outputs sharing random bank, bitcoin balances aren’t real, Meta says."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/tech-policy/2026/11/muse-privacy-invasions-are-freaking-out-meta-staffers-internal-chats-show/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-18T19:19:33.000Z"
-      },
-      {
-        "id": "tech-0ad02703",
-        "title": "Trump admin orders Kalshi to halt wagers on what words Trump will say",
-        "summary": "CFTC: Kalshi bets may violate US ban on contracts that can be easily manipulated.",
-        "bullets": [
-          "CFTC: Kalshi bets may violate US ban on contracts that can be easily manipulated."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/tech-policy/2026/11/trump-admin-orders-kalshi-to-halt-wagers-on-what-words-trump-will-say/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-18T18:46:08.000Z"
-      },
-      {
-        "id": "tech-86529b0f",
-        "title": "The \"shameful\" measles data that lost the US its elimination status",
-        "summary": "Measles became endemic in the US months ago—and it's only accelerating.",
-        "bullets": [
-          "Measles became endemic in the US months ago—and it's only accelerating."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/health/2026/11/the-shameful-measles-data-that-lost-the-us-its-elimination-status/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-18T18:30:23.000Z"
-      },
-      {
-        "id": "tech-7d27dd1c",
-        "title": "Will Wright's next simulation will use AI to mine content from your memories",
-        "summary": "With MyMems, Wright says he wants to \"turn the simulation inward.\"",
-        "bullets": [
-          "With MyMems, Wright says he wants to \"turn the simulation inward.\""
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/gaming/2026/11/will-wrights-next-simulation-will-use-ai-to-mine-content-from-your-memories/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-18T18:10:33.000Z"
-      },
-      {
-        "id": "ai-b3a92b0f",
-        "title": "Sam Altman says his life is so weird that he’s unphased by Andrew Garfield portraying him in upcoming movie",
-        "summary": "\"It doesn't feel like it's in like the top 10 weirdest things about my life,\" Altman said.",
-        "bullets": [
-          "\"It doesn't feel like it's in like the top 10 weirdest things about my life,\" Altman said."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/18/sam-altman-says-his-life-is-so-weird-that-hes-unphased-by-andrew-garfield-portraying-him-in-upcoming-movie/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-18T20:07:01.000Z"
-      },
-      {
-        "id": "ai-4e6d83c5",
-        "title": "Snapchat now lets developers build AR Lenses with AI assistants like Claude Code and Cursor",
-        "summary": "Lens creators can describe the Lens they want in plain language, and their AI assistant handles the process from start to finish, Snapchat says.",
-        "bullets": [
-          "Lens creators can describe the Lens they want in plain language, and their AI assistant handles the process from start to finish, Snapchat says."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/18/snapchat-now-lets-developers-build-ar-lenses-with-ai-coding-assistants-like-claude-code-and-cursor/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-18T19:56:39.000Z"
-      },
-      {
-        "id": "ai-17146bd1",
-        "title": "Google’s AI feature in Search gets its own incognito mode",
-        "summary": "Google's new temporary threads let users have conversations in AI Mode without adding them to their search history or influencing future recommendations.",
-        "bullets": [
-          "Google's new temporary threads let users have conversations in AI Mode without adding them to their search history or influencing future..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/18/googles-ai-feature-in-search-gets-its-own-incognito-mode/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-18T18:04:05.000Z"
-      },
-      {
-        "id": "ai-9e6c4d1a",
-        "title": "More banks say customers using AI agents are on their own — even if they get hacked",
-        "summary": "Citi is the latest major financial institution to put the breaks on personal finance AI agents.",
-        "bullets": [
-          "Citi is the latest major financial institution to put the breaks on personal finance AI agents."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-18T17:32:10.000Z"
-      },
-      {
-        "id": "ai-22abfc6e",
-        "title": "Sam Altman warns against a future where AI, not humans, calls the shots",
-        "summary": "Sam Altman and Greg Brockman pushed back against Silicon Valley's growing debate over an AI takeover, while acknowledging the challenges of keeping advanced models under human control.",
-        "bullets": [
-          "Sam Altman and Greg Brockman pushed back against Silicon Valley's growing debate over an AI takeover, while acknowledging the challenges of keeping..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/18/sam-altman-warns-against-a-future-where-ai-not-humans-calls-the-shots/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-18T16:59:00.000Z"
-      },
-      {
-        "id": "world-2385e1ef",
-        "title": "Inside the old gas pipeline where Ukraine is fighting an underground war with Russia",
-        "summary": "Watch: The BBC's Jonathan Beale joins Ukrainian forces taking the battle below ground and out of sight of Russian drones.",
-        "bullets": [
-          "Watch: The BBC's Jonathan Beale joins Ukrainian forces taking the battle below ground and out of sight of Russian drones."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/c8p3vw4q6nzzo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-18T17:00:40.000Z"
-      },
-      {
-        "id": "world-e668f094",
-        "title": "'The drones don't fly here' - BBC reports from Ukraine's new front line",
-        "summary": "Ukrainian forces are fighting Russian troops in an old Soviet tunnel in the Kharkiv region.",
-        "bullets": [
-          "Ukrainian forces are fighting Russian troops in an old Soviet tunnel in the Kharkiv region."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c32l507ev4v4o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-18T17:00:04.000Z"
-      },
-      {
-        "id": "world-5ee668a6",
-        "title": "Trump shakes hands with Putin and Xi ahead of historic talks in China",
-        "summary": "The three leaders will meet together for the first time on Thursday during a closely-watched summit.",
-        "bullets": [
-          "The three leaders will meet together for the first time on Thursday during a closely-watched summit."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck9d75x5wwwwo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-18T16:10:44.000Z"
-      },
-      {
-        "id": "world-f8ba09a6",
-        "title": "Israeli military launches rare ground operation in Gaza beyond Yellow Line",
-        "summary": "Hamas condemns the incursion, which the Israeli military says is dismantling a \"terror tunnel\", as a \"flagrant\" ceasefire violation.",
-        "bullets": [
-          "Hamas condemns the incursion, which the Israeli military says is dismantling a \"terror tunnel\", as a \"flagrant\" ceasefire violation."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw8r7510degno?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-18T20:14:57.000Z"
-      },
-      {
-        "id": "world-740c15e5",
-        "title": "William and Kate meet PM Modi as they wrap up India tour",
-        "summary": "The meeting in New Delhi was a late addition to the royal couple's India visit, which also included their appearance at the annual Earthshot Prize",
-        "bullets": [
-          "The meeting in New Delhi was a late addition to the royal couple's India visit, which also included their appearance at the annual Earthshot Prize"
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq62ped2ypy4o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-18T20:07:08.000Z"
-      }
-    ]
-  },
-  {
     "date": "2026-11-19",
     "generatedAt": "2026-11-19T20:42:10.874Z",
     "articles": [
@@ -8015,6 +7749,272 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-17T15:54:00.000Z"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "generatedAt": "2026-12-18T00:40:03.968Z",
+    "articles": [
+      {
+        "id": "top-c84079c2",
+        "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+        "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+        "bullets": [
+          "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-17T20:47:12.000Z"
+      },
+      {
+        "id": "top-a0e5ce8a",
+        "title": "What's in the prime minister's plan?",
+        "summary": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
+        "bullets": [
+          "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-17T14:24:29.000Z"
+      },
+      {
+        "id": "top-de27c70b",
+        "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+        "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+        "bullets": [
+          "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-17T23:57:19.000Z"
+      },
+      {
+        "id": "top-9a52e317",
+        "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
+        "summary": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
+        "bullets": [
+          "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-17T18:26:09.000Z"
+      },
+      {
+        "id": "top-9f26412b",
+        "title": "How MI5 stopped an Iran 'assassination' plot in London",
+        "summary": "Mostafa Sepahvand, 41, and Farhad Javadi Manesh, 46, were convicted of assisting Iran's Islamic Revolutionary Guard Corps in the UK.",
+        "bullets": [
+          "Mostafa Sepahvand, 41, and Farhad Javadi Manesh, 46, were convicted of assisting Iran's Islamic Revolutionary Guard Corps in the UK."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-17T18:28:09.000Z"
+      },
+      {
+        "id": "tech-bd23956d",
+        "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+        "summary": "OpenAI canceled plans to unveil the gadget this year.",
+        "bullets": [
+          "OpenAI canceled plans to unveil the gadget this year."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-17T21:45:45.000Z"
+      },
+      {
+        "id": "tech-416065bc",
+        "title": "Celebrate the holidays with this nanoscale Christmas tree",
+        "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+        "bullets": [
+          "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-17T20:51:14.000Z"
+      },
+      {
+        "id": "tech-f86c2f42",
+        "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+        "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
+        "bullets": [
+          "Memory production for Apple's in-house modems is expected to begin in 2028."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-17T19:51:27.000Z"
+      },
+      {
+        "id": "tech-0d948c56",
+        "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+        "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+        "bullets": [
+          "With AIbyME, the new monitors can have an area dedicated to a chatbot."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-17T19:18:22.000Z"
+      },
+      {
+        "id": "tech-4b5f24d9",
+        "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+        "summary": "TikTok plans to appeal the Digital Services Act ruling.",
+        "bullets": [
+          "TikTok plans to appeal the Digital Services Act ruling."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-17T18:46:25.000Z"
+      },
+      {
+        "id": "ai-7756c23d",
+        "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+        "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+        "bullets": [
+          "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-17T22:16:36.000Z"
+      },
+      {
+        "id": "ai-d86c9c24",
+        "title": "Mercor acknowledges customers paused projects after security incident",
+        "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+        "bullets": [
+          "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-17T20:58:38.000Z"
+      },
+      {
+        "id": "ai-d3b6a37f",
+        "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+        "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+        "bullets": [
+          "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-17T20:52:29.000Z"
+      },
+      {
+        "id": "ai-e50783ea",
+        "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+        "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+        "bullets": [
+          "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-17T19:55:41.000Z"
+      },
+      {
+        "id": "ai-92f46651",
+        "title": "Small pipes could be a big business—if Autofac can automate it",
+        "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those...",
+        "bullets": [
+          "Fluid lines — the piping, typically metal, that carries [&#8230;]"
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-17T19:30:32.000Z"
+      },
+      {
+        "id": "world-de27c70b",
+        "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+        "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+        "bullets": [
+          "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-17T23:57:19.000Z"
+      },
+      {
+        "id": "world-4a340fc0",
+        "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+        "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+        "bullets": [
+          "The Senate impeachment court convicts the 48-year-old of unexplained wealth."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-17T11:20:14.000Z"
+      },
+      {
+        "id": "world-cb9060e6",
+        "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+        "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+        "bullets": [
+          "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-17T15:55:52.000Z"
+      },
+      {
+        "id": "world-e46d52f7",
+        "title": "Five countries first to receive cash from UN loss and damage climate fund",
+        "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+        "bullets": [
+          "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-17T16:38:34.000Z"
+      },
+      {
+        "id": "world-ac844e9f",
+        "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+        "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+        "bullets": [
+          "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-17T23:22:33.000Z"
       }
     ]
   }
