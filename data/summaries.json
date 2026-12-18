@@ -7754,37 +7754,24 @@
   },
   {
     "date": "2026-12-18",
-    "generatedAt": "2026-12-18T00:40:03.968Z",
+    "generatedAt": "2026-12-18T09:43:06.198Z",
     "articles": [
       {
-        "id": "top-c84079c2",
-        "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-        "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+        "id": "top-3ca62870",
+        "title": "Palace statement was 'reasonable', Burnham says",
+        "summary": "The prime minister says the statement released by Buckingham Palace following his announcement was \"very reasonable\".",
         "bullets": [
-          "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate."
+          "The prime minister says the statement released by Buckingham Palace following his announcement was \"very reasonable\"."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-17T20:47:12.000Z"
+        "publishedAt": "2026-12-18T08:37:28.000Z"
       },
       {
-        "id": "top-a0e5ce8a",
-        "title": "What's in the prime minister's plan?",
-        "summary": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
-        "bullets": [
-          "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-17T14:24:29.000Z"
-      },
-      {
-        "id": "top-de27c70b",
-        "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+        "id": "top-8d5b6dc0",
+        "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
         "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
         "bullets": [
           "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
@@ -7793,33 +7780,46 @@
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-17T23:57:19.000Z"
+        "publishedAt": "2026-12-18T05:44:39.000Z"
       },
       {
-        "id": "top-9a52e317",
-        "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-        "summary": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
+        "id": "top-2c3dcfca",
+        "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+        "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
         "bullets": [
-          "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher."
+          "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher."
         ],
         "source": "BBC News",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-17T18:26:09.000Z"
+        "publishedAt": "2026-12-18T02:38:57.000Z"
       },
       {
-        "id": "top-9f26412b",
-        "title": "How MI5 stopped an Iran 'assassination' plot in London",
-        "summary": "Mostafa Sepahvand, 41, and Farhad Javadi Manesh, 46, were convicted of assisting Iran's Islamic Revolutionary Guard Corps in the UK.",
+        "id": "top-fa782975",
+        "title": "How one AI tool is supercharging hacking",
+        "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
         "bullets": [
-          "Mostafa Sepahvand, 41, and Farhad Javadi Manesh, 46, were convicted of assisting Iran's Islamic Revolutionary Guard Corps in the UK."
+          "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-17T18:28:09.000Z"
+        "publishedAt": "2026-12-18T00:32:48.000Z"
+      },
+      {
+        "id": "top-73c99e88",
+        "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+        "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
+        "bullets": [
+          "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T09:30:56.000Z"
       },
       {
         "id": "tech-bd23956d",
@@ -7887,6 +7887,32 @@
         "publishedAt": "2026-12-17T18:46:25.000Z"
       },
       {
+        "id": "ai-50c521d1",
+        "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+        "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+        "bullets": [
+          "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T01:32:25.000Z"
+      },
+      {
+        "id": "ai-27956e9a",
+        "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+        "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+        "bullets": [
+          "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T01:02:00.000Z"
+      },
+      {
         "id": "ai-7756c23d",
         "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
         "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
@@ -7926,34 +7952,8 @@
         "publishedAt": "2026-12-17T20:52:29.000Z"
       },
       {
-        "id": "ai-e50783ea",
-        "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-        "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-        "bullets": [
-          "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-12-17T19:55:41.000Z"
-      },
-      {
-        "id": "ai-92f46651",
-        "title": "Small pipes could be a big business—if Autofac can automate it",
-        "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those...",
-        "bullets": [
-          "Fluid lines — the piping, typically metal, that carries [&#8230;]"
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-12-17T19:30:32.000Z"
-      },
-      {
-        "id": "world-de27c70b",
-        "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+        "id": "world-8d5b6dc0",
+        "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
         "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
         "bullets": [
           "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
@@ -7962,59 +7962,59 @@
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-17T23:57:19.000Z"
+        "publishedAt": "2026-12-18T05:44:39.000Z"
       },
       {
-        "id": "world-4a340fc0",
-        "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-        "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+        "id": "world-730834d1",
+        "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+        "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
         "bullets": [
-          "The Senate impeachment court convicts the 48-year-old of unexplained wealth."
+          "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-17T11:20:14.000Z"
+        "publishedAt": "2026-12-18T08:22:27.000Z"
       },
       {
-        "id": "world-cb9060e6",
-        "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-        "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+        "id": "world-73c99e88",
+        "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+        "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
         "bullets": [
-          "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”."
+          "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-17T15:55:52.000Z"
+        "publishedAt": "2026-12-18T09:30:56.000Z"
       },
       {
-        "id": "world-e46d52f7",
-        "title": "Five countries first to receive cash from UN loss and damage climate fund",
-        "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+        "id": "world-b51c9c6c",
+        "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+        "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
         "bullets": [
-          "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund."
+          "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-17T16:38:34.000Z"
+        "publishedAt": "2026-12-18T03:13:59.000Z"
       },
       {
-        "id": "world-ac844e9f",
-        "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-        "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+        "id": "world-22d1a663",
+        "title": "We have never seen this many cyber-attacks. This is why they're happening",
+        "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
         "bullets": [
-          "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
+          "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-17T23:22:33.000Z"
+        "publishedAt": "2026-12-18T00:32:48.000Z"
       }
     ]
   }
