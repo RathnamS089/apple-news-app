@@ -1,273 +1,5 @@
 [
   {
-    "date": "2026-11-19",
-    "generatedAt": "2026-11-19T20:42:10.874Z",
-    "articles": [
-      {
-        "id": "top-fe1a47cb",
-        "title": "Men guilty of abusing woman drugged and advertised for sex by husband",
-        "summary": "Philip Young, 50, drugged and raped his wife, Joanne Young, over a 13-year period.",
-        "bullets": [
-          "Philip Young, 50, drugged and raped his wife, Joanne Young, over a 13-year period."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/crq5n5pe935no?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-19T17:42:25.000Z"
-      },
-      {
-        "id": "top-d11f5fcd",
-        "title": "'You can be believed and understood': Joanne Young speaks after verdict",
-        "summary": "Joanne Young, who has waived her right to anonymity, urged other victims of similar crimes to come forward.",
-        "bullets": [
-          "Joanne Young, who has waived her right to anonymity, urged other victims of similar crimes to come forward."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cv0l31g7g8j0o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-19T16:44:22.000Z"
-      },
-      {
-        "id": "top-97b6292b",
-        "title": "Bowen: Myanmar genocide verdict is historic and could have far-reaching implications",
-        "summary": "Lawyers will study the way in which Gambia proved the crucial point that Myanmar intended to commit genocide, writes the BBC's international editor.",
-        "bullets": [
-          "Lawyers will study the way in which Gambia proved the crucial point that Myanmar intended to commit genocide, writes the BBC's international editor."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6ly58ndgd0no?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-19T20:02:02.000Z"
-      },
-      {
-        "id": "top-3c3e9757",
-        "title": "Covid inquiry report: key findings on testing, tracing and 'the pingdemic'",
-        "summary": "Early efforts to contain coronavirus \"were doomed to fail\", the public inquiry has found. Here's what you need to know.",
-        "bullets": [
-          "Early efforts to contain coronavirus \"were doomed to fail\", the public inquiry has found.",
-          "Here's what you need to know."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/crx20q8ql4gwo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-19T12:47:27.000Z"
-      },
-      {
-        "id": "top-84a9726c",
-        "title": "Watch: What did Trump, Xi and Putin get out of their historic meeting?",
-        "summary": "Trump, Putin and Xi have issued a \"joint declaration of peace\" after historical trilateral talks, but what did they get out of meeting?",
-        "bullets": [
-          "Trump, Putin and Xi have issued a \"joint declaration of peace\" after historical trilateral talks, but what did they get out of meeting?"
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/c63rgnq05pdwo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-19T17:23:29.000Z"
-      },
-      {
-        "id": "tech-f725a4fb",
-        "title": "Man charged with spying on Silicon Valley tech and defense company for Russia",
-        "summary": "25-year-old accused of stalking employees at coffee shop and in an \"aggressive\" car pursuit.",
-        "bullets": [
-          "25-year-old accused of stalking employees at coffee shop and in an \"aggressive\" car pursuit."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/security/2026/11/man-charged-with-spying-on-silicon-valley-tech-and-defense-company-for-russia/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-19T20:29:46.000Z"
-      },
-      {
-        "id": "tech-18201009",
-        "title": "Traumatized teens sue school, cops after Doritos bag triggers AI gun alert",
-        "summary": "Lawsuit: Over 99% of school system’s AI gun alerts were false positives.",
-        "bullets": [
-          "Lawsuit: Over 99% of school system’s AI gun alerts were false positives."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/tech-policy/2026/11/traumatized-teens-sue-school-cops-after-doritos-bag-triggers-ai-gun-alert/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-19T20:19:28.000Z"
-      },
-      {
-        "id": "tech-da7ed3d8",
-        "title": "Google turns to Blue Origin for a rocket, but its long-term problem remains",
-        "summary": "\"Project Suncatcher is a long-term moonshot.\"",
-        "bullets": [
-          "\"Project Suncatcher is a long-term moonshot.\""
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/space/2026/11/google-turns-to-blue-origin-for-a-rocket-but-its-long-term-problem-remains/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-19T19:52:54.000Z"
-      },
-      {
-        "id": "tech-2b76393a",
-        "title": "\"You’re right\"—LLMs will get climate info wrong if you ask",
-        "summary": "Some models fare better, but all fail in similar ways.",
-        "bullets": [
-          "Some models fare better, but all fail in similar ways."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/science/2026/11/llms-will-provide-accurate-climate-info-except-when-they-wont/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-19T18:44:39.000Z"
-      },
-      {
-        "id": "tech-790aa745",
-        "title": "Google will launch Android app verification requirement globally in January 2027",
-        "summary": "Google says almost all developers have already gotten on board with verification.",
-        "bullets": [
-          "Google says almost all developers have already gotten on board with verification."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/11/google-will-launch-android-app-verification-requirement-globally-in-january-2027/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-19T18:00:33.000Z"
-      },
-      {
-        "id": "ai-36b80159",
-        "title": "The unfolding Jensen Huang scandal: a timeline",
-        "summary": "Jensen Huang has resigned from Nvidia following an affair, which could have ramifications for national security as the U.S. and China race to develop the most advanced AI infrastructure.",
-        "bullets": [
-          "Jensen Huang has resigned from Nvidia following an affair, which could have ramifications for national security as the U.S.",
-          "and China race to develop the most advanced AI infrastructure."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-19T20:18:49.000Z"
-      },
-      {
-        "id": "ai-c301a362",
-        "title": "Anthropic’s IPO could deliver $156 billion to charity",
-        "summary": "At a stock price of $95, the frontier lab's Public Benefit Foundation, its employee donations, and the company's match tot up to $156 billion.",
-        "bullets": [
-          "At a stock price of $95, the frontier lab's Public Benefit Foundation, its employee donations, and the company's match tot up to $156 billion."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-19T19:10:45.000Z"
-      },
-      {
-        "id": "ai-4b5ab3db",
-        "title": "Google gives Gemini the ability to use your Mac for you",
-        "summary": "Google's latest update to Gemini brings an AI agent to the Mac that can organize files, fill out forms, and tackle multistep workflows.",
-        "bullets": [
-          "Google's latest update to Gemini brings an AI agent to the Mac that can organize files, fill out forms, and tackle multistep workflows."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-19T18:09:11.000Z"
-      },
-      {
-        "id": "ai-c46c57c5",
-        "title": "Meta’s AI agent Muse is mixing up conversations and could be exposing private data, report says",
-        "summary": "In some of these instances, employees said Muse surfaced messages about childcare requests they never made, career advice they never asked for, product orders they never placed, and bank account balances that didn't belong to them.",
-        "bullets": [
-          "In some of these instances, employees said Muse surfaced messages about childcare requests they never made, career advice they never asked for, product orders they never placed, and bank account balances that didn't belong to them."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-19T17:38:40.000Z"
-      },
-      {
-        "id": "ai-1ee26401",
-        "title": "Former Alibaba exec’s Everful raises $48.5M to connect retailers with Chinese factories",
-        "summary": "Everful has raised $48.5 million to expand its factory-direct sourcing platform, helping retailers source products from overseas manufacturers.",
-        "bullets": [
-          "Everful has raised $48.5 million to expand its factory-direct sourcing platform, helping retailers source products from overseas manufacturers."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/19/former-alibaba-execs-everful-raises-48-5m-to-connect-retailers-with-chinese-factories/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-19T17:00:00.000Z"
-      },
-      {
-        "id": "world-a321807b",
-        "title": "Myanmar committed genocide against Rohingya minority, top UN court rules",
-        "summary": "The unprecedented International Court of Justice verdict concerns a 2017 military crackdown that killed thousands.",
-        "bullets": [
-          "The unprecedented International Court of Justice verdict concerns a 2017 military crackdown that killed thousands."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c804wzp20ddvo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-19T20:07:02.000Z"
-      },
-      {
-        "id": "world-46c54f1b",
-        "title": "Trump, Putin and Xi release 'peace declaration' after historic meeting",
-        "summary": "While the presidents have previously met for one-on-one meetings, this is their first trilateral discussion.",
-        "bullets": [
-          "While the presidents have previously met for one-on-one meetings, this is their first trilateral discussion."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c623j4ln97x7o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-19T17:38:22.000Z"
-      },
-      {
-        "id": "world-b5cf392a",
-        "title": "Europe ready for talks with Russia on ending war in Ukraine, leaders say",
-        "summary": "European allies of Ukraine say they have a \"united\" negotiating position at a summit in Berlin.",
-        "bullets": [
-          "European allies of Ukraine say they have a \"united\" negotiating position at a summit in Berlin."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckzd9nln5e6go?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-19T19:16:21.000Z"
-      },
-      {
-        "id": "world-06b204d1",
-        "title": "Dozens missing after boat carrying migrants sinks off Senegal's coast",
-        "summary": "At least four bodies have been recovered from the boat which was reportedly carrying between 50 and 100 people.",
-        "bullets": [
-          "At least four bodies have been recovered from the boat which was reportedly carrying between 50 and 100 people."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c58j484089ewo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-19T15:52:26.000Z"
-      },
-      {
-        "id": "world-2960cc53",
-        "title": "Putin vows 'far more painful' response to Ukraine's strikes on Crimean Bridge",
-        "summary": "The bridge - a symbol of Russia's occupation of the Crimean Peninsula - suffered major damaged following a combined attack by Ukraine earlier this week.",
-        "bullets": [
-          "The bridge - a symbol of Russia's occupation of the Crimean Peninsula - suffered major damaged following a combined attack by Ukraine earlier this..."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm879dqn3e1jo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-19T13:07:35.000Z"
-      }
-    ]
-  },
-  {
     "date": "2026-11-20",
     "generatedAt": "2026-11-20T20:26:19.434Z",
     "articles": [
@@ -8015,6 +7747,272 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-18T12:49:23.000Z"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "generatedAt": "2026-12-19T05:19:34.210Z",
+    "articles": [
+      {
+        "id": "top-f9ebd67f",
+        "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+        "summary": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
+        "bullets": [
+          "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T03:02:12.000Z"
+      },
+      {
+        "id": "top-2fa55cf9",
+        "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+        "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+        "bullets": [
+          "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T23:54:54.000Z"
+      },
+      {
+        "id": "top-789325b5",
+        "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+        "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+        "bullets": [
+          "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T00:16:22.000Z"
+      },
+      {
+        "id": "top-8ed88166",
+        "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
+        "summary": "The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.",
+        "bullets": [
+          "The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T04:28:08.000Z"
+      },
+      {
+        "id": "top-f43396cf",
+        "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
+        "summary": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.",
+        "bullets": [
+          "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T00:27:37.000Z"
+      },
+      {
+        "id": "tech-cf3063ba",
+        "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+        "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
+        "bullets": [
+          "During recycling, the carbon dioxide gets captured into a mineral."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T23:23:02.000Z"
+      },
+      {
+        "id": "tech-bd0a2054",
+        "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+        "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+        "bullets": [
+          "Nine PBS couldn't access the data after its cloud service provider ghosted it."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T22:55:08.000Z"
+      },
+      {
+        "id": "tech-c1f4aa9d",
+        "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+        "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+        "bullets": [
+          "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”"
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T21:59:31.000Z"
+      },
+      {
+        "id": "tech-0c2dcc44",
+        "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+        "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+        "bullets": [
+          "Fueling tests, engine integration, static fires, and another transoceanic shipment await."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T21:06:44.000Z"
+      },
+      {
+        "id": "tech-55441c16",
+        "title": "State Department takes systems offline amid cybersecurity investigation",
+        "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+        "bullets": [
+          "The shutdown comes amid active exploitation of a critical Windows flaw."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T20:48:59.000Z"
+      },
+      {
+        "id": "ai-9b63bca9",
+        "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+        "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+        "bullets": [
+          "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T23:43:27.000Z"
+      },
+      {
+        "id": "ai-7b0e8b17",
+        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+        "bullets": [
+          "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T22:19:44.000Z"
+      },
+      {
+        "id": "ai-3b6956f6",
+        "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+        "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+        "bullets": [
+          "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T20:48:26.000Z"
+      },
+      {
+        "id": "ai-8bc04c01",
+        "title": "OpenAI adds live video chat to ChatGPT",
+        "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+        "bullets": [
+          "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T16:00:00.000Z"
+      },
+      {
+        "id": "ai-9360d4c0",
+        "title": "Thinking Machines launches its real-time AI model in limited preview",
+        "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+        "bullets": [
+          "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T01:32:25.000Z"
+      },
+      {
+        "id": "world-2fa55cf9",
+        "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+        "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+        "bullets": [
+          "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T23:54:54.000Z"
+      },
+      {
+        "id": "world-0f0611af",
+        "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+        "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+        "bullets": [
+          "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's..."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T00:12:39.000Z"
+      },
+      {
+        "id": "world-95b5fe8a",
+        "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+        "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+        "bullets": [
+          "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T05:13:33.000Z"
+      },
+      {
+        "id": "world-2f24a8bc",
+        "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+        "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+        "bullets": [
+          "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T03:33:24.000Z"
+      },
+      {
+        "id": "world-f33551f0",
+        "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+        "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+        "bullets": [
+          "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met..."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T19:55:02.000Z"
       }
     ]
   }
