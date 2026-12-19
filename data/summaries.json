@@ -7752,8 +7752,21 @@
   },
   {
     "date": "2026-12-19",
-    "generatedAt": "2026-12-19T19:08:42.011Z",
+    "generatedAt": "2026-12-19T23:54:44.105Z",
     "articles": [
+      {
+        "id": "top-a1e08b8f",
+        "title": "Briefings against King over Lords plan must stop, says No 10",
+        "summary": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
+        "bullets": [
+          "The Conservatives had called for an investigation after an unnamed government source criticised the monarch."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T23:21:26.000Z"
+      },
       {
         "id": "top-2b0c112d",
         "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
@@ -7768,56 +7781,56 @@
         "publishedAt": "2026-12-19T17:22:40.000Z"
       },
       {
-        "id": "top-f9ebd67f",
-        "title": "Cambridge chancellor denies misconduct towards students after university investigation",
-        "summary": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
+        "id": "top-c90504ff",
+        "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+        "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
         "bullets": [
-          "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies."
+          "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing..."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-19T14:49:15.000Z"
+        "publishedAt": "2026-12-19T20:38:17.000Z"
       },
       {
-        "id": "top-b4712193",
-        "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
-        "summary": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
+        "id": "top-24b27d11",
+        "title": "Strictly Come Dancing crowns its latest winner",
+        "summary": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
         "bullets": [
-          "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\"."
+          "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-19T10:21:20.000Z"
+        "publishedAt": "2026-12-19T21:49:01.000Z"
       },
       {
-        "id": "top-07f19cf8",
-        "title": "Glasgow carnival ride accident 'was like watching a car crash'",
-        "summary": "Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride.",
+        "id": "top-456c167e",
+        "title": "King's Christmas message to come from Highgrove for first time",
+        "summary": "The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.",
         "bullets": [
-          "Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride."
+          "The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-19T17:16:57.000Z"
+        "publishedAt": "2026-12-19T22:02:29.000Z"
       },
       {
-        "id": "top-2df64f5f",
-        "title": "Your ultimate guide to 2026's best albums and songs - plus the stories behind them",
-        "summary": "From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.",
+        "id": "tech-0ec5361c",
+        "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+        "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
         "bullets": [
-          "From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music."
+          "Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc"
         ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss",
-        "category": "top",
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+        "category": "tech",
         "imageUrl": null,
-        "publishedAt": "2026-12-19T00:00:00.000Z"
+        "publishedAt": "2026-12-19T21:46:30.000Z"
       },
       {
         "id": "tech-83577cb5",
@@ -7872,17 +7885,30 @@
         "publishedAt": "2026-12-18T21:59:31.000Z"
       },
       {
-        "id": "tech-0c2dcc44",
-        "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-        "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+        "id": "ai-943c9d26",
+        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+        "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
         "bullets": [
-          "Fueling tests, engine integration, static fires, and another transoceanic shipment await."
+          "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his..."
         ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-        "category": "tech",
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+        "category": "ai",
         "imageUrl": null,
-        "publishedAt": "2026-12-18T21:06:44.000Z"
+        "publishedAt": "2026-12-19T20:43:28.000Z"
+      },
+      {
+        "id": "ai-eb1e0ba9",
+        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+        "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+        "bullets": [
+          "Anthropic said, \"We expect this approach to be unpopular.\""
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T20:05:57.000Z"
       },
       {
         "id": "ai-9b63bca9",
@@ -7924,32 +7950,6 @@
         "publishedAt": "2026-12-18T20:48:26.000Z"
       },
       {
-        "id": "ai-8bc04c01",
-        "title": "OpenAI adds live video chat to ChatGPT",
-        "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-        "bullets": [
-          "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-12-18T16:00:00.000Z"
-      },
-      {
-        "id": "ai-9360d4c0",
-        "title": "Thinking Machines launches its real-time AI model in limited preview",
-        "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-        "bullets": [
-          "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-12-18T01:32:25.000Z"
-      },
-      {
         "id": "world-2b0c112d",
         "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
         "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
@@ -7961,6 +7961,19 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-19T17:22:40.000Z"
+      },
+      {
+        "id": "world-e97c49e5",
+        "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+        "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+        "bullets": [
+          "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T19:12:38.000Z"
       },
       {
         "id": "world-88c7463e",
@@ -7976,43 +7989,30 @@
         "publishedAt": "2026-12-19T15:59:59.000Z"
       },
       {
-        "id": "world-2fa55cf9",
-        "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-        "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+        "id": "world-83a2b5be",
+        "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+        "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
         "bullets": [
-          "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
+          "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-18T23:54:54.000Z"
+        "publishedAt": "2026-12-19T19:07:20.000Z"
       },
       {
-        "id": "world-95b5fe8a",
-        "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-        "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+        "id": "world-6aee44ac",
+        "title": "US says thousands of Somali refugees could be deported",
+        "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
         "bullets": [
-          "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
+          "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-19T05:13:33.000Z"
-      },
-      {
-        "id": "world-28744780",
-        "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-        "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-        "bullets": [
-          "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\"."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-19T13:01:23.000Z"
+        "publishedAt": "2026-12-19T07:27:23.000Z"
       }
     ]
   }
