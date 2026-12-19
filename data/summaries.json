@@ -7752,7 +7752,7 @@
   },
   {
     "date": "2026-12-19",
-    "generatedAt": "2026-12-19T05:19:34.210Z",
+    "generatedAt": "2026-12-19T12:18:55.637Z",
     "articles": [
       {
         "id": "top-f9ebd67f",
@@ -7765,7 +7765,20 @@
         "sourceUrl": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-19T03:02:12.000Z"
+        "publishedAt": "2026-12-19T10:25:40.000Z"
+      },
+      {
+        "id": "top-b4712193",
+        "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+        "summary": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
+        "bullets": [
+          "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\"."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T10:21:20.000Z"
       },
       {
         "id": "top-2fa55cf9",
@@ -7781,32 +7794,6 @@
         "publishedAt": "2026-12-18T23:54:54.000Z"
       },
       {
-        "id": "top-789325b5",
-        "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-        "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
-        "bullets": [
-          "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-19T00:16:22.000Z"
-      },
-      {
-        "id": "top-8ed88166",
-        "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
-        "summary": "The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.",
-        "bullets": [
-          "The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-19T04:28:08.000Z"
-      },
-      {
         "id": "top-f43396cf",
         "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
         "summary": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.",
@@ -7818,6 +7805,19 @@
         "category": "top",
         "imageUrl": null,
         "publishedAt": "2026-12-19T00:27:37.000Z"
+      },
+      {
+        "id": "top-6272ff56",
+        "title": "Three dead in Londonderry house fire",
+        "summary": "Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.",
+        "bullets": [
+          "Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T11:35:15.000Z"
       },
       {
         "id": "tech-cf3063ba",
@@ -7963,17 +7963,30 @@
         "publishedAt": "2026-12-18T23:54:54.000Z"
       },
       {
-        "id": "world-0f0611af",
-        "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-        "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+        "id": "world-8be80954",
+        "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+        "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
         "bullets": [
-          "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's..."
+          "Cinemas in several Chinese cities have also pulled advance screenings."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-19T00:12:39.000Z"
+        "publishedAt": "2026-12-19T11:55:10.000Z"
+      },
+      {
+        "id": "world-6aee44ac",
+        "title": "US says thousands of Somali refugees could be deported",
+        "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+        "bullets": [
+          "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T07:27:23.000Z"
       },
       {
         "id": "world-95b5fe8a",
@@ -7989,30 +8002,17 @@
         "publishedAt": "2026-12-19T05:13:33.000Z"
       },
       {
-        "id": "world-2f24a8bc",
-        "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-        "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+        "id": "world-1011ce51",
+        "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+        "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
         "bullets": [
-          "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case."
+          "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-19T03:33:24.000Z"
-      },
-      {
-        "id": "world-f33551f0",
-        "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-        "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-        "bullets": [
-          "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met..."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-18T19:55:02.000Z"
+        "publishedAt": "2026-12-19T00:33:50.000Z"
       }
     ]
   }
