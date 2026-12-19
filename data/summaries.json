@@ -7752,8 +7752,21 @@
   },
   {
     "date": "2026-12-19",
-    "generatedAt": "2026-12-19T12:18:55.637Z",
+    "generatedAt": "2026-12-19T19:08:42.011Z",
     "articles": [
+      {
+        "id": "top-2b0c112d",
+        "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+        "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+        "bullets": [
+          "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T17:22:40.000Z"
+      },
       {
         "id": "top-f9ebd67f",
         "title": "Cambridge chancellor denies misconduct towards students after university investigation",
@@ -7765,7 +7778,7 @@
         "sourceUrl": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-19T10:25:40.000Z"
+        "publishedAt": "2026-12-19T14:49:15.000Z"
       },
       {
         "id": "top-b4712193",
@@ -7781,43 +7794,43 @@
         "publishedAt": "2026-12-19T10:21:20.000Z"
       },
       {
-        "id": "top-2fa55cf9",
-        "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-        "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+        "id": "top-07f19cf8",
+        "title": "Glasgow carnival ride accident 'was like watching a car crash'",
+        "summary": "Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride.",
         "bullets": [
-          "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
+          "Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-18T23:54:54.000Z"
+        "publishedAt": "2026-12-19T17:16:57.000Z"
       },
       {
-        "id": "top-f43396cf",
-        "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
-        "summary": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.",
+        "id": "top-2df64f5f",
+        "title": "Your ultimate guide to 2026's best albums and songs - plus the stories behind them",
+        "summary": "From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.",
         "bullets": [
-          "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny."
+          "From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-19T00:27:37.000Z"
+        "publishedAt": "2026-12-19T00:00:00.000Z"
       },
       {
-        "id": "top-6272ff56",
-        "title": "Three dead in Londonderry house fire",
-        "summary": "Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.",
+        "id": "tech-83577cb5",
+        "title": "Trump aims to cement lax methane rules for oil and gas",
+        "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
         "bullets": [
-          "Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation."
+          "The administration hopes to end a long battle over emissions from oilfield infrastructure."
         ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+        "category": "tech",
         "imageUrl": null,
-        "publishedAt": "2026-12-19T11:35:15.000Z"
+        "publishedAt": "2026-12-19T12:15:32.000Z"
       },
       {
         "id": "tech-cf3063ba",
@@ -7870,19 +7883,6 @@
         "category": "tech",
         "imageUrl": null,
         "publishedAt": "2026-12-18T21:06:44.000Z"
-      },
-      {
-        "id": "tech-55441c16",
-        "title": "State Department takes systems offline amid cybersecurity investigation",
-        "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
-        "bullets": [
-          "The shutdown comes amid active exploitation of a critical Windows flaw."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-12-18T20:48:59.000Z"
       },
       {
         "id": "ai-9b63bca9",
@@ -7950,6 +7950,32 @@
         "publishedAt": "2026-12-18T01:32:25.000Z"
       },
       {
+        "id": "world-2b0c112d",
+        "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+        "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+        "bullets": [
+          "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T17:22:40.000Z"
+      },
+      {
+        "id": "world-88c7463e",
+        "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+        "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+        "bullets": [
+          "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T15:59:59.000Z"
+      },
+      {
         "id": "world-2fa55cf9",
         "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
         "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
@@ -7961,32 +7987,6 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-18T23:54:54.000Z"
-      },
-      {
-        "id": "world-8be80954",
-        "title": "Dune apologises for costume designer's comments after China premiere cancelled",
-        "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-        "bullets": [
-          "Cinemas in several Chinese cities have also pulled advance screenings."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-19T11:55:10.000Z"
-      },
-      {
-        "id": "world-6aee44ac",
-        "title": "US says thousands of Somali refugees could be deported",
-        "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-        "bullets": [
-          "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-19T07:27:23.000Z"
       },
       {
         "id": "world-95b5fe8a",
@@ -8002,17 +8002,17 @@
         "publishedAt": "2026-12-19T05:13:33.000Z"
       },
       {
-        "id": "world-1011ce51",
-        "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-        "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+        "id": "world-28744780",
+        "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+        "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
         "bullets": [
-          "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack."
+          "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\"."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-19T00:33:50.000Z"
+        "publishedAt": "2026-12-19T13:01:23.000Z"
       }
     ]
   }
