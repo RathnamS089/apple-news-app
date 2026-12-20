@@ -7749,7 +7749,7 @@
   },
   {
     "date": "2026-12-20",
-    "generatedAt": "2026-12-20T05:09:30.393Z",
+    "generatedAt": "2026-12-20T12:26:58.464Z",
     "articles": [
       {
         "id": "top-a1e08b8f",
@@ -7762,11 +7762,11 @@
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-19T23:21:26.000Z"
+        "publishedAt": "2026-12-20T11:56:22.000Z"
       },
       {
-        "id": "top-9a64008b",
-        "title": "Police officers injured as Israel anti-government protests turn violent",
+        "id": "top-64192844",
+        "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
         "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
         "bullets": [
           "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
@@ -7775,11 +7775,11 @@
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-20T00:05:23.000Z"
+        "publishedAt": "2026-12-20T11:14:22.000Z"
       },
       {
-        "id": "top-546913a0",
-        "title": "Vance calls out hecklers as he's booed at conservative conference",
+        "id": "top-d647757d",
+        "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
         "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
         "bullets": [
           "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who..."
@@ -7791,30 +7791,43 @@
         "publishedAt": "2026-12-20T04:15:07.000Z"
       },
       {
-        "id": "top-2b0c112d",
-        "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-        "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+        "id": "top-346ab83f",
+        "title": "Serbia seeks international help to investigate factory explosion",
+        "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
         "bullets": [
-          "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+          "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-19T17:22:40.000Z"
+        "publishedAt": "2026-12-20T02:00:53.000Z"
       },
       {
-        "id": "top-24b27d11",
-        "title": "Strictly Come Dancing crowns its latest winner",
-        "summary": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
+        "id": "top-456c167e",
+        "title": "King's Christmas message to come from Highgrove for first time",
+        "summary": "The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.",
         "bullets": [
-          "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday."
+          "The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-19T21:49:01.000Z"
+        "publishedAt": "2026-12-19T22:02:29.000Z"
+      },
+      {
+        "id": "tech-87a46259",
+        "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+        "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+        "bullets": [
+          "Average global surface air temperature for an entire month was more than 2° Celsius."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-20T12:05:36.000Z"
       },
       {
         "id": "tech-0ec5361c",
@@ -7867,19 +7880,6 @@
         "category": "tech",
         "imageUrl": null,
         "publishedAt": "2026-12-18T22:55:08.000Z"
-      },
-      {
-        "id": "tech-c1f4aa9d",
-        "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-        "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-        "bullets": [
-          "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”"
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-12-18T21:59:31.000Z"
       },
       {
         "id": "ai-943c9d26",
@@ -7947,8 +7947,8 @@
         "publishedAt": "2026-12-18T20:48:26.000Z"
       },
       {
-        "id": "world-9a64008b",
-        "title": "Police officers injured as Israel anti-government protests turn violent",
+        "id": "world-64192844",
+        "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
         "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
         "bullets": [
           "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
@@ -7957,7 +7957,7 @@
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-20T00:05:23.000Z"
+        "publishedAt": "2026-12-20T11:14:22.000Z"
       },
       {
         "id": "world-346ab83f",
@@ -7973,43 +7973,43 @@
         "publishedAt": "2026-12-20T02:00:53.000Z"
       },
       {
-        "id": "world-e97c49e5",
-        "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-        "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+        "id": "world-94d5304e",
+        "title": "Jordan executes three men over deadly church shooting",
+        "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
         "bullets": [
-          "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies."
+          "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-19T19:12:38.000Z"
+        "publishedAt": "2026-12-20T11:32:25.000Z"
       },
       {
-        "id": "world-2b0c112d",
-        "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-        "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+        "id": "world-546913a0",
+        "title": "Vance calls out hecklers as he's booed at conservative conference",
+        "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
         "bullets": [
-          "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+          "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who..."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-19T17:22:40.000Z"
+        "publishedAt": "2026-12-20T04:15:07.000Z"
       },
       {
-        "id": "world-88c7463e",
-        "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-        "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+        "id": "world-97ff1096",
+        "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+        "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
         "bullets": [
-          "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences."
+          "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-19T15:59:59.000Z"
+        "publishedAt": "2026-12-20T05:26:43.000Z"
       }
     ]
   }
