@@ -1,274 +1,5 @@
 [
   {
-    "date": "2026-11-20",
-    "generatedAt": "2026-11-20T20:26:19.434Z",
-    "articles": [
-      {
-        "id": "top-c53dc75b",
-        "title": "UK to explore even closer ties with EU after agreeing deal, says Burnham",
-        "summary": "The UK-EU deal agreed on Friday covers British food exports, emissions trading and a youth experience scheme.",
-        "bullets": [
-          "The UK-EU deal agreed on Friday covers British food exports, emissions trading and a youth experience scheme."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6jreyqgw4e9o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T17:49:48.000Z"
-      },
-      {
-        "id": "top-473ffbe5",
-        "title": "Faisal Islam: This cost-cutting UK-EU deal doesn't mean lower prices will follow",
-        "summary": "The trade deal is unlikely lower food prices for shoppers, but should boost the economy more than other post-Brexit agreements.",
-        "bullets": [
-          "The trade deal is unlikely lower food prices for shoppers, but should boost the economy more than other post-Brexit agreements."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm1wr029evnqo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T16:41:52.000Z"
-      },
-      {
-        "id": "top-21eb6be5",
-        "title": "Russian missile hits Poland as Kyiv's allies hold military exercise, says Tusk",
-        "summary": "Nobody was hurt and no damage has been reported, but Warsaw described the incident as a \"provocation\" from Moscow.",
-        "bullets": [
-          "Nobody was hurt and no damage has been reported, but Warsaw described the incident as a \"provocation\" from Moscow."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqx2x9dklxnro?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T16:54:29.000Z"
-      },
-      {
-        "id": "top-81c21bc2",
-        "title": "What we know about the latest Russian missile strikes on Ukraine",
-        "summary": "What we know about the latest Russian missile strikes on Ukraine.",
-        "bullets": [
-          "What we know about the latest Russian missile strikes on Ukraine."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/c65y19wy3xl8o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T15:14:01.000Z"
-      },
-      {
-        "id": "top-8db5611e",
-        "title": "Man guilty of murdering woman he groomed on fetish site",
-        "summary": "Dwain Hall has been found guilty of the kidnap and first-degree murder of Sonia Exelby.",
-        "bullets": [
-          "Dwain Hall has been found guilty of the kidnap and first-degree murder of Sonia Exelby."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmy49lekdkkzo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T18:17:56.000Z"
-      },
-      {
-        "id": "tech-f6a5bcee",
-        "title": "Prisons get OK to jam contraband phones. CTIA says nearby phones will be jammed too.",
-        "summary": "CTIA said jamming test showed \"interference... up to two and a half miles away.\"",
-        "bullets": [
-          "CTIA said jamming test showed \"interference...",
-          "up to two and a half miles away.\""
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/tech-policy/2026/11/prisons-get-ok-to-jam-contraband-phones-ctia-says-nearby-phones-will-be-jammed-too/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T19:52:59.000Z"
-      },
-      {
-        "id": "tech-df27b479",
-        "title": "Army delays detonating \"catastrophically hazardous\" lead azide amid fear, anger",
-        "summary": "Modeling predicts plume of neurotoxic lead could reach up to 100 miles away.",
-        "bullets": [
-          "Modeling predicts plume of neurotoxic lead could reach up to 100 miles away."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/science/2026/11/outrage-questions-swirl-as-army-delays-blowing-up-stockpile-of-toxic-lead-azide/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T19:21:50.000Z"
-      },
-      {
-        "id": "tech-253d5242",
-        "title": "Valve says it might have to raise the price of supply-limited Steam Machines",
-        "summary": "\"We don't yet know the number we are able to make, and at what price...\"",
-        "bullets": [
-          "\"We don't yet know the number we are able to make, and at what price...\""
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/gaming/2026/11/valve-says-it-might-have-to-raise-the-price-of-supply-limited-steam-machines/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T16:11:21.000Z"
-      },
-      {
-        "id": "tech-e92f8759",
-        "title": "US will soon announce root cause behind FAA nationwide ground stop",
-        "summary": "Former FAA insider on reducing the risks of upgrading a decades-old network.",
-        "bullets": [
-          "Former FAA insider on reducing the risks of upgrading a decades-old network."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/11/how-faa-can-modernize-us-national-airspace-system-without-emergency-ground-stops/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T14:52:51.000Z"
-      },
-      {
-        "id": "tech-681d3b34",
-        "title": "SpaceX lenders don’t want Elon Musk launching their collateral into space",
-        "summary": "Bondholders want SpaceX’s valuable chip collateral kept on Earth and within reach.",
-        "bullets": [
-          "Bondholders want SpaceX’s valuable chip collateral kept on Earth and within reach."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/space/2026/11/spacex-lenders-dont-want-elon-musk-launching-their-collateral-into-space/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T14:15:21.000Z"
-      },
-      {
-        "id": "ai-b8fa0366",
-        "title": "Daniel Ek backs AI researcher’s fusion power startup. Here’s what they’re building.",
-        "summary": "Spotify founder Daniel Ek is backing Europa Fusion, a fusion power startup founded by an AI researcher. Here's what the startup is building.",
-        "bullets": [
-          "Spotify founder Daniel Ek is backing Europa Fusion, a fusion power startup founded by an AI researcher.",
-          "Here's what the startup is building."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T19:53:41.000Z"
-      },
-      {
-        "id": "ai-a9adcd17",
-        "title": "AI claimed a solution to the 167-year-old Riemann Hypothesis — and a human did, too",
-        "summary": "Mathematicians are having their minds blown by the latest AI-driven result — and there's a competing human solution, too.",
-        "bullets": [
-          "Mathematicians are having their minds blown by the latest AI-driven result — and there's a competing human solution, too."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T19:32:08.000Z"
-      },
-      {
-        "id": "ai-34d20ae7",
-        "title": "Chips can survive the space environment — can their financing?",
-        "summary": "Lenders don't want SpaceX shooting their collateral into orbit. What does that mean for space data centers writ large?",
-        "bullets": [
-          "Lenders don't want SpaceX shooting their collateral into orbit.",
-          "What does that mean for space data centers writ large?"
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T17:40:01.000Z"
-      },
-      {
-        "id": "ai-420e84af",
-        "title": "The fallout from Nvidia’s Jensen Huang scandal continues",
-        "summary": "In the midst of dealing with the fallout from its ouster of CEO Jensen Huang, Nvidia delivered its latest earnings report this week, with healthy growth and promises that the good times will continue. At the same time, the chipmaker said it will...",
-        "bullets": [
-          "At the same time, the chipmaker said it will stop selling its H200 chips in China, and it dismissed calls to [&#8230;]"
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T14:55:44.000Z"
-      },
-      {
-        "id": "ai-bc6bd490",
-        "title": "Six AI-powered gadgets that could make your home office smarter",
-        "summary": "From notetakers to webcams, here are six AI-powered gadgets to upgrade your workspace.",
-        "bullets": [
-          "From notetakers to webcams, here are six AI-powered gadgets to upgrade your workspace."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/20/6-ai-powered-gadgets-that-could-make-your-home-office-smarter/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T14:00:00.000Z"
-      },
-      {
-        "id": "world-c53dc75b",
-        "title": "UK to explore even closer ties with EU after agreeing deal, says Burnham",
-        "summary": "The UK-EU deal agreed on Friday covers British food exports, emissions trading and a youth experience scheme.",
-        "bullets": [
-          "The UK-EU deal agreed on Friday covers British food exports, emissions trading and a youth experience scheme."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6jreyqgw4e9o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T17:49:48.000Z"
-      },
-      {
-        "id": "world-c4879336",
-        "title": "Russian missile hits Poland as Ukraine's allies hold military exercise, says Tusk",
-        "summary": "Nobody was hurt and no damage has been reported, but Warsaw described the incident as a \"provocation\" from Moscow.",
-        "bullets": [
-          "Nobody was hurt and no damage has been reported, but Warsaw described the incident as a \"provocation\" from Moscow."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqx2x9dklxnro?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T16:54:29.000Z"
-      },
-      {
-        "id": "world-2e6fdfe3",
-        "title": "Russia targets Kyiv crossings days after Ukraine hits Crimean Bridge",
-        "summary": "Russia launched one of its biggest air attacks yet as it rejected the prospect of security guarantees for Ukraine.",
-        "bullets": [
-          "Russia launched one of its biggest air attacks yet as it rejected the prospect of security guarantees for Ukraine."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6x29gn4pdn9o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T13:01:16.000Z"
-      },
-      {
-        "id": "world-790cfe0d",
-        "title": "Gérard Depardieu and French author investigated over sexual allegations",
-        "summary": "A judicial investigation was launched after a complaint was filed last year over \"allegations of a sexual nature\".",
-        "bullets": [
-          "A judicial investigation was launched after a complaint was filed last year over \"allegations of a sexual nature\"."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9ly43pj10mvo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T19:45:20.000Z"
-      },
-      {
-        "id": "world-b86d2055",
-        "title": "Anthropic shares fall after blockbuster opening as wider tech sell-off continues",
-        "summary": "Other tech companies have also taken a hit as share markets broadly slump.",
-        "bullets": [
-          "Other tech companies have also taken a hit as share markets broadly slump."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6808ym10vzgo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T20:00:53.000Z"
-      }
-    ]
-  },
-  {
     "date": "2026-11-21",
     "generatedAt": "2026-11-21T19:21:06.190Z",
     "articles": [
@@ -8013,6 +7744,272 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-19T07:27:23.000Z"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "generatedAt": "2026-12-20T05:09:30.393Z",
+    "articles": [
+      {
+        "id": "top-a1e08b8f",
+        "title": "Briefings against King over Lords plan must stop, says No 10",
+        "summary": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
+        "bullets": [
+          "The Conservatives had called for an investigation after an unnamed government source criticised the monarch."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T23:21:26.000Z"
+      },
+      {
+        "id": "top-9a64008b",
+        "title": "Police officers injured as Israel anti-government protests turn violent",
+        "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+        "bullets": [
+          "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-20T00:05:23.000Z"
+      },
+      {
+        "id": "top-546913a0",
+        "title": "Vance calls out hecklers as he's booed at conservative conference",
+        "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+        "bullets": [
+          "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who..."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-20T04:15:07.000Z"
+      },
+      {
+        "id": "top-2b0c112d",
+        "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+        "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+        "bullets": [
+          "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T17:22:40.000Z"
+      },
+      {
+        "id": "top-24b27d11",
+        "title": "Strictly Come Dancing crowns its latest winner",
+        "summary": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
+        "bullets": [
+          "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T21:49:01.000Z"
+      },
+      {
+        "id": "tech-0ec5361c",
+        "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+        "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+        "bullets": [
+          "Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc"
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T21:46:30.000Z"
+      },
+      {
+        "id": "tech-83577cb5",
+        "title": "Trump aims to cement lax methane rules for oil and gas",
+        "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+        "bullets": [
+          "The administration hopes to end a long battle over emissions from oilfield infrastructure."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T12:15:32.000Z"
+      },
+      {
+        "id": "tech-cf3063ba",
+        "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+        "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
+        "bullets": [
+          "During recycling, the carbon dioxide gets captured into a mineral."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T23:23:02.000Z"
+      },
+      {
+        "id": "tech-bd0a2054",
+        "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+        "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+        "bullets": [
+          "Nine PBS couldn't access the data after its cloud service provider ghosted it."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T22:55:08.000Z"
+      },
+      {
+        "id": "tech-c1f4aa9d",
+        "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+        "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+        "bullets": [
+          "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”"
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T21:59:31.000Z"
+      },
+      {
+        "id": "ai-943c9d26",
+        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+        "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+        "bullets": [
+          "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T20:43:28.000Z"
+      },
+      {
+        "id": "ai-eb1e0ba9",
+        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+        "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+        "bullets": [
+          "Anthropic said, \"We expect this approach to be unpopular.\""
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T20:05:57.000Z"
+      },
+      {
+        "id": "ai-9b63bca9",
+        "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+        "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+        "bullets": [
+          "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T23:43:27.000Z"
+      },
+      {
+        "id": "ai-7b0e8b17",
+        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+        "bullets": [
+          "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T22:19:44.000Z"
+      },
+      {
+        "id": "ai-3b6956f6",
+        "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+        "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+        "bullets": [
+          "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T20:48:26.000Z"
+      },
+      {
+        "id": "world-9a64008b",
+        "title": "Police officers injured as Israel anti-government protests turn violent",
+        "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+        "bullets": [
+          "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-20T00:05:23.000Z"
+      },
+      {
+        "id": "world-346ab83f",
+        "title": "Serbia seeks international help to investigate factory explosion",
+        "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+        "bullets": [
+          "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-20T02:00:53.000Z"
+      },
+      {
+        "id": "world-e97c49e5",
+        "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+        "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+        "bullets": [
+          "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T19:12:38.000Z"
+      },
+      {
+        "id": "world-2b0c112d",
+        "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+        "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+        "bullets": [
+          "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T17:22:40.000Z"
+      },
+      {
+        "id": "world-88c7463e",
+        "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+        "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+        "bullets": [
+          "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T15:59:59.000Z"
       }
     ]
   }
