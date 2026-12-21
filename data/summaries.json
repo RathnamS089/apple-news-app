@@ -1,274 +1,5 @@
 [
   {
-    "date": "2026-11-21",
-    "generatedAt": "2026-11-21T19:21:06.190Z",
-    "articles": [
-      {
-        "id": "top-0280c475",
-        "title": "Zelensky says Crimean Bridge strikes 'fair response' as he meets Wes Streeting",
-        "summary": "Ukraine's president says Kyiv acted after 109 separate Russian aerial attacks on bridges in Ukraine.",
-        "bullets": [
-          "Ukraine's president says Kyiv acted after 109 separate Russian aerial attacks on bridges in Ukraine."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6wy0qj7w5zqo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-21T13:17:38.000Z"
-      },
-      {
-        "id": "top-44eee124",
-        "title": "Streeting calls Putin a 'cold-blooded killer' as he meets Zelensky in Kyiv",
-        "summary": "The BBC's Sarah Rainsford reports from Kyiv after Ukrainian President Zelensky met the UK defence secretary.",
-        "bullets": [
-          "The BBC's Sarah Rainsford reports from Kyiv after Ukrainian President Zelensky met the UK defence secretary."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cqevrddp91z8o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-21T16:16:29.000Z"
-      },
-      {
-        "id": "top-3248c95b",
-        "title": "Catherine talks openly about how cancer changed her in documentary on BBC",
-        "summary": "\"There is a much, much deeper part to what a cancer diagnosis shifts in you,\" says Catherine in the documentary.",
-        "bullets": [
-          "\"There is a much, much deeper part to what a cancer diagnosis shifts in you,\" says Catherine in the documentary."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c85y14zvexz9o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-21T12:00:03.000Z"
-      },
-      {
-        "id": "top-9ac8c33c",
-        "title": "'We're not meant to carry life's challenges alone', Catherine says in first clip",
-        "summary": "Catherine has spoken about how \"cancer does change you\" in a documentary that will be screened on BBC One on 29 November.",
-        "bullets": [
-          "Catherine has spoken about how \"cancer does change you\" in a documentary that will be screened on BBC One on 29 November."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cwe85gyedjp5o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-21T12:17:45.000Z"
-      },
-      {
-        "id": "top-70788624",
-        "title": "Fight over fossil fuels leaves COP31 climate talks in deadlock",
-        "summary": "Countries from nearly 200 countries are in a deadlock to try and get a new global climate agreement.",
-        "bullets": [
-          "Countries from nearly 200 countries are in a deadlock to try and get a new global climate agreement."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-21T14:54:24.000Z"
-      },
-      {
-        "id": "tech-8f9cc53c",
-        "title": "“Race realism” isn’t realistic—and it isn’t good science",
-        "summary": "Modern genetics does not support claims of innate racial differences in intelligence.",
-        "bullets": [
-          "Modern genetics does not support claims of innate racial differences in intelligence."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/science/2026/11/race-realism-isnt-realistic-and-it-isnt-good-science/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-21T12:01:13.000Z"
-      },
-      {
-        "id": "tech-3986f771",
-        "title": "Trump FCC declares California isn't allowed to enforce phone service rules",
-        "summary": "FCC preempts state rules that require AT&T to keep offering home phone service.",
-        "bullets": [
-          "FCC preempts state rules that require AT&#038;T to keep offering home phone service."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/tech-policy/2026/11/fcc-orders-california-to-stop-enforcing-phone-service-rules-against-att/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T22:28:24.000Z"
-      },
-      {
-        "id": "tech-6c5bece2",
-        "title": "SpaceX's Starshield troubles in Ukraine could threaten its broader military business",
-        "summary": "\"Explain the changes that were made to the Starshield service in October 2026.\"",
-        "bullets": [
-          "\"Explain the changes that were made to the Starshield service in October 2026.\""
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/space/2026/11/incoming-house-chair-threatens-spacex-funding-over-ukraine-controversy/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T22:16:51.000Z"
-      },
-      {
-        "id": "tech-e436dedc",
-        "title": "Google rolls out new search homepage with AI chat history and no search button",
-        "summary": "Google search is making it even easier to access AI tools on the search page.",
-        "bullets": [
-          "Google search is making it even easier to access AI tools on the search page."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T21:58:29.000Z"
-      },
-      {
-        "id": "tech-c62979ce",
-        "title": "Meta reconsiders 2030 net-zero goal amid record emissions from AI data centers",
-        "summary": "Meta is “re-evaluating” 2030 sustainability goals. Will others follow?",
-        "bullets": [
-          "Meta is “re-evaluating” 2030 sustainability goals."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T21:47:10.000Z"
-      },
-      {
-        "id": "ai-ab460902",
-        "title": "Here are the top AI agents that can live in your text messages",
-        "summary": "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work.",
-        "bullets": [
-          "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel,..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-21T17:00:00.000Z"
-      },
-      {
-        "id": "ai-26ffa792",
-        "title": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
-        "summary": "An actor has licensed his face to a microdrama startup — in a trend that's already popular in China. Experts question the long-term consequences if this becomes a trend in Hollywood, too.",
-        "bullets": [
-          "An actor has licensed his face to a microdrama startup — in a trend that's already popular in China.",
-          "Experts question the long-term consequences if this becomes a trend in Hollywood, too."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-21T16:00:00.000Z"
-      },
-      {
-        "id": "ai-b8fa0366",
-        "title": "Daniel Ek backs AI researcher’s fusion power startup. Here’s what they’re building.",
-        "summary": "Spotify founder Daniel Ek is backing Europa Fusion, a fusion power startup founded by an AI researcher. Here's what the startup is building.",
-        "bullets": [
-          "Spotify founder Daniel Ek is backing Europa Fusion, a fusion power startup founded by an AI researcher.",
-          "Here's what the startup is building."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T19:53:41.000Z"
-      },
-      {
-        "id": "ai-5243729d",
-        "title": "AI claimed a solution to the 167-year-old Riemann hypothesis — and a human did, too",
-        "summary": "Mathematicians are having their minds blown by the latest AI-driven result — and there's a competing human solution, too.",
-        "bullets": [
-          "Mathematicians are having their minds blown by the latest AI-driven result — and there's a competing human solution, too."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T19:32:08.000Z"
-      },
-      {
-        "id": "ai-34d20ae7",
-        "title": "Chips can survive the space environment — can their financing?",
-        "summary": "Lenders don't want SpaceX shooting their collateral into orbit. What does that mean for space data centers writ large?",
-        "bullets": [
-          "Lenders don't want SpaceX shooting their collateral into orbit.",
-          "What does that mean for space data centers writ large?"
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T17:40:01.000Z"
-      },
-      {
-        "id": "world-108b2666",
-        "title": "Zelensky says Crimean Bridge strikes 'fair response' as he meets UK's Streeting",
-        "summary": "Ukraine's president says Kyiv acted after 109 separate Russian aerial attacks on bridges in Ukraine.",
-        "bullets": [
-          "Ukraine's president says Kyiv acted after 109 separate Russian aerial attacks on bridges in Ukraine."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6wy0qj7w5zqo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-21T13:17:38.000Z"
-      },
-      {
-        "id": "world-5ca1d18f",
-        "title": "Russia-bound ship attacked in Gulf of Finland",
-        "summary": "Finnish defence forces say that Ukraine was likely behind the drone attack on the vessel.",
-        "bullets": [
-          "Finnish defence forces say that Ukraine was likely behind the drone attack on the vessel."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cj752ddve27ko?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-21T19:20:22.000Z"
-      },
-      {
-        "id": "world-d0162c42",
-        "title": "Tech stock sell-off drags markets down as Anthropic shares slide",
-        "summary": "Pressures weighed on US markets, with the S&P 500 and the Dow Jones Industrial Average pushed into correction territory.",
-        "bullets": [
-          "Pressures weighed on US markets, with the S&P 500 and the Dow Jones Industrial Average pushed into correction territory."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6808ym10vzgo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T22:42:47.000Z"
-      },
-      {
-        "id": "world-70788624",
-        "title": "Fight over fossil fuels leaves COP31 climate talks in deadlock",
-        "summary": "Countries from nearly 200 countries are in a deadlock to try and get a new global climate agreement.",
-        "bullets": [
-          "Countries from nearly 200 countries are in a deadlock to try and get a new global climate agreement."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-21T14:54:24.000Z"
-      },
-      {
-        "id": "world-7660af35",
-        "title": "FBI reportedly investigating apparent hack of its criminal database",
-        "summary": "The National Crime Information Center database is used by federal and local law enforcement to share information.",
-        "bullets": [
-          "The National Crime Information Center database is used by federal and local law enforcement to share information."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cvze7de86pk3o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-21T16:35:15.000Z"
-      }
-    ]
-  },
-  {
     "date": "2026-11-22",
     "generatedAt": "2026-11-22T19:45:06.631Z",
     "articles": [
@@ -7971,6 +7702,272 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-20T15:50:30.000Z"
+      },
+      {
+        "id": "world-a612cf84",
+        "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+        "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+        "bullets": [
+          "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-20T11:14:22.000Z"
+      },
+      {
+        "id": "world-346ab83f",
+        "title": "Serbia seeks international help to investigate factory explosion",
+        "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+        "bullets": [
+          "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-20T02:00:53.000Z"
+      },
+      {
+        "id": "world-2fb49199",
+        "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+        "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+        "bullets": [
+          "Its government releases documents dating back to the 16th Century it says support the historic claim."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-20T13:11:23.000Z"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "generatedAt": "2026-12-21T00:25:59.793Z",
+    "articles": [
+      {
+        "id": "top-4a6f8ab1",
+        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+        "bullets": [
+          "Services across the bridge have been suspended as officials inspect the structure for damage."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-20T22:19:15.000Z"
+      },
+      {
+        "id": "top-b998e3df",
+        "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+        "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+        "bullets": [
+          "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-20T17:57:08.000Z"
+      },
+      {
+        "id": "top-f2fbdd95",
+        "title": "William drags Christmas tree as family laugh in festive photos",
+        "summary": "The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.",
+        "bullets": [
+          "The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-20T13:33:23.000Z"
+      },
+      {
+        "id": "top-4ab15293",
+        "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+        "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+        "bullets": [
+          "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-20T21:06:14.000Z"
+      },
+      {
+        "id": "top-b0b7af28",
+        "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+        "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+        "bullets": [
+          "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-21T00:12:22.000Z"
+      },
+      {
+        "id": "tech-87a46259",
+        "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+        "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
+        "bullets": [
+          "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-20T12:05:36.000Z"
+      },
+      {
+        "id": "tech-0ec5361c",
+        "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+        "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+        "bullets": [
+          "Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc"
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T21:46:30.000Z"
+      },
+      {
+        "id": "tech-83577cb5",
+        "title": "Trump aims to cement lax methane rules for oil and gas",
+        "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+        "bullets": [
+          "The administration hopes to end a long battle over emissions from oilfield infrastructure."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T12:15:32.000Z"
+      },
+      {
+        "id": "tech-cf3063ba",
+        "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+        "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
+        "bullets": [
+          "During recycling, the carbon dioxide gets captured into a mineral."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T23:23:02.000Z"
+      },
+      {
+        "id": "tech-bd0a2054",
+        "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+        "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+        "bullets": [
+          "Nine PBS couldn't access the data after its cloud service provider ghosted it."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-18T22:55:08.000Z"
+      },
+      {
+        "id": "ai-d762b645",
+        "title": "‘Dune’ director says ‘there’s no AI in the film’",
+        "summary": "\"If it replaces human creativity, then there's a problem.\"",
+        "bullets": [
+          "\"If it replaces human creativity, then there's a problem.\""
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-20T21:48:42.000Z"
+      },
+      {
+        "id": "ai-31a8e24d",
+        "title": "US Senate passes new chip export controls",
+        "summary": "The House could take up the bill on Monday.",
+        "bullets": [
+          "The House could take up the bill on Monday."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-20T21:05:06.000Z"
+      },
+      {
+        "id": "ai-046d3384",
+        "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+        "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+        "bullets": [
+          "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-20T17:26:34.000Z"
+      },
+      {
+        "id": "ai-cdc125d0",
+        "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+        "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+        "bullets": [
+          "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-20T16:10:00.000Z"
+      },
+      {
+        "id": "ai-943c9d26",
+        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+        "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+        "bullets": [
+          "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-19T20:43:28.000Z"
+      },
+      {
+        "id": "world-b998e3df",
+        "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+        "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+        "bullets": [
+          "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-20T17:57:08.000Z"
+      },
+      {
+        "id": "world-4a6f8ab1",
+        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+        "bullets": [
+          "Services across the bridge have been suspended as officials inspect the structure for damage."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-20T22:19:15.000Z"
       },
       {
         "id": "world-a612cf84",
