@@ -1,274 +1,5 @@
 [
   {
-    "date": "2026-11-22",
-    "generatedAt": "2026-11-22T19:45:06.631Z",
-    "articles": [
-      {
-        "id": "top-168bd561",
-        "title": "COP31 fails to reach major climate deal as talks expose deep divisions",
-        "summary": "The talks fail to make a breakthrough on tackling climate change after a row about mentioning fossil fuels.",
-        "bullets": [
-          "The talks fail to make a breakthrough on tackling climate change after a row about mentioning fossil fuels."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqwy06zrd26lo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-22T18:17:59.000Z"
-      },
-      {
-        "id": "top-13fb9e74",
-        "title": "What's next after no deal at COP31 climate talks?",
-        "summary": "The COP31 climate summit in Turkey has formally come to an end after countries failed to agree a deal.",
-        "bullets": [
-          "The COP31 climate summit in Turkey has formally come to an end after countries failed to agree a deal."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cr1ewge81q4qo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-22T18:57:24.000Z"
-      },
-      {
-        "id": "top-08e5a598",
-        "title": "Boss of British Gas owner Centrica 'hugely concerned' over impact of soaring energy bills",
-        "summary": "Chris O'Shea says the number of people unable or unwilling to pay their energy bills will increase when prices jump in the new year.",
-        "bullets": [
-          "Chris O'Shea says the number of people unable or unwilling to pay their energy bills will increase when prices jump in the new year."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6jre7gpdw13o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-22T13:50:21.000Z"
-      },
-      {
-        "id": "top-bdd77349",
-        "title": "Explosion on Russian ship at Libya port caused by suspected drone attack, officials say",
-        "summary": "Libya's eastern government says the ship had stopped for fuel and supplies on its way back to Russia.",
-        "bullets": [
-          "Libya's eastern government says the ship had stopped for fuel and supplies on its way back to Russia."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-22T19:26:54.000Z"
-      },
-      {
-        "id": "top-da28a470",
-        "title": "'Danger seems greater all the time': Ukrainians search for missing after Russian strikes",
-        "summary": "The BBC's Sarah Rainsford reports from the scene of a collapsed residential building in Ukraine's Kyiv region.",
-        "bullets": [
-          "The BBC's Sarah Rainsford reports from the scene of a collapsed residential building in Ukraine's Kyiv region."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cre3dvd1k9y1o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-22T17:57:43.000Z"
-      },
-      {
-        "id": "tech-7c9dd7f4",
-        "title": "GLP-1 drugs could have a surprisingly large environmental payoff",
-        "summary": "GLP-1 drugs could cut food demand enough to free farmland larger than Italy.",
-        "bullets": [
-          "GLP-1 drugs could cut food demand enough to free farmland larger than Italy."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/health/2026/11/glp-1-drugs-could-have-a-surprisingly-large-environmental-payoff/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-22T12:07:41.000Z"
-      },
-      {
-        "id": "tech-ffb6f8f1",
-        "title": "Review: Godzilla Minus Zero joins the list of truly stellar sequels",
-        "summary": "Director Takashi Yamazaki ups the ante by pitting Godzilla against one of the monster's greatest foes",
-        "bullets": [
-          "Director Takashi Yamazaki ups the ante by pitting Godzilla against one of the monster's greatest foes"
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/culture/2026/11/review-godzilla-minus-zero-is-everything-we-could-want-in-a-sequel/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-21T22:12:41.000Z"
-      },
-      {
-        "id": "tech-8f9cc53c",
-        "title": "“Race realism” isn’t realistic—and it isn’t good science",
-        "summary": "Modern genetics does not support claims of innate racial differences in intelligence.",
-        "bullets": [
-          "Modern genetics does not support claims of innate racial differences in intelligence."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/science/2026/11/race-realism-isnt-realistic-and-it-isnt-good-science/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-21T12:01:13.000Z"
-      },
-      {
-        "id": "tech-3986f771",
-        "title": "Trump FCC declares California isn't allowed to enforce phone service rules",
-        "summary": "FCC preempts state rules that require AT&T to keep offering home phone service.",
-        "bullets": [
-          "FCC preempts state rules that require AT&#038;T to keep offering home phone service."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/tech-policy/2026/11/fcc-orders-california-to-stop-enforcing-phone-service-rules-against-att/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T22:28:24.000Z"
-      },
-      {
-        "id": "tech-6c5bece2",
-        "title": "SpaceX's Starshield troubles in Ukraine could threaten its broader military business",
-        "summary": "\"Explain the changes that were made to the Starshield service in October 2026.\"",
-        "bullets": [
-          "\"Explain the changes that were made to the Starshield service in October 2026.\""
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/space/2026/11/incoming-house-chair-threatens-spacex-funding-over-ukraine-controversy/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-20T22:16:51.000Z"
-      },
-      {
-        "id": "ai-3b0bc4a0",
-        "title": "Why data centers are at the center of the Big Tech backlash",
-        "summary": "Journalist Paris Marx unpacks his new book \"Hyperscale.\"",
-        "bullets": [
-          "Journalist Paris Marx unpacks his new book \"Hyperscale.\""
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-22T18:08:43.000Z"
-      },
-      {
-        "id": "ai-d11f7cae",
-        "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-        "summary": "Signal is limiting users' ability to take screenshots in both its Android and iOS apps.",
-        "bullets": [
-          "Signal is limiting users' ability to take screenshots in both its Android and iOS apps."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-21T21:37:10.000Z"
-      },
-      {
-        "id": "ai-14c47dae",
-        "title": "A tale of two Nvidias",
-        "summary": "We got two very different pictures of Nvidia — the company’s latest earnings report vs. the tech executives loudly calling for Jensen Huang’s return.",
-        "bullets": [
-          "We got two very different pictures of Nvidia — the company’s latest earnings report vs.",
-          "the tech executives loudly calling for Jensen Huang’s return."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-21T21:07:42.000Z"
-      },
-      {
-        "id": "ai-ab460902",
-        "title": "Here are the top AI agents that can live in your text messages",
-        "summary": "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work.",
-        "bullets": [
-          "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel,..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-21T17:00:00.000Z"
-      },
-      {
-        "id": "ai-26ffa792",
-        "title": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
-        "summary": "An actor has licensed his face to a microdrama startup — in a trend that's already popular in China. Experts question the long-term consequences if this becomes a trend in Hollywood, too.",
-        "bullets": [
-          "An actor has licensed his face to a microdrama startup — in a trend that's already popular in China.",
-          "Experts question the long-term consequences if this becomes a trend in Hollywood, too."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-21T16:00:00.000Z"
-      },
-      {
-        "id": "world-168bd561",
-        "title": "COP31 fails to reach major climate deal as talks expose deep divisions",
-        "summary": "The talks fail to make a breakthrough on tackling climate change after a row about mentioning fossil fuels.",
-        "bullets": [
-          "The talks fail to make a breakthrough on tackling climate change after a row about mentioning fossil fuels."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqwy06zrd26lo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-22T18:17:59.000Z"
-      },
-      {
-        "id": "world-13fb9e74",
-        "title": "What's next after no deal at COP31 climate talks?",
-        "summary": "The COP31 climate summit in Turkey has formally come to an end after countries failed to agree a deal.",
-        "bullets": [
-          "The COP31 climate summit in Turkey has formally come to an end after countries failed to agree a deal."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cr1ewge81q4qo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-22T18:57:24.000Z"
-      },
-      {
-        "id": "world-bdd77349",
-        "title": "Explosion on Russian ship at Libya port caused by suspected drone attack, officials say",
-        "summary": "Libya's eastern government says the ship had stopped for fuel and supplies on its way back to Russia.",
-        "bullets": [
-          "Libya's eastern government says the ship had stopped for fuel and supplies on its way back to Russia."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-22T19:26:54.000Z"
-      },
-      {
-        "id": "world-da28a470",
-        "title": "'Danger seems greater all the time': Ukrainians search for missing after Russian strikes",
-        "summary": "The BBC's Sarah Rainsford reports from the scene of a collapsed residential building in Ukraine's Kyiv region.",
-        "bullets": [
-          "The BBC's Sarah Rainsford reports from the scene of a collapsed residential building in Ukraine's Kyiv region."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cre3dvd1k9y1o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-22T17:57:43.000Z"
-      },
-      {
-        "id": "world-fa42ac46",
-        "title": "Russia-bound ship towed away after it was attacked in Gulf of Finland",
-        "summary": "Finnish defence forces say that Ukraine was likely behind the drone strike on Saturday. Kyiv has yet to comment.",
-        "bullets": [
-          "Finnish defence forces say that Ukraine was likely behind the drone strike on Saturday.",
-          "Kyiv has yet to comment."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cj752ddve27ko?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-22T17:18:26.000Z"
-      }
-    ]
-  },
-  {
     "date": "2026-11-23",
     "generatedAt": "2026-11-23T12:54:48.113Z",
     "articles": [
@@ -8007,6 +7738,272 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-21T13:26:08.000Z"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "generatedAt": "2026-12-22T02:42:35.787Z",
+    "articles": [
+      {
+        "id": "top-23aeffcf",
+        "title": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
+        "summary": "Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.",
+        "bullets": [
+          "Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-21T19:25:27.000Z"
+      },
+      {
+        "id": "top-4e4df109",
+        "title": "'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing",
+        "summary": "Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.",
+        "bullets": [
+          "Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-21T17:07:34.000Z"
+      },
+      {
+        "id": "top-be7a68fc",
+        "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+        "summary": "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.",
+        "bullets": [
+          "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-22T00:08:36.000Z"
+      },
+      {
+        "id": "top-84a213dd",
+        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+        "bullets": [
+          "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-22T01:35:15.000Z"
+      },
+      {
+        "id": "top-75e9f851",
+        "title": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
+        "summary": "Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.",
+        "bullets": [
+          "Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-21T21:13:41.000Z"
+      },
+      {
+        "id": "tech-571b656e",
+        "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+        "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+        "bullets": [
+          "A clever workaround strips AI summaries while preserving useful search tools."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-21T22:11:56.000Z"
+      },
+      {
+        "id": "tech-5fb00dae",
+        "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+        "summary": "Developers are turning free data export into shareable cards.",
+        "bullets": [
+          "Developers are turning free data export into shareable cards."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-21T21:44:38.000Z"
+      },
+      {
+        "id": "tech-388ecb65",
+        "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+        "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+        "bullets": [
+          "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-21T21:31:05.000Z"
+      },
+      {
+        "id": "tech-c3d4c8d9",
+        "title": "When AI can outthink us, what still makes humans special?",
+        "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+        "bullets": [
+          "A Catholic philosopher offers an alternative to Silicon Valley's moral vision."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-21T21:08:03.000Z"
+      },
+      {
+        "id": "tech-7e2fce04",
+        "title": "Robots build solar farms as US solar power growth faces labor shortage",
+        "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+        "bullets": [
+          "One robot can install 600 solar panels per day in tandem with a human coworker."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-21T20:29:59.000Z"
+      },
+      {
+        "id": "ai-b15786ca",
+        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+        "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+        "bullets": [
+          "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-21T21:55:48.000Z"
+      },
+      {
+        "id": "ai-3567f66c",
+        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+        "bullets": [
+          "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-21T21:35:40.000Z"
+      },
+      {
+        "id": "ai-8d66f4f4",
+        "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+        "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+        "bullets": [
+          "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-21T20:14:47.000Z"
+      },
+      {
+        "id": "ai-8ed82e89",
+        "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+        "summary": "Pricing will remain the same for both models.",
+        "bullets": [
+          "Pricing will remain the same for both models."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-21T19:30:00.000Z"
+      },
+      {
+        "id": "ai-6c8f716f",
+        "title": "Another AI employee leaves Google over frontier pacing concerns",
+        "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+        "bullets": [
+          "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-21T18:13:37.000Z"
+      },
+      {
+        "id": "world-84a213dd",
+        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+        "bullets": [
+          "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-22T01:35:15.000Z"
+      },
+      {
+        "id": "world-c9e597d3",
+        "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+        "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+        "bullets": [
+          "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-21T18:35:49.000Z"
+      },
+      {
+        "id": "world-e2647381",
+        "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+        "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+        "bullets": [
+          "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-21T17:59:27.000Z"
+      },
+      {
+        "id": "world-672941cd",
+        "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+        "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+        "bullets": [
+          "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-21T22:44:35.000Z"
+      },
+      {
+        "id": "world-9bc69976",
+        "title": "Two polar bears killed in Iceland after rare sighting in country",
+        "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+        "bullets": [
+          "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-21T18:58:37.000Z"
       }
     ]
   }
