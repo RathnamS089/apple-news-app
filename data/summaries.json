@@ -7743,72 +7743,85 @@
   },
   {
     "date": "2026-12-22",
-    "generatedAt": "2026-12-22T02:42:35.787Z",
+    "generatedAt": "2026-12-22T10:20:47.107Z",
     "articles": [
       {
-        "id": "top-23aeffcf",
-        "title": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
-        "summary": "Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.",
+        "id": "top-b638bf03",
+        "title": "Rape charity 'inundated' with calls after Joanne Young case",
+        "summary": "Rape Crisis warns that cases where women are drugged and abused are \"significantly more common than we previously thought\".",
         "bullets": [
-          "Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement."
+          "Rape Crisis warns that cases where women are drugged and abused are \"significantly more common than we previously thought\"."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-21T19:25:27.000Z"
-      },
-      {
-        "id": "top-4e4df109",
-        "title": "'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing",
-        "summary": "Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.",
-        "bullets": [
-          "Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-21T17:07:34.000Z"
-      },
-      {
-        "id": "top-be7a68fc",
-        "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
-        "summary": "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.",
-        "bullets": [
-          "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-22T00:08:36.000Z"
+        "publishedAt": "2026-12-22T09:42:03.000Z"
       },
       {
         "id": "top-84a213dd",
         "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-        "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+        "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
         "bullets": [
-          "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
+          "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead."
         ],
         "source": "BBC News",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-22T01:35:15.000Z"
+        "publishedAt": "2026-12-22T06:54:51.000Z"
       },
       {
-        "id": "top-75e9f851",
-        "title": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
-        "summary": "Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.",
+        "id": "top-f07c0bbf",
+        "title": "Bodycam shows parents pleading with boy, 14, to talk about murdering teenager",
+        "summary": "The boy will be sentenced next year after being found guilty of Lilly Jones' murder.",
         "bullets": [
-          "Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him."
+          "The boy will be sentenced next year after being found guilty of Lilly Jones' murder."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-21T21:13:41.000Z"
+        "publishedAt": "2026-12-22T06:15:16.000Z"
+      },
+      {
+        "id": "top-ec537011",
+        "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+        "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+        "bullets": [
+          "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-22T10:12:07.000Z"
+      },
+      {
+        "id": "top-c06ee993",
+        "title": "Inside the benefits hotspot where young people are fighting to escape joblessness",
+        "summary": "As the government considers benefit reforms, we meet young people trying to overcome barriers to work.",
+        "bullets": [
+          "As the government considers benefit reforms, we meet young people trying to overcome barriers to work."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6n83ddjxj3po?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-22T06:00:13.000Z"
+      },
+      {
+        "id": "tech-da502c4e",
+        "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+        "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+        "bullets": [
+          "\"This vehicle, it’s operational, and it’s time to really start to scale.\""
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-22T03:49:39.000Z"
       },
       {
         "id": "tech-571b656e",
@@ -7861,19 +7874,6 @@
         "category": "tech",
         "imageUrl": null,
         "publishedAt": "2026-12-21T21:08:03.000Z"
-      },
-      {
-        "id": "tech-7e2fce04",
-        "title": "Robots build solar farms as US solar power growth faces labor shortage",
-        "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
-        "bullets": [
-          "One robot can install 600 solar panels per day in tandem with a human coworker."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-12-21T20:29:59.000Z"
       },
       {
         "id": "ai-b15786ca",
@@ -7943,15 +7943,28 @@
       {
         "id": "world-84a213dd",
         "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-        "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+        "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
         "bullets": [
-          "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
+          "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead."
         ],
         "source": "BBC News",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-22T01:35:15.000Z"
+        "publishedAt": "2026-12-22T06:54:51.000Z"
+      },
+      {
+        "id": "world-58ff83cd",
+        "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+        "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+        "bullets": [
+          "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-22T06:00:17.000Z"
       },
       {
         "id": "world-c9e597d3",
@@ -7967,17 +7980,17 @@
         "publishedAt": "2026-12-21T18:35:49.000Z"
       },
       {
-        "id": "world-e2647381",
-        "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-        "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+        "id": "world-581db729",
+        "title": "India bans foreigners from joining anti-government protests",
+        "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
         "bullets": [
-          "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era."
+          "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-21T17:59:27.000Z"
+        "publishedAt": "2026-12-22T07:46:08.000Z"
       },
       {
         "id": "world-672941cd",
@@ -7991,19 +8004,6 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-21T22:44:35.000Z"
-      },
-      {
-        "id": "world-9bc69976",
-        "title": "Two polar bears killed in Iceland after rare sighting in country",
-        "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-        "bullets": [
-          "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-21T18:58:37.000Z"
       }
     ]
   }
