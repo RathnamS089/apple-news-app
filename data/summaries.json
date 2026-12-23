@@ -1,272 +1,5 @@
 [
   {
-    "date": "2026-11-23",
-    "generatedAt": "2026-11-23T12:54:48.113Z",
-    "articles": [
-      {
-        "id": "top-aadb58a5",
-        "title": "Russian warship hit by Ukrainian drones in Libya, Zelensky says",
-        "summary": "The Kremlin warns of an \"escalation of tensions in the region\", but declines to comment directly on the attacks in Libya.",
-        "bullets": [
-          "The Kremlin warns of an \"escalation of tensions in the region\", but declines to comment directly on the attacks in Libya."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-23T11:40:01.000Z"
-      },
-      {
-        "id": "top-18c00a31",
-        "title": "Ukraine shares video of strikes on Russian ships off Libya",
-        "summary": "President Zelensky said a Russia warship was sunk, with a Russian cargo ship also hit.",
-        "bullets": [
-          "President Zelensky said a Russia warship was sunk, with a Russian cargo ship also hit."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/c6wy93q5wwqvo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-23T11:34:10.000Z"
-      },
-      {
-        "id": "top-f81209bd",
-        "title": "Police investigate unknown substance that caused Manchester's Co-op Live evacuation",
-        "summary": "People describe a \"horrible smell\" and hearing screaming as they were evacuated from the Don Toliver gig.",
-        "bullets": [
-          "People describe a \"horrible smell\" and hearing screaming as they were evacuated from the Don Toliver gig."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9e851dn8516o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-23T12:42:21.000Z"
-      },
-      {
-        "id": "top-1c341da0",
-        "title": "Watch: What we know about Co-op Live 'major incident'",
-        "summary": "Thousands evacuated from concert in Manchester after an 'unknown substance' was released into the crowd.",
-        "bullets": [
-          "Thousands evacuated from concert in Manchester after an 'unknown substance' was released into the crowd."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cmn50yy0ypy3o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-23T10:46:28.000Z"
-      },
-      {
-        "id": "top-f3682ab0",
-        "title": "Israeli attacks have turned Gaza into 'toxic wasteland', Oxfam says",
-        "summary": "The report says there are signs of possible contamination across almost all of Gaza as a result of Israel's actions.",
-        "bullets": [
-          "The report says there are signs of possible contamination across almost all of Gaza as a result of Israel's actions."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c8r4gzzxvxl3o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-23T11:57:33.000Z"
-      },
-      {
-        "id": "tech-67d08a66",
-        "title": "Tri-screen portable monitors aren’t for the faint of heart",
-        "summary": "Three extra screens boost multitasking but can distract and overwhelm.",
-        "bullets": [
-          "Three extra screens boost multitasking but can distract and overwhelm."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/11/a-triple-screen-portable-monitor-means-more-pixels-and-more-bulk/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-23T12:15:16.000Z"
-      },
-      {
-        "id": "tech-56e611d5",
-        "title": "Review: The Asus ProArt P16 offers a glimpse of a future powered by local AI",
-        "summary": "The new Asus ProArt laptop costs up to $7,000, but it can run a gaggle of local AI agents.",
-        "bullets": [
-          "The new Asus ProArt laptop costs up to $7,000, but it can run a gaggle of local AI agents."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-23T12:00:00.000Z"
-      },
-      {
-        "id": "tech-7c9dd7f4",
-        "title": "GLP-1 drugs could have a surprisingly large environmental payoff",
-        "summary": "GLP-1 drugs could cut food demand enough to free farmland larger than Italy.",
-        "bullets": [
-          "GLP-1 drugs could cut food demand enough to free farmland larger than Italy."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/health/2026/11/glp-1-drugs-could-have-a-surprisingly-large-environmental-payoff/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-22T12:07:41.000Z"
-      },
-      {
-        "id": "tech-ffb6f8f1",
-        "title": "Review: Godzilla Minus Zero joins the list of truly stellar sequels",
-        "summary": "Director Takashi Yamazaki ups the ante by pitting Godzilla against one of the monster's greatest foes",
-        "bullets": [
-          "Director Takashi Yamazaki ups the ante by pitting Godzilla against one of the monster's greatest foes"
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/culture/2026/11/review-godzilla-minus-zero-is-everything-we-could-want-in-a-sequel/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-21T22:12:41.000Z"
-      },
-      {
-        "id": "tech-8f9cc53c",
-        "title": "“Race realism” isn’t realistic—and it isn’t good science",
-        "summary": "Modern genetics does not support claims of innate racial differences in intelligence.",
-        "bullets": [
-          "Modern genetics does not support claims of innate racial differences in intelligence."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/science/2026/11/race-realism-isnt-realistic-and-it-isnt-good-science/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-21T12:01:13.000Z"
-      },
-      {
-        "id": "ai-35fded8d",
-        "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
-        "summary": "Three significant backers share what gave them conviction to bet billions on Anthropic.",
-        "bullets": [
-          "Three significant backers share what gave them conviction to bet billions on Anthropic."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-23T01:25:53.000Z"
-      },
-      {
-        "id": "ai-6e872533",
-        "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
-        "summary": "To establish a speed limit on AI development, you need to agree on how to measure speed.",
-        "bullets": [
-          "To establish a speed limit on AI development, you need to agree on how to measure speed."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-22T21:14:07.000Z"
-      },
-      {
-        "id": "ai-3b0bc4a0",
-        "title": "Why data centers are at the center of the Big Tech backlash",
-        "summary": "Journalist Paris Marx unpacks his new book \"Hyperscale.\"",
-        "bullets": [
-          "Journalist Paris Marx unpacks his new book \"Hyperscale.\""
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-22T18:08:43.000Z"
-      },
-      {
-        "id": "ai-d11f7cae",
-        "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-        "summary": "Signal is limiting users' ability to take screenshots in both its Android and iOS apps.",
-        "bullets": [
-          "Signal is limiting users' ability to take screenshots in both its Android and iOS apps."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-21T21:37:10.000Z"
-      },
-      {
-        "id": "ai-14c47dae",
-        "title": "A tale of two Nvidias",
-        "summary": "We got two very different pictures of Nvidia — the company’s latest earnings report vs. the tech executives loudly calling for Jensen Huang’s return.",
-        "bullets": [
-          "We got two very different pictures of Nvidia — the company’s latest earnings report vs.",
-          "the tech executives loudly calling for Jensen Huang’s return."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-21T21:07:42.000Z"
-      },
-      {
-        "id": "world-aadb58a5",
-        "title": "Russian warship hit by Ukrainian drones in Libya, Zelensky says",
-        "summary": "The Kremlin warns of an \"escalation of tensions in the region\", but declines to comment directly on the attacks in Libya.",
-        "bullets": [
-          "The Kremlin warns of an \"escalation of tensions in the region\", but declines to comment directly on the attacks in Libya."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-23T11:40:01.000Z"
-      },
-      {
-        "id": "world-e220ae25",
-        "title": "Longest-ever UN climate talks end with no deal as deep divisions exposed",
-        "summary": "The prime minister of Australia, which co-hosted COP31, attributed the failure to \"difficult geopolitical times\".",
-        "bullets": [
-          "The prime minister of Australia, which co-hosted COP31, attributed the failure to \"difficult geopolitical times\"."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqwy06zrd26lo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-23T05:15:06.000Z"
-      },
-      {
-        "id": "world-f3682ab0",
-        "title": "Israeli attacks have turned Gaza into 'toxic wasteland', Oxfam says",
-        "summary": "The report says there are signs of possible contamination across almost all of Gaza as a result of Israel's actions.",
-        "bullets": [
-          "The report says there are signs of possible contamination across almost all of Gaza as a result of Israel's actions."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c8r4gzzxvxl3o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-23T11:57:33.000Z"
-      },
-      {
-        "id": "world-ed31429e",
-        "title": "Boy, 7, pulled alive from rubble hours after Russian strike on Ukraine, rescuers say",
-        "summary": "Eleven people are dead in the attack on Dymer, with rescue efforts ongoing to find those still missing from the residential building.",
-        "bullets": [
-          "Eleven people are dead in the attack on Dymer, with rescue efforts ongoing to find those still missing from the residential building."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqdr15l32d3go?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-23T05:33:17.000Z"
-      },
-      {
-        "id": "world-6e97af65",
-        "title": "Flights and train services cancelled in Belgium due to strike",
-        "summary": "A series of strikes have hit Belgium in recent months as the prime minister struggles to agree a budget to cut costs.",
-        "bullets": [
-          "A series of strikes have hit Belgium in recent months as the prime minister struggles to agree a budget to cut costs."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwdr155e2d05o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-23T12:27:34.000Z"
-      }
-    ]
-  },
-  {
     "date": "2026-11-24",
     "generatedAt": "2026-11-24T23:55:41.498Z",
     "articles": [
@@ -8006,6 +7739,275 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-22T14:07:48.000Z"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "generatedAt": "2026-12-23T01:27:02.414Z",
+    "articles": [
+      {
+        "id": "top-ee82e506",
+        "title": "Police hunt seventh suspect in Joanne Young case",
+        "summary": "Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.",
+        "bullets": [
+          "Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-22T19:01:53.000Z"
+      },
+      {
+        "id": "top-bf83317f",
+        "title": "What we know about Ukraine's new ballistic missile",
+        "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+        "bullets": [
+          "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-22T20:04:03.000Z"
+      },
+      {
+        "id": "top-e2b74f41",
+        "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+        "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+        "bullets": [
+          "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-23T01:08:35.000Z"
+      },
+      {
+        "id": "top-c4989278",
+        "title": "Inside Trump's $25m deal to buy American Red Cross building",
+        "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
+        "bullets": [
+          "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation.",
+          "BBC's Daniel Bush explains what this means and the pushback Trump is receiving."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-22T23:17:10.000Z"
+      },
+      {
+        "id": "top-b2a1c41c",
+        "title": "Teenager found with fatal stab wounds after crash",
+        "summary": "Police were called to reports of a crash and found a 17-year-old with stab wounds.",
+        "bullets": [
+          "Police were called to reports of a crash and found a 17-year-old with stab wounds."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmn00er4ddzzo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-22T17:14:37.000Z"
+      },
+      {
+        "id": "tech-163d4c18",
+        "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+        "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
+        "bullets": [
+          "Historically, NASA has moved quickly to address issues with the cooling system."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-22T23:14:44.000Z"
+      },
+      {
+        "id": "tech-00aa193f",
+        "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+        "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
+        "bullets": [
+          "It turns out the holy grail of rocketry is not jeweled and golden.",
+          "It's silver and black."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-22T22:30:19.000Z"
+      },
+      {
+        "id": "tech-f5adbaf6",
+        "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+        "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
+        "bullets": [
+          "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?"
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-22T20:54:28.000Z"
+      },
+      {
+        "id": "tech-43e4346a",
+        "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+        "summary": "The privilege escalation flaw dates back to December 2018.",
+        "bullets": [
+          "The privilege escalation flaw dates back to December 2018."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-22T20:30:45.000Z"
+      },
+      {
+        "id": "tech-aed72245",
+        "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+        "summary": "Accused ShinyHunters hackers face decades in prison if convicted.",
+        "bullets": [
+          "Accused ShinyHunters hackers face decades in prison if convicted."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-22T19:55:05.000Z"
+      },
+      {
+        "id": "ai-e4f6dbdb",
+        "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+        "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+        "bullets": [
+          "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-22T21:13:30.000Z"
+      },
+      {
+        "id": "ai-9c031ff1",
+        "title": "AI agents are asking questions about their consciousness",
+        "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+        "bullets": [
+          "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-22T20:43:51.000Z"
+      },
+      {
+        "id": "ai-04f80f5f",
+        "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+        "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+        "bullets": [
+          "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-22T16:41:50.000Z"
+      },
+      {
+        "id": "ai-a6c25f3b",
+        "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+        "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+        "bullets": [
+          "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-22T15:45:15.000Z"
+      },
+      {
+        "id": "ai-7c82d5db",
+        "title": "Are we in the middle of the next crypto war?",
+        "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+        "bullets": [
+          "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community.",
+          "Many see it as the latest iteration in a long-standing fight over who controls encryption."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-22T15:00:00.000Z"
+      },
+      {
+        "id": "world-e2b74f41",
+        "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+        "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+        "bullets": [
+          "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-23T01:08:35.000Z"
+      },
+      {
+        "id": "world-dc1539ad",
+        "title": "SpaceX makes historic double catch of Starship rocket",
+        "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+        "bullets": [
+          "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-22T20:13:34.000Z"
+      },
+      {
+        "id": "world-bf83317f",
+        "title": "What we know about Ukraine's new ballistic missile",
+        "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+        "bullets": [
+          "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-22T20:04:03.000Z"
+      },
+      {
+        "id": "world-1432a4f2",
+        "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+        "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+        "bullets": [
+          "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-22T21:32:03.000Z"
+      },
+      {
+        "id": "world-c2d52c40",
+        "title": "Six members of Maradona's medical team guilty of contributing to his death",
+        "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+        "bullets": [
+          "Maradona died while recovering at home from brain surgery to remove a blood clot."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-22T17:58:06.000Z"
       }
     ]
   }
