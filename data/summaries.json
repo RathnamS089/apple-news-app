@@ -1,274 +1,5 @@
 [
   {
-    "date": "2026-11-25",
-    "generatedAt": "2026-11-25T19:21:02.360Z",
-    "articles": [
-      {
-        "id": "top-539a7ef4",
-        "title": "Poundland collapses putting 11,000 jobs at risk",
-        "summary": "The discount chain has fallen into administration after its owners failed to find a buyer.",
-        "bullets": [
-          "The discount chain has fallen into administration after its owners failed to find a buyer."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm3vgdn037z4o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T18:29:42.000Z"
-      },
-      {
-        "id": "top-3b0a5733",
-        "title": "Why has Poundland collapsed and what happens next?",
-        "summary": "The retail chain has collapsed just one year after being bought for £1 by an American firm.",
-        "bullets": [
-          "The retail chain has collapsed just one year after being bought for £1 by an American firm."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/ckregn0gq2ydo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T16:24:30.000Z"
-      },
-      {
-        "id": "top-827cf0eb",
-        "title": "US announces new tariff proposals on EU, China, and other trade partners",
-        "summary": "The new levies would hit many of America's biggest trading partners, including China and the EU.",
-        "bullets": [
-          "The new levies would hit many of America's biggest trading partners, including China and the EU."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T16:21:34.000Z"
-      },
-      {
-        "id": "top-47120d42",
-        "title": "Wife drugged and raped by husband asked police if she was to blame, mass sexual offence trial hears",
-        "summary": "The woman told a court suggestions she was 'pretending to be asleep' were 'absolute rubbish'.",
-        "bullets": [
-          "The woman told a court suggestions she was 'pretending to be asleep' were 'absolute rubbish'."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c38x0vd2yyx5o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T15:42:10.000Z"
-      },
-      {
-        "id": "top-bb2892a9",
-        "title": "Gordon Ramsay to host Top Gear as show revived after Flintoff crash",
-        "summary": "Ramsay will take the driving seat alongside as yet unnamed co-presenters when the show starts filming next year.",
-        "bullets": [
-          "Ramsay will take the driving seat alongside as yet unnamed co-presenters when the show starts filming next year."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cjr4gw100d52o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T17:48:28.000Z"
-      },
-      {
-        "id": "tech-999ced6e",
-        "title": "Backblaze explains why it's sharing customer information with advertisers",
-        "summary": "Backblaze tells Ars it won't share users' backup, storage files with advertisers.",
-        "bullets": [
-          "Backblaze tells Ars it won't share users' backup, storage files with advertisers."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T18:38:29.000Z"
-      },
-      {
-        "id": "tech-d59699c6",
-        "title": "The FCC has authorized SpaceX to deploy 1 million satellites",
-        "summary": "This constellation would increase the number of satellites in orbit by roughly 50-fold.",
-        "bullets": [
-          "This constellation would increase the number of satellites in orbit by roughly 50-fold."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T18:22:38.000Z"
-      },
-      {
-        "id": "tech-b1a34bf4",
-        "title": "Ladybird browser's first downloadable alpha is surprisingly capable",
-        "summary": "An independent browser engine arrives on Linux and macOS, and we've tried it.",
-        "bullets": [
-          "An independent browser engine arrives on Linux and macOS, and we've tried it."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/11/ladybirds-new-alpha-shows-theres-life-beyond-chromium/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T17:33:30.000Z"
-      },
-      {
-        "id": "tech-b9371e23",
-        "title": "Etsy clarifies AI terms after seller backlash",
-        "summary": "One veteran illustrator dismisses revisions as \"sugar coating.\"",
-        "bullets": [
-          "One veteran illustrator dismisses revisions as \"sugar coating.\""
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/tech-policy/2026/11/etsy-clarifies-ai-terms-after-seller-backlash/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T17:12:57.000Z"
-      },
-      {
-        "id": "tech-ae5d97bc",
-        "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
-        "summary": "Militaries have many reasons to target data centers and the cloud in wartime.",
-        "bullets": [
-          "Militaries have many reasons to target data centers and the cloud in wartime."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T16:47:14.000Z"
-      },
-      {
-        "id": "ai-7f4ff6f3",
-        "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-        "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development.",
-        "bullets": [
-          "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T18:11:46.000Z"
-      },
-      {
-        "id": "ai-07fb5d0c",
-        "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-        "summary": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
-        "bullets": [
-          "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S.",
-          "accounts, including 2.1 million registered to minors, the state AGs said."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T17:35:58.000Z"
-      },
-      {
-        "id": "ai-bdd520a6",
-        "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-        "summary": "⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a finished...",
-        "bullets": [
-          "⁠Nvidia has made clear⁠ it won&#8217;t backstop an AI data center until it&#8217;s nearly ready to run, and that&#8217;s landing just as neoclouds...",
-          "The message to developers is that land, power, and a finished building matter more than a pitch deck.",
-          "⁠Anita Verma-Lallian⁠ has been selling exactly that."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T15:41:43.000Z"
-      },
-      {
-        "id": "ai-6d76e415",
-        "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-        "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
-        "bullets": [
-          "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T14:10:18.000Z"
-      },
-      {
-        "id": "ai-6f5ad2a6",
-        "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-        "summary": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurances.",
-        "bullets": [
-          "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurances."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T13:00:00.000Z"
-      },
-      {
-        "id": "world-c5a6a8d8",
-        "title": "US announces new tariffs on host of countries including China",
-        "summary": "The new levies would hit many of America's biggest trading partners, including China and the EU.",
-        "bullets": [
-          "The new levies would hit many of America's biggest trading partners, including China and the EU."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T16:21:34.000Z"
-      },
-      {
-        "id": "world-884f07e5",
-        "title": "Russia's own figures show it has lost nearly 500,000 people in Ukraine war",
-        "summary": "Leaked data reveal how the full-scale invasion of Ukraine has fundamentally changed mortality patterns in Russia.",
-        "bullets": [
-          "Leaked data reveal how the full-scale invasion of Ukraine has fundamentally changed mortality patterns in Russia."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmx27g533zwyo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T12:21:49.000Z"
-      },
-      {
-        "id": "world-278f4168",
-        "title": "My family were killed in Ukraine. My mum blamed Zelensky's troops - the truth is complicated",
-        "summary": "BBC journalist Anastasiya Gribanova investigates who killed her father and grandparents in the war.",
-        "bullets": [
-          "BBC journalist Anastasiya Gribanova investigates who killed her father and grandparents in the war."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw24e17v9e51o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T00:54:13.000Z"
-      },
-      {
-        "id": "world-a6b904b9",
-        "title": "US stocks fall further as fears over AI intensify",
-        "summary": "All three main US indexes were down in early trading, with the tech-dominated Nasdaq down almost 4%.",
-        "bullets": [
-          "All three main US indexes were down in early trading, with the tech-dominated Nasdaq down almost 4%."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq0md8g14zryo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T17:48:09.000Z"
-      },
-      {
-        "id": "world-13a248a7",
-        "title": "Images of asteroid targeted to test Earth's defences reveal stadium-sized crater",
-        "summary": "The asteroid's surface was transformed after a spacecraft was deliberately crashed into it four years ago",
-        "bullets": [
-          "The asteroid's surface was transformed after a spacecraft was deliberately crashed into it four years ago"
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw8dv112r5gmo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T17:30:16.000Z"
-      }
-    ]
-  },
-  {
     "date": "2026-11-26",
     "generatedAt": "2026-11-26T16:58:34.533Z",
     "articles": [
@@ -8004,6 +7735,272 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-24T16:40:54.000Z"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "generatedAt": "2026-12-25T01:22:54.043Z",
+    "articles": [
+      {
+        "id": "top-0827e6ec",
+        "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+        "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+        "bullets": [
+          "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant..."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T17:14:35.000Z"
+      },
+      {
+        "id": "top-3486cb14",
+        "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+        "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+        "bullets": [
+          "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T20:56:02.000Z"
+      },
+      {
+        "id": "top-a5e72a9f",
+        "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
+        "summary": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
+        "bullets": [
+          "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T22:28:24.000Z"
+      },
+      {
+        "id": "top-b238e6a7",
+        "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+        "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
+        "bullets": [
+          "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-25T00:02:53.000Z"
+      },
+      {
+        "id": "top-9ed2ec0d",
+        "title": "Spacewalk disrupted by 'finicky' connector on International Space Station",
+        "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+        "bullets": [
+          "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T20:54:43.000Z"
+      },
+      {
+        "id": "tech-9d6b59c4",
+        "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+        "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+        "bullets": [
+          "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs"
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T18:44:38.000Z"
+      },
+      {
+        "id": "tech-df783d48",
+        "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+        "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+        "bullets": [
+          "Watching Earth from spacecraft to understand what living planets look like."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T15:00:23.000Z"
+      },
+      {
+        "id": "tech-a50d24cf",
+        "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+        "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+        "bullets": [
+          "Cheap hardware, custom firmware, and the enduring joy of doing it yourself."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T13:00:41.000Z"
+      },
+      {
+        "id": "tech-f47cbe58",
+        "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+        "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+        "bullets": [
+          "We're still waiting on 14 of the 20 things we thought might happen in 2026."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T12:00:10.000Z"
+      },
+      {
+        "id": "tech-2d99b84b",
+        "title": "In Memoriam: Our top 12 Clint Eastwood films",
+        "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+        "bullets": [
+          "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-23T23:10:59.000Z"
+      },
+      {
+        "id": "ai-0d675fa3",
+        "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+        "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+        "bullets": [
+          "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T22:32:42.000Z"
+      },
+      {
+        "id": "ai-c7f5bc5c",
+        "title": "Why tech made us feel insane this year",
+        "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+        "bullets": [
+          "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T16:01:28.000Z"
+      },
+      {
+        "id": "ai-b84e3860",
+        "title": "Popular to-do app Things now works with ChatGPT and Claude",
+        "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+        "bullets": [
+          "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T15:00:00.000Z"
+      },
+      {
+        "id": "ai-c2242e82",
+        "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+        "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+        "bullets": [
+          "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-23T22:19:38.000Z"
+      },
+      {
+        "id": "ai-600b48e7",
+        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+        "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+        "bullets": [
+          "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-23T18:51:10.000Z"
+      },
+      {
+        "id": "world-0827e6ec",
+        "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+        "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+        "bullets": [
+          "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant..."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T17:14:35.000Z"
+      },
+      {
+        "id": "world-3486cb14",
+        "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+        "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+        "bullets": [
+          "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T20:56:02.000Z"
+      },
+      {
+        "id": "world-87d7c0b4",
+        "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+        "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+        "bullets": [
+          "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-25T01:21:15.000Z"
+      },
+      {
+        "id": "world-45552253",
+        "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+        "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+        "bullets": [
+          "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T15:31:12.000Z"
+      },
+      {
+        "id": "world-ef9ecff1",
+        "title": "Demand for cash jumps in Canada after cyber-attack warning",
+        "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+        "bullets": [
+          "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage..."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T19:16:27.000Z"
       }
     ]
   }
