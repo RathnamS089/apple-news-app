@@ -1,274 +1,5 @@
 [
   {
-    "date": "2026-11-26",
-    "generatedAt": "2026-11-26T16:58:34.533Z",
-    "articles": [
-      {
-        "id": "top-ab5162d1",
-        "title": "How the train attack unfolded - carriage by carriage",
-        "summary": "In five terrifying minutes, Anthony Williams stabbed passengers on a train between Peterborough and London. This is how it happened.",
-        "bullets": [
-          "In five terrifying minutes, Anthony Williams stabbed passengers on a train between Peterborough and London.",
-          "This is how it happened."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck987119nl10o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-26T15:25:57.000Z"
-      },
-      {
-        "id": "top-0b7618de",
-        "title": "Could the Huntingdon attack have been prevented?",
-        "summary": "The Huntingdon train attacker has been found guilty of all 14 counts of attempted murder.",
-        "bullets": [
-          "The Huntingdon train attacker has been found guilty of all 14 counts of attempted murder."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cmdx10e25r2qo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-26T15:47:04.000Z"
-      },
-      {
-        "id": "top-be542ce5",
-        "title": "UK net migration at lowest level since 1997 as asylum claims also fall",
-        "summary": "Net migration figures of 77,000 in the year to the end of June mark the lowest this century outside of the Covid pandemic.",
-        "bullets": [
-          "Net migration figures of 77,000 in the year to the end of June mark the lowest this century outside of the Covid pandemic."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq36gj12n0l3o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-26T14:55:16.000Z"
-      },
-      {
-        "id": "top-fe08c172",
-        "title": "Mandelson kept shares as ambassador despite conflict of interest fears, documents show",
-        "summary": "The peer was sacked as ambassador last year over his relationship with the convicted sex offender Jeffrey Epstein.",
-        "bullets": [
-          "The peer was sacked as ambassador last year over his relationship with the convicted sex offender Jeffrey Epstein."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6808dv4e817o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-26T16:46:51.000Z"
-      },
-      {
-        "id": "top-7b17ae1a",
-        "title": "Nearly 100 Labour MPs including ministerial aides oppose Rosebank oil field",
-        "summary": "Energy Secretary Miatta Fahnbulleh is due to make a decision on whether to give the go-ahead for drilling in the oil field off the north-west coast of Shetland within weeks.",
-        "bullets": [
-          "Energy Secretary Miatta Fahnbulleh is due to make a decision on whether to give the go-ahead for drilling in the oil field off the north-west coast..."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw24ez32d1n4o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-26T16:29:54.000Z"
-      },
-      {
-        "id": "tech-8ebc4e31",
-        "title": "Draining peatlands is responsible for a few percent of our global warming",
-        "summary": "Detailed estimate going back to 1800 shows how much carbon is being liberated.",
-        "bullets": [
-          "Detailed estimate going back to 1800 shows how much carbon is being liberated."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/science/2026/11/draining-peatlands-is-responsible-for-a-few-percent-of-our-global-warming/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-26T12:15:42.000Z"
-      },
-      {
-        "id": "tech-369e0e38",
-        "title": "From minimalist to maximalist: Ars staffers show off their home offices",
-        "summary": "Our home offices range from tasteful to \"please explain yourself.\"",
-        "bullets": [
-          "Our home offices range from tasteful to \"please explain yourself.\""
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/features/2026/11/from-minimalist-to-maximalist-ars-staffers-show-off-their-home-offices/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-26T12:00:14.000Z"
-      },
-      {
-        "id": "tech-2da6d080",
-        "title": "European spacecraft finds chaotic scene after asteroid deflection experiment",
-        "summary": "\"DART made a really, really large mess. However, we didn’t really know what kind of mess.\"",
-        "bullets": [
-          "\"DART made a really, really large mess.",
-          "However, we didn’t really know what kind of mess.\""
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T22:36:45.000Z"
-      },
-      {
-        "id": "tech-1e5bbaa3",
-        "title": "Google search alternative Kagi launches Gmail rival",
-        "summary": "The pitch is an unusual combination of privacy promises and AI features.",
-        "bullets": [
-          "The pitch is an unusual combination of privacy promises and AI features."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T20:57:09.000Z"
-      },
-      {
-        "id": "tech-999ced6e",
-        "title": "Backblaze explains why it's sharing customer information with advertisers",
-        "summary": "Backblaze tells Ars it won't share users' backup, storage files with advertisers.",
-        "bullets": [
-          "Backblaze tells Ars it won't share users' backup, storage files with advertisers."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T18:38:29.000Z"
-      },
-      {
-        "id": "ai-0eda73e3",
-        "title": "As Anthropic IPOs, Grand Theft Auto VI proves why efficiency isn’t a virtue",
-        "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-        "bullets": [
-          "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-26T16:00:00.000Z"
-      },
-      {
-        "id": "ai-43f8383f",
-        "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-        "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-        "bullets": [
-          "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T22:44:32.000Z"
-      },
-      {
-        "id": "ai-8b455206",
-        "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-        "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-        "bullets": [
-          "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T20:03:27.000Z"
-      },
-      {
-        "id": "ai-e445eb1b",
-        "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-        "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-        "bullets": [
-          "Most codes of conduct serve as a reflection of corporate culture.",
-          "In Nvidia's case, that could have consequences."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T19:54:57.000Z"
-      },
-      {
-        "id": "ai-fb371b6b",
-        "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-        "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
-        "bullets": [
-          "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T19:44:24.000Z"
-      },
-      {
-        "id": "world-dd14c6f2",
-        "title": "German boat dealer suspected of supplying Channel smuggling gangs, BBC finds",
-        "summary": "Nearly a third of crossings in early 2026 allegedly involved boats or engines from the German man's firm.",
-        "bullets": [
-          "Nearly a third of crossings in early 2026 allegedly involved boats or engines from the German man's firm."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlymky8kpzjo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-26T05:00:24.000Z"
-      },
-      {
-        "id": "world-5356f5ca",
-        "title": "Watch: BBC confronts German man suspected of supplying migrant gangs with small boats",
-        "summary": "Marvin Reuter is contesting extradition to France, where he could face smuggling, criminal conspiracy and involuntary manslaughter charges.",
-        "bullets": [
-          "Marvin Reuter is contesting extradition to France, where he could face smuggling, criminal conspiracy and involuntary manslaughter charges."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cvglrz5yr79go?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-26T05:00:27.000Z"
-      },
-      {
-        "id": "world-a9561fdb",
-        "title": "Diesel tanker carrying up to 7,000 tonnes capsizes near Ibiza, killing one",
-        "summary": "The possible environmental damage is still being assessed by Spain's sea rescue service.",
-        "bullets": [
-          "The possible environmental damage is still being assessed by Spain's sea rescue service."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9gklryvj24do?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-26T15:17:18.000Z"
-      },
-      {
-        "id": "world-0097a35b",
-        "title": "Gérard Depardieu to stand trial for alleged rape of actress in 2018, court rules",
-        "summary": "A Paris appeals court rules Depardieu will go on trial for the alleged rape of Charlotte Arnould.",
-        "bullets": [
-          "A Paris appeals court rules Depardieu will go on trial for the alleged rape of Charlotte Arnould."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmlyd76kyx44o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-26T14:44:26.000Z"
-      },
-      {
-        "id": "world-acb7f47e",
-        "title": "Hundreds of flights cancelled as severe weather disrupts Thanksgiving travel in US",
-        "summary": "More than 80 million Americans are expected to be traveling as massive storms are forecast on the western and eastern coasts of the US.",
-        "bullets": [
-          "More than 80 million Americans are expected to be traveling as massive storms are forecast on the western and eastern coasts of the US."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckm2mz3prq77o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-26T15:57:26.000Z"
-      }
-    ]
-  },
-  {
     "date": "2026-11-27",
     "generatedAt": "2026-11-27T23:29:30.790Z",
     "articles": [
@@ -8001,6 +7732,272 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-25T16:09:00.000Z"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "generatedAt": "2026-12-26T01:15:07.437Z",
+    "articles": [
+      {
+        "id": "top-5a52be9f",
+        "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+        "summary": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
+        "bullets": [
+          "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-25T15:33:54.000Z"
+      },
+      {
+        "id": "top-c2cbe8de",
+        "title": "Watch: The King's Christmas message in full",
+        "summary": "King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.",
+        "bullets": [
+          "King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-25T15:10:04.000Z"
+      },
+      {
+        "id": "top-77fd7682",
+        "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+        "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+        "bullets": [
+          "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-25T23:21:36.000Z"
+      },
+      {
+        "id": "top-7d09ce8e",
+        "title": "Strictly Come Dancing crowns its Christmas champions",
+        "summary": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
+        "bullets": [
+          "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-25T18:38:38.000Z"
+      },
+      {
+        "id": "top-b71e0ae1",
+        "title": "Harry Potter fans and critics give their verdicts on new TV show",
+        "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+        "bullets": [
+          "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-25T17:42:42.000Z"
+      },
+      {
+        "id": "tech-a62a0ea7",
+        "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+        "summary": "This holiday season, give the gift of repairability.",
+        "bullets": [
+          "This holiday season, give the gift of repairability."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-25T11:00:28.000Z"
+      },
+      {
+        "id": "tech-9d6b59c4",
+        "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+        "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+        "bullets": [
+          "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs"
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T18:44:38.000Z"
+      },
+      {
+        "id": "tech-df783d48",
+        "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+        "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+        "bullets": [
+          "Watching Earth from spacecraft to understand what living planets look like."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T15:00:23.000Z"
+      },
+      {
+        "id": "tech-a50d24cf",
+        "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+        "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+        "bullets": [
+          "Cheap hardware, custom firmware, and the enduring joy of doing it yourself."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T13:00:41.000Z"
+      },
+      {
+        "id": "tech-f47cbe58",
+        "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+        "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+        "bullets": [
+          "We're still waiting on 14 of the 20 things we thought might happen in 2026."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T12:00:10.000Z"
+      },
+      {
+        "id": "ai-c10312c1",
+        "title": "2026 was the year AI pace-quitting became a thing",
+        "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+        "bullets": [
+          "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-25T23:25:29.000Z"
+      },
+      {
+        "id": "ai-0d675fa3",
+        "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+        "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+        "bullets": [
+          "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T22:32:42.000Z"
+      },
+      {
+        "id": "ai-c7f5bc5c",
+        "title": "Why tech made us feel insane this year",
+        "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+        "bullets": [
+          "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T16:01:28.000Z"
+      },
+      {
+        "id": "ai-b84e3860",
+        "title": "Popular to-do app Things now works with ChatGPT and Claude",
+        "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+        "bullets": [
+          "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T15:00:00.000Z"
+      },
+      {
+        "id": "ai-c2242e82",
+        "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+        "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+        "bullets": [
+          "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-23T22:19:38.000Z"
+      },
+      {
+        "id": "world-77fd7682",
+        "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+        "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+        "bullets": [
+          "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-25T23:21:36.000Z"
+      },
+      {
+        "id": "world-8ba8f956",
+        "title": "China warns of global economic chaos over US chip law",
+        "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+        "bullets": [
+          "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-25T14:01:20.000Z"
+      },
+      {
+        "id": "world-6eca01db",
+        "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+        "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+        "bullets": [
+          "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-25T21:15:05.000Z"
+      },
+      {
+        "id": "world-ad8ab6d8",
+        "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+        "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+        "bullets": [
+          "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-25T16:09:00.000Z"
+      },
+      {
+        "id": "world-8f358d47",
+        "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+        "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+        "bullets": [
+          "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-25T19:26:38.000Z"
       }
     ]
   }
