@@ -1,273 +1,5 @@
 [
   {
-    "date": "2026-11-27",
-    "generatedAt": "2026-11-27T23:29:30.790Z",
-    "articles": [
-      {
-        "id": "top-eef39d6b",
-        "title": "Millions lose access to benefits and pensions services after 'cyber incident'",
-        "summary": "The Department for Work and Pensions says some of its services were taken offline as a precaution.",
-        "bullets": [
-          "The Department for Work and Pensions says some of its services were taken offline as a precaution."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c8wy5p6pv2e2o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-27T20:42:44.000Z"
-      },
-      {
-        "id": "top-66540046",
-        "title": "Watch: What has happened to DWP online services?",
-        "summary": "The work and pensions secretary has said an investigation is looking into a \"serious cyber incident\" affecting his government department.",
-        "bullets": [
-          "The work and pensions secretary has said an investigation is looking into a \"serious cyber incident\" affecting his government department."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cqm251rv0vyyo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-27T17:17:11.000Z"
-      },
-      {
-        "id": "top-efbf83b3",
-        "title": "Catherine's emotional cancer documentary strips away the stiff upper lip",
-        "summary": "The Princess of Wales has made a documentary, Heal, describing her cancer experience in her own words.",
-        "bullets": [
-          "The Princess of Wales has made a documentary, Heal, describing her cancer experience in her own words."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6zxvy9j0wpjo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-27T22:03:22.000Z"
-      },
-      {
-        "id": "top-76c1bc99",
-        "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-        "summary": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
-        "bullets": [
-          "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\"."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-27T21:55:53.000Z"
-      },
-      {
-        "id": "top-da893767",
-        "title": "'Calculating predator' who blackmailed girls into self-harm jailed for 14 and a half years",
-        "summary": "Beau-Jack Mensforth is jailed for preying on nine girls, the youngest aged 12, across the world.",
-        "bullets": [
-          "Beau-Jack Mensforth is jailed for preying on nine girls, the youngest aged 12, across the world."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c3pw4ypkldpzo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-27T17:47:14.000Z"
-      },
-      {
-        "id": "tech-8af8d055",
-        "title": "The best Black Friday deals Ars could find",
-        "summary": "Perhaps some commerce, to help all the Turkey Day leftovers go down easier?",
-        "bullets": [
-          "Perhaps some commerce, to help all the Turkey Day leftovers go down easier?"
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-27T17:05:37.000Z"
-      },
-      {
-        "id": "tech-d5209234",
-        "title": "Intel faced a choice: Give Trump 10% or face the consequences",
-        "summary": "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants.",
-        "bullets": [
-          "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-27T12:05:01.000Z"
-      },
-      {
-        "id": "tech-57086c32",
-        "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
-        "summary": "We polled the Ars staff about their favorite pickups this year; here's the list.",
-        "bullets": [
-          "We polled the Ars staff about their favorite pickups this year; here's the list."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-27T11:30:04.000Z"
-      },
-      {
-        "id": "tech-586d2747",
-        "title": "Volvo's big batteries: We drive its updated 2028 plug-in hybrids",
-        "summary": "There’s just one thing we still don’t know: How much will they cost?",
-        "bullets": [
-          "There’s just one thing we still don’t know: How much will they cost?"
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-27T08:00:53.000Z"
-      },
-      {
-        "id": "tech-03df6544",
-        "title": "Ford unveils the GT41 as it hopes to win Le Mans again",
-        "summary": "Ford enters the World Endurance Championship in 2027 with the new prototype.",
-        "bullets": [
-          "Ford enters the World Endurance Championship in 2027 with the new prototype."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-26T18:00:29.000Z"
-      },
-      {
-        "id": "ai-5e7b1c60",
-        "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-        "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-        "bullets": [
-          "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S.",
-          "tightens its push to keep AI chips out of China."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-26T20:03:54.000Z"
-      },
-      {
-        "id": "ai-f2572ce6",
-        "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-        "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-        "bullets": [
-          "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-26T16:00:00.000Z"
-      },
-      {
-        "id": "ai-43f8383f",
-        "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-        "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-        "bullets": [
-          "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T22:44:32.000Z"
-      },
-      {
-        "id": "ai-8b455206",
-        "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-        "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-        "bullets": [
-          "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T20:03:27.000Z"
-      },
-      {
-        "id": "ai-e445eb1b",
-        "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-        "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-        "bullets": [
-          "Most codes of conduct serve as a reflection of corporate culture.",
-          "In Nvidia's case, that could have consequences."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-25T19:54:57.000Z"
-      },
-      {
-        "id": "world-76c1bc99",
-        "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-        "summary": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
-        "bullets": [
-          "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\"."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-27T21:55:53.000Z"
-      },
-      {
-        "id": "world-df354670",
-        "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-        "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-        "bullets": [
-          "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-27T18:00:40.000Z"
-      },
-      {
-        "id": "world-c52d528c",
-        "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-        "summary": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?",
-        "bullets": [
-          "Ukraine settles in for another devastating winter as the questions persists: how will it all end?"
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-27T18:42:50.000Z"
-      },
-      {
-        "id": "world-10c569f1",
-        "title": "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged",
-        "summary": "Stormy weather in New York City prompted organisers to push back the Macy's parade by two days - leaving some musicians stuck.",
-        "bullets": [
-          "Stormy weather in New York City prompted organisers to push back the Macy's parade by two days - leaving some musicians stuck."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-27T20:06:31.000Z"
-      },
-      {
-        "id": "world-03a81152",
-        "title": "Brazil pushes back on Macron calling its meat 'doped'",
-        "summary": "France's president made the comment while speaking to French farming representatives, months after the EU banned Brazil beef and poultry products.",
-        "bullets": [
-          "France's president made the comment while speaking to French farming representatives, months after the EU banned Brazil beef and poultry products."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6rrg28npvzeo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-27T15:54:15.000Z"
-      }
-    ]
-  },
-  {
     "date": "2026-11-28",
     "generatedAt": "2026-11-28T23:43:21.116Z",
     "articles": [
@@ -7998,6 +7730,272 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-26T18:27:47.000Z"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "generatedAt": "2026-12-27T05:52:28.172Z",
+    "articles": [
+      {
+        "id": "top-ee6396f6",
+        "title": "England faces more water restrictions this summer unless heavy rain falls",
+        "summary": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
+        "bullets": [
+          "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-27T05:08:33.000Z"
+      },
+      {
+        "id": "top-af79f3d6",
+        "title": "Hezbollah's top military commander killed in Israeli air strike",
+        "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+        "bullets": [
+          "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-27T05:17:18.000Z"
+      },
+      {
+        "id": "top-95cf294b",
+        "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+        "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+        "bullets": [
+          "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-27T00:40:13.000Z"
+      },
+      {
+        "id": "top-8ba0fd96",
+        "title": "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels",
+        "summary": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
+        "bullets": [
+          "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-26T16:34:51.000Z"
+      },
+      {
+        "id": "top-95c51105",
+        "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
+        "summary": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.",
+        "bullets": [
+          "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-26T13:35:20.000Z"
+      },
+      {
+        "id": "tech-a62a0ea7",
+        "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+        "summary": "This holiday season, give the gift of repairability.",
+        "bullets": [
+          "This holiday season, give the gift of repairability."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-25T11:00:28.000Z"
+      },
+      {
+        "id": "tech-9d6b59c4",
+        "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+        "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+        "bullets": [
+          "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs"
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T18:44:38.000Z"
+      },
+      {
+        "id": "tech-df783d48",
+        "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+        "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+        "bullets": [
+          "Watching Earth from spacecraft to understand what living planets look like."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T15:00:23.000Z"
+      },
+      {
+        "id": "tech-a50d24cf",
+        "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+        "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+        "bullets": [
+          "Cheap hardware, custom firmware, and the enduring joy of doing it yourself."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T13:00:41.000Z"
+      },
+      {
+        "id": "tech-f47cbe58",
+        "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+        "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+        "bullets": [
+          "We're still waiting on 14 of the 20 things we thought might happen in 2026."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T12:00:10.000Z"
+      },
+      {
+        "id": "ai-ff33c426",
+        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+        "bullets": [
+          "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-26T21:30:32.000Z"
+      },
+      {
+        "id": "ai-7cb9e258",
+        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+        "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+        "bullets": [
+          "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-26T18:25:12.000Z"
+      },
+      {
+        "id": "ai-c10312c1",
+        "title": "2026 was the year AI pace-quitting became a thing",
+        "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+        "bullets": [
+          "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-25T23:25:29.000Z"
+      },
+      {
+        "id": "ai-0d675fa3",
+        "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+        "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+        "bullets": [
+          "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T22:32:42.000Z"
+      },
+      {
+        "id": "ai-c7f5bc5c",
+        "title": "Why tech made us feel insane this year",
+        "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+        "bullets": [
+          "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T16:01:28.000Z"
+      },
+      {
+        "id": "world-af79f3d6",
+        "title": "Hezbollah's top military commander killed in Israeli air strike",
+        "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+        "bullets": [
+          "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-27T05:17:18.000Z"
+      },
+      {
+        "id": "world-95cf294b",
+        "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+        "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+        "bullets": [
+          "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-27T00:40:13.000Z"
+      },
+      {
+        "id": "world-aee90bb5",
+        "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+        "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+        "bullets": [
+          "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-26T13:05:14.000Z"
+      },
+      {
+        "id": "world-dad8ed3b",
+        "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+        "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+        "bullets": [
+          "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-26T16:48:08.000Z"
+      },
+      {
+        "id": "world-4f5c51f4",
+        "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+        "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+        "bullets": [
+          "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-26T19:03:59.000Z"
       }
     ]
   }
