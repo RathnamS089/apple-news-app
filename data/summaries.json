@@ -7735,24 +7735,11 @@
   },
   {
     "date": "2026-12-27",
-    "generatedAt": "2026-12-27T13:26:31.412Z",
+    "generatedAt": "2026-12-27T19:50:46.980Z",
     "articles": [
       {
-        "id": "top-ee6396f6",
-        "title": "England faces more water restrictions this summer unless heavy rain falls",
-        "summary": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
-        "bullets": [
-          "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-27T05:08:33.000Z"
-      },
-      {
-        "id": "top-28c80354",
-        "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+        "id": "top-0c54c591",
+        "title": "Funeral held for Hezbollah commander killed in Israeli strike",
         "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
         "bullets": [
           "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
@@ -7761,46 +7748,59 @@
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-27T12:53:59.000Z"
+        "publishedAt": "2026-12-27T17:51:10.000Z"
       },
       {
-        "id": "top-4aa93d87",
-        "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-        "summary": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
+        "id": "top-859e6369",
+        "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+        "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
         "bullets": [
-          "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-27T07:58:57.000Z"
-      },
-      {
-        "id": "top-4140ee70",
-        "title": "Rail passengers urged not to travel as 'extremely busy' services expected",
-        "summary": "Services are expected to be \"exceptionally busy\", rail authorities have said.",
-        "bullets": [
-          "Services are expected to be \"exceptionally busy\", rail authorities have said."
+          "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland."
         ],
         "source": "BBC News",
         "sourceUrl": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-27T11:17:00.000Z"
+        "publishedAt": "2026-12-27T19:16:26.000Z"
       },
       {
-        "id": "top-f429eb33",
-        "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-        "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+        "id": "top-99c01909",
+        "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+        "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
         "bullets": [
-          "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October."
+          "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-27T12:01:12.000Z"
+        "publishedAt": "2026-12-27T19:07:14.000Z"
+      },
+      {
+        "id": "top-e9f6cad1",
+        "title": "Two police motorcyclists seriously injured in M40 crash",
+        "summary": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
+        "bullets": [
+          "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-27T19:30:25.000Z"
+      },
+      {
+        "id": "top-ea094722",
+        "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+        "summary": "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
+        "bullets": [
+          "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-27T19:30:03.000Z"
       },
       {
         "id": "tech-a62a0ea7",
@@ -7868,6 +7868,32 @@
         "publishedAt": "2026-12-24T12:00:10.000Z"
       },
       {
+        "id": "ai-21809cd8",
+        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+        "bullets": [
+          "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-27T19:32:22.000Z"
+      },
+      {
+        "id": "ai-225da886",
+        "title": "Asia-Pacific ends 2026 on high cyber alert",
+        "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+        "bullets": [
+          "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-27T17:00:00.000Z"
+      },
+      {
         "id": "ai-ff33c426",
         "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
         "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
@@ -7907,34 +7933,8 @@
         "publishedAt": "2026-12-25T23:25:29.000Z"
       },
       {
-        "id": "ai-0d675fa3",
-        "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-        "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-        "bullets": [
-          "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-12-24T22:32:42.000Z"
-      },
-      {
-        "id": "ai-c7f5bc5c",
-        "title": "Why tech made us feel insane this year",
-        "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-        "bullets": [
-          "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-12-24T16:01:28.000Z"
-      },
-      {
-        "id": "world-28c80354",
-        "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+        "id": "world-0c54c591",
+        "title": "Funeral held for Hezbollah commander killed in Israeli strike",
         "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
         "bullets": [
           "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
@@ -7943,20 +7943,7 @@
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-27T12:53:59.000Z"
-      },
-      {
-        "id": "world-4aa93d87",
-        "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-        "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-        "bullets": [
-          "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-27T09:13:58.000Z"
+        "publishedAt": "2026-12-27T17:51:10.000Z"
       },
       {
         "id": "world-9e9b9f80",
@@ -7972,30 +7959,43 @@
         "publishedAt": "2026-12-27T08:33:11.000Z"
       },
       {
-        "id": "world-f429eb33",
-        "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-        "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+        "id": "world-16ee6b17",
+        "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+        "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
         "bullets": [
-          "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October."
+          "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-27T12:01:12.000Z"
+        "publishedAt": "2026-12-27T13:34:38.000Z"
       },
       {
-        "id": "world-dad8ed3b",
-        "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-        "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+        "id": "world-5211b59d",
+        "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+        "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
         "bullets": [
-          "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
+          "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-26T16:48:08.000Z"
+        "publishedAt": "2026-12-27T18:18:37.000Z"
+      },
+      {
+        "id": "world-a2ff868e",
+        "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+        "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+        "bullets": [
+          "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-27T15:37:15.000Z"
       }
     ]
   }
