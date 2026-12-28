@@ -1,272 +1,5 @@
 [
   {
-    "date": "2026-11-28",
-    "generatedAt": "2026-11-28T23:43:21.116Z",
-    "articles": [
-      {
-        "id": "top-e09b7cc9",
-        "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
-        "summary": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.",
-        "bullets": [
-          "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-28T21:22:56.000Z"
-      },
-      {
-        "id": "top-5729fa51",
-        "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
-        "summary": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
-        "bullets": [
-          "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-28T21:06:28.000Z"
-      },
-      {
-        "id": "top-36d9fd9e",
-        "title": "'No present quite like a book,' says Queen Camilla in open letter to nation",
-        "summary": "The Queen shares an open letter warning that children are \"missing out on the joy and magic\" of reading.",
-        "bullets": [
-          "The Queen shares an open letter warning that children are \"missing out on the joy and magic\" of reading."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-28T22:03:14.000Z"
-      },
-      {
-        "id": "top-be765304",
-        "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
-        "summary": "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?",
-        "bullets": [
-          "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?"
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-28T16:18:15.000Z"
-      },
-      {
-        "id": "top-6ab3b40e",
-        "title": "Argentina's bid to stop Falklands oil drilling rejected",
-        "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-        "bullets": [
-          "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to..."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-28T18:01:05.000Z"
-      },
-      {
-        "id": "tech-4b068698",
-        "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-        "summary": "Kindles are getting costlier faster than they're getting better.",
-        "bullets": [
-          "Kindles are getting costlier faster than they're getting better."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-28T12:00:20.000Z"
-      },
-      {
-        "id": "tech-8af8d055",
-        "title": "The best Black Friday deals Ars could find",
-        "summary": "Perhaps some commerce, to help all the Turkey Day leftovers go down easier?",
-        "bullets": [
-          "Perhaps some commerce, to help all the Turkey Day leftovers go down easier?"
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-27T17:05:37.000Z"
-      },
-      {
-        "id": "tech-d5209234",
-        "title": "Intel faced a choice: Give Trump 10% or face the consequences",
-        "summary": "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants.",
-        "bullets": [
-          "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-27T12:05:01.000Z"
-      },
-      {
-        "id": "tech-57086c32",
-        "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
-        "summary": "We polled the Ars staff about their favorite pickups this year; here's the list.",
-        "bullets": [
-          "We polled the Ars staff about their favorite pickups this year; here's the list."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-27T11:30:04.000Z"
-      },
-      {
-        "id": "tech-586d2747",
-        "title": "Volvo's big batteries: We drive its updated 2028 plug-in hybrids",
-        "summary": "There’s just one thing we still don’t know: How much will they cost?",
-        "bullets": [
-          "There’s just one thing we still don’t know: How much will they cost?"
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-27T08:00:53.000Z"
-      },
-      {
-        "id": "ai-84da8c26",
-        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-        "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-        "bullets": [
-          "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-28T20:45:00.000Z"
-      },
-      {
-        "id": "ai-80b80483",
-        "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-        "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-        "bullets": [
-          "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-28T17:46:47.000Z"
-      },
-      {
-        "id": "ai-5a75b579",
-        "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-        "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-        "bullets": [
-          "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-28T14:00:00.000Z"
-      },
-      {
-        "id": "ai-5e7b1c60",
-        "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-        "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-        "bullets": [
-          "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S.",
-          "tightens its push to keep AI chips out of China."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-26T20:03:54.000Z"
-      },
-      {
-        "id": "ai-f2572ce6",
-        "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-        "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-        "bullets": [
-          "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-26T16:00:00.000Z"
-      },
-      {
-        "id": "world-6ab3b40e",
-        "title": "Argentina's bid to stop Falklands oil drilling rejected",
-        "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-        "bullets": [
-          "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to..."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-28T18:01:05.000Z"
-      },
-      {
-        "id": "world-e0919431",
-        "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-        "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-        "bullets": [
-          "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-28T16:53:20.000Z"
-      },
-      {
-        "id": "world-bd21b1a0",
-        "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-        "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-        "bullets": [
-          "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-28T10:34:58.000Z"
-      },
-      {
-        "id": "world-f8778631",
-        "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-        "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-        "bullets": [
-          "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-28T11:35:34.000Z"
-      },
-      {
-        "id": "world-186ce023",
-        "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-        "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-        "bullets": [
-          "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-28T14:10:01.000Z"
-      }
-    ]
-  },
-  {
     "date": "2026-11-29",
     "generatedAt": "2026-11-29T17:55:40.538Z",
     "articles": [
@@ -7996,6 +7729,272 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-27T15:37:15.000Z"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "generatedAt": "2026-12-28T01:14:14.604Z",
+    "articles": [
+      {
+        "id": "top-0c54c591",
+        "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+        "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+        "bullets": [
+          "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-27T17:51:10.000Z"
+      },
+      {
+        "id": "top-1c3642b4",
+        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+        "bullets": [
+          "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-27T22:57:46.000Z"
+      },
+      {
+        "id": "top-102bf5fa",
+        "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+        "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+        "bullets": [
+          "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-27T23:05:52.000Z"
+      },
+      {
+        "id": "top-52f4f673",
+        "title": "Beau Greaves makes history as first woman to reach last 16 of World Darts Championship",
+        "summary": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
+        "bullets": [
+          "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-27T23:45:03.000Z"
+      },
+      {
+        "id": "top-859e6369",
+        "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+        "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+        "bullets": [
+          "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-27T19:16:26.000Z"
+      },
+      {
+        "id": "tech-a62a0ea7",
+        "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+        "summary": "This holiday season, give the gift of repairability.",
+        "bullets": [
+          "This holiday season, give the gift of repairability."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-25T11:00:28.000Z"
+      },
+      {
+        "id": "tech-9d6b59c4",
+        "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+        "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+        "bullets": [
+          "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs"
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T18:44:38.000Z"
+      },
+      {
+        "id": "tech-df783d48",
+        "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+        "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+        "bullets": [
+          "Watching Earth from spacecraft to understand what living planets look like."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T15:00:23.000Z"
+      },
+      {
+        "id": "tech-a50d24cf",
+        "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+        "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+        "bullets": [
+          "Cheap hardware, custom firmware, and the enduring joy of doing it yourself."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T13:00:41.000Z"
+      },
+      {
+        "id": "tech-f47cbe58",
+        "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+        "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+        "bullets": [
+          "We're still waiting on 14 of the 20 things we thought might happen in 2026."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-24T12:00:10.000Z"
+      },
+      {
+        "id": "ai-1e5bbc73",
+        "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+        "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+        "bullets": [
+          "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up,..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-27T22:15:00.000Z"
+      },
+      {
+        "id": "ai-21809cd8",
+        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+        "bullets": [
+          "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-27T19:32:22.000Z"
+      },
+      {
+        "id": "ai-225da886",
+        "title": "Asia-Pacific ends 2026 on high cyber alert",
+        "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+        "bullets": [
+          "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-27T17:00:00.000Z"
+      },
+      {
+        "id": "ai-ff33c426",
+        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+        "bullets": [
+          "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-26T21:30:32.000Z"
+      },
+      {
+        "id": "ai-7cb9e258",
+        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+        "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+        "bullets": [
+          "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-26T18:25:12.000Z"
+      },
+      {
+        "id": "world-0c54c591",
+        "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+        "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+        "bullets": [
+          "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-27T17:51:10.000Z"
+      },
+      {
+        "id": "world-eed49889",
+        "title": "Serbia's student-led movement declares victory in presidential election",
+        "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+        "bullets": [
+          "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-27T21:08:48.000Z"
+      },
+      {
+        "id": "world-9e9b9f80",
+        "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+        "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+        "bullets": [
+          "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-27T08:33:11.000Z"
+      },
+      {
+        "id": "world-16ee6b17",
+        "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+        "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+        "bullets": [
+          "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-27T13:34:38.000Z"
+      },
+      {
+        "id": "world-5211b59d",
+        "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+        "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+        "bullets": [
+          "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-27T22:37:54.000Z"
       }
     ]
   }
