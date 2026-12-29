@@ -7733,8 +7733,21 @@
   },
   {
     "date": "2026-12-29",
-    "generatedAt": "2026-12-29T17:19:25.253Z",
+    "generatedAt": "2026-12-29T23:43:51.284Z",
     "articles": [
+      {
+        "id": "top-1b4265a7",
+        "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+        "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+        "bullets": [
+          "UN Secretary General António Guterres accused the US of breaching international law with the strike."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-29T20:40:58.000Z"
+      },
       {
         "id": "top-7e74acb2",
         "title": "UK 'can't support' US strikes on Cuba, says Burnham",
@@ -7775,30 +7788,43 @@
         "publishedAt": "2026-12-29T16:44:33.000Z"
       },
       {
-        "id": "top-6beda493",
-        "title": "Discount retailer Poundstretcher on brink of administration",
-        "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+        "id": "top-5d4cfc46",
+        "title": "Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion",
+        "summary": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Michael van Gerwen suffers a shock early exit.",
         "bullets": [
-          "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner."
+          "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Michael van Gerwen suffers a shock early exit."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-29T16:18:28.000Z"
+        "publishedAt": "2026-12-29T22:29:51.000Z"
       },
       {
-        "id": "top-1ef84959",
-        "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
-        "summary": "The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to \"smash the gangs\".",
+        "id": "tech-7cbbb01f",
+        "title": "Politics overrules personal experience: partisanship and antidepressants",
+        "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
         "bullets": [
-          "The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to \"smash the gangs\"."
+          "Reading people info on RFK Jr.'s statements makes an existing polarization worse."
         ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+        "category": "tech",
         "imageUrl": null,
-        "publishedAt": "2026-12-29T05:48:49.000Z"
+        "publishedAt": "2026-12-29T20:41:40.000Z"
+      },
+      {
+        "id": "tech-b35ce73d",
+        "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+        "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+        "bullets": [
+          "Five out of six times, the egg (including the yolk) was still intact after impact."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-29T18:10:01.000Z"
       },
       {
         "id": "tech-a4904d47",
@@ -7841,30 +7867,30 @@
         "publishedAt": "2026-12-28T21:06:04.000Z"
       },
       {
-        "id": "tech-a5859fe7",
-        "title": "Scientists turned fish cells into lasers",
-        "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
+        "id": "ai-be9b665e",
+        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+        "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
         "bullets": [
-          "No word on whether the fish were ill-tempered, before or after the lasers."
+          "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
         ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-        "category": "tech",
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+        "category": "ai",
         "imageUrl": null,
-        "publishedAt": "2026-12-28T19:35:02.000Z"
+        "publishedAt": "2026-12-29T23:23:56.000Z"
       },
       {
-        "id": "tech-7c99c8ad",
-        "title": "Why zombie-ant corpses linger longer",
-        "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+        "id": "ai-8b4e2bf1",
+        "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+        "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
         "bullets": [
-          "Infected ant cadavers lasted months longer than other infected arthropod remains."
+          "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its..."
         ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-        "category": "tech",
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+        "category": "ai",
         "imageUrl": null,
-        "publishedAt": "2026-12-28T17:05:07.000Z"
+        "publishedAt": "2026-12-29T20:15:00.000Z"
       },
       {
         "id": "ai-bc4ae01e",
@@ -7907,43 +7933,30 @@
         "publishedAt": "2026-12-28T22:30:28.000Z"
       },
       {
-        "id": "ai-11c9bc71",
-        "title": "Can a word-guessing game keep AI under control?",
-        "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+        "id": "world-1b4265a7",
+        "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+        "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
         "bullets": [
-          "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-12-28T21:27:00.000Z"
-      },
-      {
-        "id": "ai-19321250",
-        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-        "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-        "bullets": [
-          "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-12-28T20:33:01.000Z"
-      },
-      {
-        "id": "world-e9966050",
-        "title": "US strike on Havana in maps and images",
-        "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
-        "bullets": [
-          "Satellite images showed at least one building had been almost entirely destroyed."
+          "UN Secretary General António Guterres accused the US of breaching international law with the strike."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-29T13:34:52.000Z"
+        "publishedAt": "2026-12-29T20:40:58.000Z"
+      },
+      {
+        "id": "world-b1204401",
+        "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+        "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+        "bullets": [
+          "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-29T21:34:32.000Z"
       },
       {
         "id": "world-22f9b5f8",
@@ -7972,30 +7985,17 @@
         "publishedAt": "2026-12-29T14:27:41.000Z"
       },
       {
-        "id": "world-4c1c0d0e",
-        "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-        "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+        "id": "world-26495967",
+        "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+        "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
         "bullets": [
-          "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift."
+          "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-29T11:19:52.000Z"
-      },
-      {
-        "id": "world-451ef331",
-        "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-        "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-        "bullets": [
-          "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad..."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-29T17:09:57.000Z"
+        "publishedAt": "2026-12-29T17:54:00.000Z"
       }
     ]
   }
