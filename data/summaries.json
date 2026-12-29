@@ -7733,33 +7733,59 @@
   },
   {
     "date": "2026-12-29",
-    "generatedAt": "2026-12-29T07:15:38.879Z",
+    "generatedAt": "2026-12-29T17:19:25.253Z",
     "articles": [
       {
-        "id": "top-64fde76b",
-        "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-        "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+        "id": "top-7e74acb2",
+        "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+        "summary": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
         "bullets": [
-          "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland."
+          "The prime minister says the UK government has not seen evidence that would justify the US's military action."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-29T02:49:28.000Z"
+        "publishedAt": "2026-12-29T15:51:58.000Z"
       },
       {
-        "id": "top-cc87d909",
-        "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-        "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
+        "id": "top-88e5bd82",
+        "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
+        "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
         "bullets": [
-          "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning."
+          "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-29T01:01:47.000Z"
+        "publishedAt": "2026-12-29T16:09:29.000Z"
+      },
+      {
+        "id": "top-1ef0fb47",
+        "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+        "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+        "bullets": [
+          "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-29T16:44:33.000Z"
+      },
+      {
+        "id": "top-6beda493",
+        "title": "Discount retailer Poundstretcher on brink of administration",
+        "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+        "bullets": [
+          "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-29T16:18:28.000Z"
       },
       {
         "id": "top-1ef84959",
@@ -7775,30 +7801,31 @@
         "publishedAt": "2026-12-29T05:48:49.000Z"
       },
       {
-        "id": "top-5bfb178f",
-        "title": "Putin admits Russian cruise missile entered Finnish airspace",
-        "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+        "id": "tech-a4904d47",
+        "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+        "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
         "bullets": [
-          "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb."
+          "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda."
         ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-        "category": "top",
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+        "category": "tech",
         "imageUrl": null,
-        "publishedAt": "2026-12-28T20:03:17.000Z"
+        "publishedAt": "2026-12-29T13:00:18.000Z"
       },
       {
-        "id": "top-e518875c",
-        "title": "Special educational needs reform rollout 'patchy', minister says",
-        "summary": "Councils say a \"chronic short supply\" of speech and language therapists could undermine the plans.",
+        "id": "tech-340bbcc2",
+        "title": "Film Technica: Our top picks for the best films of 2026",
+        "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
         "bullets": [
-          "Councils say a \"chronic short supply\" of speech and language therapists could undermine the plans."
+          "Comedy, drama, romcom, biopic, documentary, sci-fi, horror...",
+          "2026 gave us a little bit of everything."
         ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+        "category": "tech",
         "imageUrl": null,
-        "publishedAt": "2026-12-29T03:11:34.000Z"
+        "publishedAt": "2026-12-29T12:00:15.000Z"
       },
       {
         "id": "tech-931f0c0a",
@@ -7840,30 +7867,31 @@
         "publishedAt": "2026-12-28T17:05:07.000Z"
       },
       {
-        "id": "tech-f6d28828",
-        "title": "Big scientific publisher down for five days due to cybersecurity incident",
-        "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+        "id": "ai-bc4ae01e",
+        "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+        "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
         "bullets": [
-          "So far, no details on what's gone wrong, or schedule for restoring access."
+          "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups.",
+          "Here are the semiconductor giant's largest investments."
         ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
-        "category": "tech",
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+        "category": "ai",
         "imageUrl": null,
-        "publishedAt": "2026-12-28T15:13:05.000Z"
+        "publishedAt": "2026-12-29T16:05:00.000Z"
       },
       {
-        "id": "tech-13b5b94d",
-        "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-        "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
+        "id": "ai-1aa63737",
+        "title": "AI will get cheaper to use, and pricier to build, in 2027",
+        "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
         "bullets": [
-          "Awareness of predators seems to spread like a contagion through gaze networks."
+          "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets."
         ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
-        "category": "tech",
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+        "category": "ai",
         "imageUrl": null,
-        "publishedAt": "2026-12-28T14:00:34.000Z"
+        "publishedAt": "2026-12-29T15:45:00.000Z"
       },
       {
         "id": "ai-abed2269",
@@ -7905,30 +7933,17 @@
         "publishedAt": "2026-12-28T20:33:01.000Z"
       },
       {
-        "id": "ai-1e5bbc73",
-        "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-        "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+        "id": "world-e9966050",
+        "title": "US strike on Havana in maps and images",
+        "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
         "bullets": [
-          "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up,..."
+          "Satellite images showed at least one building had been almost entirely destroyed."
         ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-        "category": "ai",
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-27T22:15:00.000Z"
-      },
-      {
-        "id": "ai-21809cd8",
-        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-        "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-        "bullets": [
-          "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-12-27T19:32:22.000Z"
+        "publishedAt": "2026-12-29T13:34:52.000Z"
       },
       {
         "id": "world-22f9b5f8",
@@ -7944,56 +7959,43 @@
         "publishedAt": "2026-12-29T01:41:10.000Z"
       },
       {
-        "id": "world-c16d968a",
-        "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-        "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+        "id": "world-86f62dec",
+        "title": "One dead and five injured after California Sikh temple shooting",
+        "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
         "bullets": [
-          "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka."
+          "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-29T00:02:30.000Z"
+        "publishedAt": "2026-12-29T14:27:41.000Z"
       },
       {
-        "id": "world-5bfb178f",
-        "title": "Putin admits Russian cruise missile entered Finnish airspace",
-        "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+        "id": "world-4c1c0d0e",
+        "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+        "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
         "bullets": [
-          "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb."
+          "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-28T20:03:17.000Z"
+        "publishedAt": "2026-12-29T11:19:52.000Z"
       },
       {
-        "id": "world-50cf5644",
-        "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-        "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+        "id": "world-451ef331",
+        "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+        "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
         "bullets": [
-          "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border."
+          "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad..."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-29T05:11:42.000Z"
-      },
-      {
-        "id": "world-d5a7f15d",
-        "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-        "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
-        "bullets": [
-          "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-28T19:00:14.000Z"
+        "publishedAt": "2026-12-29T17:09:57.000Z"
       }
     ]
   }
