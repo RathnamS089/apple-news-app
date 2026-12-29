@@ -1,272 +1,5 @@
 [
   {
-    "date": "2026-11-29",
-    "generatedAt": "2026-11-29T17:55:40.538Z",
-    "articles": [
-      {
-        "id": "top-ae9fab30",
-        "title": "Man charged with 16-year-old girl's murder",
-        "summary": "Milon Matubber is due before magistrates over the death of the teenager at a house in east London.",
-        "bullets": [
-          "Milon Matubber is due before magistrates over the death of the teenager at a house in east London."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-29T16:20:02.000Z"
-      },
-      {
-        "id": "top-be6099ed",
-        "title": "Channel 4 hit with fresh criticism ahead of Huw Edwards documentary",
-        "summary": "The decision to broadcast Huw Edwards - Guilty is 'deeply disappointing' the education secretary says.",
-        "bullets": [
-          "The decision to broadcast Huw Edwards - Guilty is 'deeply disappointing' the education secretary says."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-29T16:05:05.000Z"
-      },
-      {
-        "id": "top-dd5a93f2",
-        "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
-        "summary": "\"Hello, Mummy. I love you so much\", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary.",
-        "bullets": [
-          "I love you so much\", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-29T12:45:33.000Z"
-      },
-      {
-        "id": "top-de88d927",
-        "title": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
-        "summary": "The revamp means teenagers can choose creative or technical options and drop some humanities subjects.",
-        "bullets": [
-          "The revamp means teenagers can choose creative or technical options and drop some humanities subjects."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-29T13:38:36.000Z"
-      },
-      {
-        "id": "top-246c0627",
-        "title": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
-        "summary": "The move comes despite a pledge from ex-prime minister Sir Keir Starmer to strip the peer of his title",
-        "bullets": [
-          "The move comes despite a pledge from ex-prime minister Sir Keir Starmer to strip the peer of his title"
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-29T15:50:48.000Z"
-      },
-      {
-        "id": "tech-4b068698",
-        "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-        "summary": "Kindles are getting costlier faster than they're getting better.",
-        "bullets": [
-          "Kindles are getting costlier faster than they're getting better."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-28T12:00:20.000Z"
-      },
-      {
-        "id": "tech-8af8d055",
-        "title": "The best Black Friday deals Ars could find",
-        "summary": "Perhaps some commerce, to help all the Turkey Day leftovers go down easier?",
-        "bullets": [
-          "Perhaps some commerce, to help all the Turkey Day leftovers go down easier?"
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-27T17:05:37.000Z"
-      },
-      {
-        "id": "tech-d5209234",
-        "title": "Intel faced a choice: Give Trump 10% or face the consequences",
-        "summary": "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants.",
-        "bullets": [
-          "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-27T12:05:01.000Z"
-      },
-      {
-        "id": "tech-57086c32",
-        "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
-        "summary": "We polled the Ars staff about their favorite pickups this year; here's the list.",
-        "bullets": [
-          "We polled the Ars staff about their favorite pickups this year; here's the list."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-27T11:30:04.000Z"
-      },
-      {
-        "id": "tech-586d2747",
-        "title": "Volvo's big batteries: We drive its updated 2028 plug-in hybrids",
-        "summary": "There’s just one thing we still don’t know: How much will they cost?",
-        "bullets": [
-          "There’s just one thing we still don’t know: How much will they cost?"
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-27T08:00:53.000Z"
-      },
-      {
-        "id": "ai-21340ef7",
-        "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-        "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-        "bullets": [
-          "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-29T15:36:00.000Z"
-      },
-      {
-        "id": "ai-84da8c26",
-        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-        "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-        "bullets": [
-          "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-28T20:45:00.000Z"
-      },
-      {
-        "id": "ai-80b80483",
-        "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-        "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-        "bullets": [
-          "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-28T17:46:47.000Z"
-      },
-      {
-        "id": "ai-5a75b579",
-        "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-        "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-        "bullets": [
-          "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-28T14:00:00.000Z"
-      },
-      {
-        "id": "ai-5e7b1c60",
-        "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-        "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-        "bullets": [
-          "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S.",
-          "tightens its push to keep AI chips out of China."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-26T20:03:54.000Z"
-      },
-      {
-        "id": "world-89b7b085",
-        "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-        "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
-        "bullets": [
-          "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-29T14:47:03.000Z"
-      },
-      {
-        "id": "world-093f19a2",
-        "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-        "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
-        "bullets": [
-          "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-28T23:14:55.000Z"
-      },
-      {
-        "id": "world-5b4f3ab4",
-        "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-        "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
-        "bullets": [
-          "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-29T02:17:31.000Z"
-      },
-      {
-        "id": "world-43632ad7",
-        "title": "Switzerland votes to ease strict arms export rules",
-        "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-        "bullets": [
-          "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-29T14:09:46.000Z"
-      },
-      {
-        "id": "world-64339244",
-        "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-        "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
-        "bullets": [
-          "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-29T17:36:28.000Z"
-      }
-    ]
-  },
-  {
     "date": "2026-11-30",
     "generatedAt": "2026-11-30T13:49:24.075Z",
     "articles": [
@@ -7995,6 +7728,272 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-28T03:10:33.000Z"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "generatedAt": "2026-12-29T07:15:38.879Z",
+    "articles": [
+      {
+        "id": "top-64fde76b",
+        "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+        "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+        "bullets": [
+          "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-29T02:49:28.000Z"
+      },
+      {
+        "id": "top-cc87d909",
+        "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+        "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
+        "bullets": [
+          "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-29T01:01:47.000Z"
+      },
+      {
+        "id": "top-1ef84959",
+        "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
+        "summary": "The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to \"smash the gangs\".",
+        "bullets": [
+          "The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to \"smash the gangs\"."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-29T05:48:49.000Z"
+      },
+      {
+        "id": "top-5bfb178f",
+        "title": "Putin admits Russian cruise missile entered Finnish airspace",
+        "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+        "bullets": [
+          "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-28T20:03:17.000Z"
+      },
+      {
+        "id": "top-e518875c",
+        "title": "Special educational needs reform rollout 'patchy', minister says",
+        "summary": "Councils say a \"chronic short supply\" of speech and language therapists could undermine the plans.",
+        "bullets": [
+          "Councils say a \"chronic short supply\" of speech and language therapists could undermine the plans."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-29T03:11:34.000Z"
+      },
+      {
+        "id": "tech-931f0c0a",
+        "title": "Trump's attempts to prop up coal aren't working",
+        "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+        "bullets": [
+          "Coal is down over 6% from a year ago, with wind and solar still expanding."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-28T21:06:04.000Z"
+      },
+      {
+        "id": "tech-a5859fe7",
+        "title": "Scientists turned fish cells into lasers",
+        "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
+        "bullets": [
+          "No word on whether the fish were ill-tempered, before or after the lasers."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-28T19:35:02.000Z"
+      },
+      {
+        "id": "tech-7c99c8ad",
+        "title": "Why zombie-ant corpses linger longer",
+        "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+        "bullets": [
+          "Infected ant cadavers lasted months longer than other infected arthropod remains."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-28T17:05:07.000Z"
+      },
+      {
+        "id": "tech-f6d28828",
+        "title": "Big scientific publisher down for five days due to cybersecurity incident",
+        "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+        "bullets": [
+          "So far, no details on what's gone wrong, or schedule for restoring access."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-28T15:13:05.000Z"
+      },
+      {
+        "id": "tech-13b5b94d",
+        "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+        "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
+        "bullets": [
+          "Awareness of predators seems to spread like a contagion through gaze networks."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-28T14:00:34.000Z"
+      },
+      {
+        "id": "ai-abed2269",
+        "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+        "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+        "bullets": [
+          "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-28T22:30:28.000Z"
+      },
+      {
+        "id": "ai-11c9bc71",
+        "title": "Can a word-guessing game keep AI under control?",
+        "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+        "bullets": [
+          "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-28T21:27:00.000Z"
+      },
+      {
+        "id": "ai-19321250",
+        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+        "bullets": [
+          "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-28T20:33:01.000Z"
+      },
+      {
+        "id": "ai-1e5bbc73",
+        "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+        "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+        "bullets": [
+          "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up,..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-27T22:15:00.000Z"
+      },
+      {
+        "id": "ai-21809cd8",
+        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+        "bullets": [
+          "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-27T19:32:22.000Z"
+      },
+      {
+        "id": "world-22f9b5f8",
+        "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+        "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+        "bullets": [
+          "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-29T01:41:10.000Z"
+      },
+      {
+        "id": "world-c16d968a",
+        "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+        "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+        "bullets": [
+          "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-29T00:02:30.000Z"
+      },
+      {
+        "id": "world-5bfb178f",
+        "title": "Putin admits Russian cruise missile entered Finnish airspace",
+        "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+        "bullets": [
+          "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-28T20:03:17.000Z"
+      },
+      {
+        "id": "world-50cf5644",
+        "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+        "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+        "bullets": [
+          "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-29T05:11:42.000Z"
+      },
+      {
+        "id": "world-d5a7f15d",
+        "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+        "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+        "bullets": [
+          "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-28T19:00:14.000Z"
       }
     ]
   }
