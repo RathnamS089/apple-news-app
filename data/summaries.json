@@ -7735,8 +7735,60 @@
   },
   {
     "date": "2026-12-30",
-    "generatedAt": "2026-12-30T20:40:28.903Z",
+    "generatedAt": "2026-12-30T23:40:47.192Z",
     "articles": [
+      {
+        "id": "top-efc593b3",
+        "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+        "summary": "Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.",
+        "bullets": [
+          "Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-30T22:30:05.000Z"
+      },
+      {
+        "id": "top-c97f3c9e",
+        "title": "Mums who pushed for online safety changes get New Year Honours",
+        "summary": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.",
+        "bullets": [
+          "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-30T22:32:39.000Z"
+      },
+      {
+        "id": "top-2a08fefe",
+        "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+        "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+        "bullets": [
+          "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-30T21:03:27.000Z"
+      },
+      {
+        "id": "top-3cba5c89",
+        "title": "Watch: Ukrainians hope for respite as two-day ceasefire begins",
+        "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
+        "bullets": [
+          "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-30T18:33:47.000Z"
+      },
       {
         "id": "top-b952936e",
         "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
@@ -7751,56 +7803,17 @@
         "publishedAt": "2026-12-30T16:12:12.000Z"
       },
       {
-        "id": "top-3520879a",
-        "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-        "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+        "id": "tech-52900eb7",
+        "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+        "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
         "bullets": [
-          "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base."
+          "\"Dozens of people spontaneously combust each year; it's just not widely reported.\""
         ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-        "category": "top",
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+        "category": "tech",
         "imageUrl": null,
-        "publishedAt": "2026-12-30T18:49:24.000Z"
-      },
-      {
-        "id": "top-081c74d3",
-        "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-        "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-        "bullets": [
-          "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-30T17:46:28.000Z"
-      },
-      {
-        "id": "top-b23045f2",
-        "title": "Watch: Ukrainians hope for respite as two-day ceasefire due to begin",
-        "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
-        "bullets": [
-          "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-30T18:33:47.000Z"
-      },
-      {
-        "id": "top-334b62ee",
-        "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
-        "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
-        "bullets": [
-          "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-30T20:19:05.000Z"
+        "publishedAt": "2026-12-30T21:07:58.000Z"
       },
       {
         "id": "tech-0b31513e",
@@ -7853,19 +7866,6 @@
         "category": "tech",
         "imageUrl": null,
         "publishedAt": "2026-12-29T20:41:40.000Z"
-      },
-      {
-        "id": "tech-b35ce73d",
-        "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-        "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
-        "bullets": [
-          "Five out of six times, the egg (including the yolk) was still intact after impact."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-12-29T18:10:01.000Z"
       },
       {
         "id": "ai-07870bbf",
@@ -7934,6 +7934,19 @@
         "publishedAt": "2026-12-29T16:05:00.000Z"
       },
       {
+        "id": "world-2a08fefe",
+        "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+        "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+        "bullets": [
+          "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-30T21:03:27.000Z"
+      },
+      {
         "id": "world-b952936e",
         "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
         "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
@@ -7958,19 +7971,6 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-30T18:49:24.000Z"
-      },
-      {
-        "id": "world-081c74d3",
-        "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-        "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-        "bullets": [
-          "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-30T17:46:28.000Z"
       },
       {
         "id": "world-5e8d5252",
