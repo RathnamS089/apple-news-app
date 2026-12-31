@@ -1,271 +1,5 @@
 [
   {
-    "date": "2026-12-01",
-    "generatedAt": "2026-12-01T05:49:43.360Z",
-    "articles": [
-      {
-        "id": "top-b1c5356e",
-        "title": "US judge pauses Fort Hood attacker's planned execution",
-        "summary": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others.",
-        "bullets": [
-          "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of..."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-01T00:21:48.000Z"
-      },
-      {
-        "id": "top-0f2ac27a",
-        "title": "Post Office Horizon scandal investigation focused on 15 suspects, police say",
-        "summary": "The scandal saw more than 900 sub-postmasters wrongly prosecuted due incorrect information provided by the Horizon computer system.",
-        "bullets": [
-          "The scandal saw more than 900 sub-postmasters wrongly prosecuted due incorrect information provided by the Horizon computer system."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-01T04:37:10.000Z"
-      },
-      {
-        "id": "top-6a0c92f5",
-        "title": "Estonia's border shutdown with Russia poses dilemma for families",
-        "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
-        "bullets": [
-          "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-30T22:03:24.000Z"
-      },
-      {
-        "id": "top-a9ea2618",
-        "title": "Russell Brand accuser speaks out to criticise use of rape myths in court",
-        "summary": "Saima Afzal has waived her anonymity to speak about her experience to Channel 4 News.",
-        "bullets": [
-          "Saima Afzal has waived her anonymity to speak about her experience to Channel 4 News."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/crx270jgdpjvo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-11-30T22:09:54.000Z"
-      },
-      {
-        "id": "top-72b278f1",
-        "title": "Vital pancreatic cancer drug supplies improve after shortage",
-        "summary": "Creon has been subject to an official serious shortage protocol for more than two years, one of the longest of any medicine.",
-        "bullets": [
-          "Creon has been subject to an official serious shortage protocol for more than two years, one of the longest of any medicine."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gnp09x24lo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-01T00:04:19.000Z"
-      },
-      {
-        "id": "tech-18e19dc7",
-        "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
-        "summary": "\"We made our accounting folks extremely ecstatic.\"",
-        "bullets": [
-          "\"We made our accounting folks extremely ecstatic.\""
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-30T23:29:26.000Z"
-      },
-      {
-        "id": "tech-89259751",
-        "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-        "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
-        "bullets": [
-          "Platform review process can't keep up with \"the recent substantial increase in games.\""
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-30T22:19:21.000Z"
-      },
-      {
-        "id": "tech-301f77ac",
-        "title": "China’s new export rules may block US access to robotics hardware",
-        "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-        "bullets": [
-          "US companies like Tesla still depend heavily on China’s robotics supply chain."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-30T22:07:30.000Z"
-      },
-      {
-        "id": "tech-ff8cc53f",
-        "title": "Apple launches its first (RED) products in three years",
-        "summary": "(RED) Apple products return for World AIDS day.",
-        "bullets": [
-          "(RED) Apple products return for World AIDS day."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-30T21:27:12.000Z"
-      },
-      {
-        "id": "tech-c6265e84",
-        "title": "Amazon takes another shot at productivity software, this time with AI agents",
-        "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-        "bullets": [
-          "AI agents can make edits, leave comments on documents, spreadsheets, presentations."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-11-30T20:13:36.000Z"
-      },
-      {
-        "id": "ai-d6fbcc34",
-        "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-        "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-        "bullets": [
-          "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-30T21:17:40.000Z"
-      },
-      {
-        "id": "ai-f6e1a5bb",
-        "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-        "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-        "bullets": [
-          "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-30T20:09:28.000Z"
-      },
-      {
-        "id": "ai-0b0b3253",
-        "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-        "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-        "bullets": [
-          "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-30T17:00:00.000Z"
-      },
-      {
-        "id": "ai-a8eb46c4",
-        "title": "Google backtracks on controversial AI training policy",
-        "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-        "bullets": [
-          "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-30T16:44:41.000Z"
-      },
-      {
-        "id": "ai-94bca86c",
-        "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-        "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
-        "bullets": [
-          "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-11-30T16:15:45.000Z"
-      },
-      {
-        "id": "world-07383c76",
-        "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-        "summary": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others.",
-        "bullets": [
-          "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of..."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-01T00:21:48.000Z"
-      },
-      {
-        "id": "world-4ce6997c",
-        "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-        "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
-        "bullets": [
-          "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-30T15:46:43.000Z"
-      },
-      {
-        "id": "world-0f1d35bb",
-        "title": "What Spain's election means for Europe",
-        "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
-        "bullets": [
-          "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-30T19:23:04.000Z"
-      },
-      {
-        "id": "world-3a3ebb36",
-        "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
-        "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
-        "bullets": [
-          "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-30T17:12:42.000Z"
-      },
-      {
-        "id": "world-6a0c92f5",
-        "title": "Estonia's border shutdown with Russia poses dilemma for families",
-        "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
-        "bullets": [
-          "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-11-30T22:03:24.000Z"
-      }
-    ]
-  },
-  {
     "date": "2026-12-02",
     "generatedAt": "2026-12-02T02:44:02.210Z",
     "articles": [
@@ -7997,6 +7731,273 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-30T18:02:06.000Z"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "generatedAt": "2026-12-31T06:32:36.556Z",
+    "articles": [
+      {
+        "id": "top-efc593b3",
+        "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+        "summary": "Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.",
+        "bullets": [
+          "Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-30T23:56:58.000Z"
+      },
+      {
+        "id": "top-f13a953a",
+        "title": "Mums who pushed for online safety changes get honours",
+        "summary": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.",
+        "bullets": [
+          "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-30T22:32:39.000Z"
+      },
+      {
+        "id": "top-c781715f",
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+        "bullets": [
+          "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-31T05:26:06.000Z"
+      },
+      {
+        "id": "top-d699ea2b",
+        "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+        "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+        "bullets": [
+          "Questions are being raised about Britain's energy security and the system's increasing cost."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-31T00:07:05.000Z"
+      },
+      {
+        "id": "top-00f969ff",
+        "title": "Cold health alert as Storm Eric threatens to bring snow to some parts on New Year's Day",
+        "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+        "bullets": [
+          "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-31T04:15:32.000Z"
+      },
+      {
+        "id": "tech-52900eb7",
+        "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+        "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+        "bullets": [
+          "\"Dozens of people spontaneously combust each year; it's just not widely reported.\""
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-30T21:07:58.000Z"
+      },
+      {
+        "id": "tech-0b31513e",
+        "title": "The Trump Administration doesn't have a science policy; it has four",
+        "summary": "The administration's approach to science is even more confused than it needs to be.",
+        "bullets": [
+          "The administration's approach to science is even more confused than it needs to be."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-30T20:12:33.000Z"
+      },
+      {
+        "id": "tech-e1f50457",
+        "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+        "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
+        "bullets": [
+          "Op-ed: A fridge should keep food cold, even without the latest software."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-30T13:00:27.000Z"
+      },
+      {
+        "id": "tech-551d6d0c",
+        "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+        "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
+        "bullets": [
+          "One court after another rejects claim that sports event contracts aren't gambling."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-30T12:00:04.000Z"
+      },
+      {
+        "id": "tech-7cbbb01f",
+        "title": "Politics overrules personal experience: partisanship and antidepressants",
+        "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+        "bullets": [
+          "Reading people info on RFK Jr.'s statements makes an existing polarization worse."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-29T20:41:40.000Z"
+      },
+      {
+        "id": "ai-07870bbf",
+        "title": "How to get the AI pop-ups in your Google Docs to go away",
+        "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+        "bullets": [
+          "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-30T15:27:00.000Z"
+      },
+      {
+        "id": "ai-f9917c26",
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+        "bullets": [
+          "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-30T00:02:26.000Z"
+      },
+      {
+        "id": "ai-be9b665e",
+        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+        "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+        "bullets": [
+          "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-29T23:23:56.000Z"
+      },
+      {
+        "id": "ai-8b4e2bf1",
+        "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+        "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+        "bullets": [
+          "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its..."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-29T20:15:00.000Z"
+      },
+      {
+        "id": "ai-bc4ae01e",
+        "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+        "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+        "bullets": [
+          "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups.",
+          "Here are the semiconductor giant's largest investments."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-29T16:05:00.000Z"
+      },
+      {
+        "id": "world-c781715f",
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+        "bullets": [
+          "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-31T05:26:06.000Z"
+      },
+      {
+        "id": "world-2a08fefe",
+        "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+        "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+        "bullets": [
+          "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-30T21:03:27.000Z"
+      },
+      {
+        "id": "world-404d23b5",
+        "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+        "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+        "bullets": [
+          "The retailer shut down its website earlier this month after hackers gained access to its systems."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-31T01:52:39.000Z"
+      },
+      {
+        "id": "world-3520879a",
+        "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+        "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+        "bullets": [
+          "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-30T18:49:24.000Z"
+      },
+      {
+        "id": "world-53c9b764",
+        "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+        "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+        "bullets": [
+          "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-31T04:03:45.000Z"
       }
     ]
   }
