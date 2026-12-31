@@ -7736,8 +7736,21 @@
   },
   {
     "date": "2026-12-31",
-    "generatedAt": "2026-12-31T17:16:37.757Z",
+    "generatedAt": "2026-12-31T23:40:37.546Z",
     "articles": [
+      {
+        "id": "top-b52b361d",
+        "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+        "summary": "Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.",
+        "bullets": [
+          "Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-31T22:01:34.000Z"
+      },
       {
         "id": "top-02793dc5",
         "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
@@ -7749,33 +7762,33 @@
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-31T13:29:33.000Z"
+        "publishedAt": "2026-12-31T17:53:40.000Z"
       },
       {
-        "id": "top-c781715f",
-        "title": "Trump signs legislation to ban Chinese cars from US market",
-        "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+        "id": "top-cd3ba5cc",
+        "title": "'This is no way to live': Cubans call for change after US strikes",
+        "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
         "bullets": [
-          "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
+          "Cubans in Havana tell the BBC about what change they wish to see in their country."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-31T07:20:23.000Z"
+        "publishedAt": "2026-12-31T17:51:20.000Z"
       },
       {
-        "id": "top-5f0b0b27",
-        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-        "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+        "id": "top-20616924",
+        "title": "Child killer Mary Bell has died",
+        "summary": "Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.",
         "bullets": [
-          "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
+          "Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-31T08:35:33.000Z"
+        "publishedAt": "2026-12-31T21:54:34.000Z"
       },
       {
         "id": "top-8613ba81",
@@ -7789,19 +7802,6 @@
         "category": "top",
         "imageUrl": null,
         "publishedAt": "2026-12-31T10:11:44.000Z"
-      },
-      {
-        "id": "top-9c7e8653",
-        "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-        "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
-        "bullets": [
-          "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-31T12:34:04.000Z"
       },
       {
         "id": "tech-fa39a199",
@@ -7869,6 +7869,32 @@
         "publishedAt": "2026-12-30T13:00:27.000Z"
       },
       {
+        "id": "ai-702611da",
+        "title": "AI is coming up with math that even experts find strange",
+        "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+        "bullets": [
+          "AI may be coming up with ideas of its own now, including a strange new kind of math."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-31T19:27:58.000Z"
+      },
+      {
+        "id": "ai-713f4681",
+        "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+        "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+        "bullets": [
+          "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-31T18:30:00.000Z"
+      },
+      {
         "id": "ai-07870bbf",
         "title": "How to get the AI pop-ups in your Google Docs to go away",
         "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
@@ -7908,31 +7934,43 @@
         "publishedAt": "2026-12-29T23:23:56.000Z"
       },
       {
-        "id": "ai-8b4e2bf1",
-        "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-        "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+        "id": "world-41583a91",
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
         "bullets": [
-          "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its..."
+          "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
         ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-        "category": "ai",
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-29T20:15:00.000Z"
+        "publishedAt": "2026-12-31T23:26:28.000Z"
       },
       {
-        "id": "ai-bc4ae01e",
-        "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-        "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+        "id": "world-1a77b0b8",
+        "title": "'The toughest year for Cubans' - BBC reports from Havana",
+        "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
         "bullets": [
-          "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups.",
-          "Here are the semiconductor giant's largest investments."
+          "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes."
         ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-        "category": "ai",
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-29T16:05:00.000Z"
+        "publishedAt": "2026-12-31T21:09:02.000Z"
+      },
+      {
+        "id": "world-54db7522",
+        "title": "Trump says US working to get stranded Americans out of Cuba",
+        "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+        "bullets": [
+          "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister..."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-31T21:46:27.000Z"
       },
       {
         "id": "world-02793dc5",
@@ -7945,7 +7983,7 @@
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-31T13:29:33.000Z"
+        "publishedAt": "2026-12-31T17:53:40.000Z"
       },
       {
         "id": "world-9f1e0276",
@@ -7959,45 +7997,6 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-31T12:33:17.000Z"
-      },
-      {
-        "id": "world-c8d48f49",
-        "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-        "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-        "bullets": [
-          "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-31T14:55:56.000Z"
-      },
-      {
-        "id": "world-5f0b0b27",
-        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-        "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-        "bullets": [
-          "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-31T08:35:33.000Z"
-      },
-      {
-        "id": "world-c781715f",
-        "title": "Trump signs legislation to ban Chinese cars from US market",
-        "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-        "bullets": [
-          "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-31T07:20:23.000Z"
       }
     ]
   }
