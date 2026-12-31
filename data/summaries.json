@@ -7736,33 +7736,20 @@
   },
   {
     "date": "2026-12-31",
-    "generatedAt": "2026-12-31T06:32:36.556Z",
+    "generatedAt": "2026-12-31T17:16:37.757Z",
     "articles": [
       {
-        "id": "top-efc593b3",
-        "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
-        "summary": "Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.",
+        "id": "top-02793dc5",
+        "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+        "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
         "bullets": [
-          "Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams."
+          "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-30T23:56:58.000Z"
-      },
-      {
-        "id": "top-f13a953a",
-        "title": "Mums who pushed for online safety changes get honours",
-        "summary": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.",
-        "bullets": [
-          "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-30T22:32:39.000Z"
+        "publishedAt": "2026-12-31T13:29:33.000Z"
       },
       {
         "id": "top-c781715f",
@@ -7775,33 +7762,72 @@
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-31T05:26:06.000Z"
+        "publishedAt": "2026-12-31T07:20:23.000Z"
       },
       {
-        "id": "top-d699ea2b",
-        "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-        "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+        "id": "top-5f0b0b27",
+        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+        "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
         "bullets": [
-          "Questions are being raised about Britain's energy security and the system's increasing cost."
+          "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-31T00:07:05.000Z"
+        "publishedAt": "2026-12-31T08:35:33.000Z"
       },
       {
-        "id": "top-00f969ff",
-        "title": "Cold health alert as Storm Eric threatens to bring snow to some parts on New Year's Day",
-        "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+        "id": "top-8613ba81",
+        "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+        "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
         "bullets": [
-          "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve."
+          "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2026-12-31T04:15:32.000Z"
+        "publishedAt": "2026-12-31T10:11:44.000Z"
+      },
+      {
+        "id": "top-9c7e8653",
+        "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+        "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
+        "bullets": [
+          "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-31T12:34:04.000Z"
+      },
+      {
+        "id": "tech-fa39a199",
+        "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+        "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+        "bullets": [
+          "Misidentified as fungus, humans apparently prepared them and stored them in the soil."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-31T13:00:55.000Z"
+      },
+      {
+        "id": "tech-88c2cf7c",
+        "title": "The best cars Ars Technica drove in 2026",
+        "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
+        "bullets": [
+          "Here are the vehicles that pushed our buttons this year—in a good way."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-31T12:00:03.000Z"
       },
       {
         "id": "tech-52900eb7",
@@ -7841,32 +7867,6 @@
         "category": "tech",
         "imageUrl": null,
         "publishedAt": "2026-12-30T13:00:27.000Z"
-      },
-      {
-        "id": "tech-551d6d0c",
-        "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
-        "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
-        "bullets": [
-          "One court after another rejects claim that sports event contracts aren't gambling."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-12-30T12:00:04.000Z"
-      },
-      {
-        "id": "tech-7cbbb01f",
-        "title": "Politics overrules personal experience: partisanship and antidepressants",
-        "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
-        "bullets": [
-          "Reading people info on RFK Jr.'s statements makes an existing polarization worse."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-12-29T20:41:40.000Z"
       },
       {
         "id": "ai-07870bbf",
@@ -7935,6 +7935,58 @@
         "publishedAt": "2026-12-29T16:05:00.000Z"
       },
       {
+        "id": "world-02793dc5",
+        "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+        "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+        "bullets": [
+          "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-31T13:29:33.000Z"
+      },
+      {
+        "id": "world-9f1e0276",
+        "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+        "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+        "bullets": [
+          "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-31T12:33:17.000Z"
+      },
+      {
+        "id": "world-c8d48f49",
+        "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+        "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+        "bullets": [
+          "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-31T14:55:56.000Z"
+      },
+      {
+        "id": "world-5f0b0b27",
+        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+        "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+        "bullets": [
+          "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-31T08:35:33.000Z"
+      },
+      {
         "id": "world-c781715f",
         "title": "Trump signs legislation to ban Chinese cars from US market",
         "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
@@ -7945,59 +7997,7 @@
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2026-12-31T05:26:06.000Z"
-      },
-      {
-        "id": "world-2a08fefe",
-        "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-        "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-        "bullets": [
-          "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-30T21:03:27.000Z"
-      },
-      {
-        "id": "world-404d23b5",
-        "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-        "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-        "bullets": [
-          "The retailer shut down its website earlier this month after hackers gained access to its systems."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-31T01:52:39.000Z"
-      },
-      {
-        "id": "world-3520879a",
-        "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-        "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-        "bullets": [
-          "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-30T18:49:24.000Z"
-      },
-      {
-        "id": "world-53c9b764",
-        "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-        "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-        "bullets": [
-          "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-31T04:03:45.000Z"
+        "publishedAt": "2026-12-31T07:20:23.000Z"
       }
     ]
   }
