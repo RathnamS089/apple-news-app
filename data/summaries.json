@@ -1,272 +1,5 @@
 [
   {
-    "date": "2026-12-02",
-    "generatedAt": "2026-12-02T02:44:02.210Z",
-    "articles": [
-      {
-        "id": "top-f92564d5",
-        "title": "Channel 4 drops Huw Edwards documentary after backlash",
-        "summary": "The broadcaster makes a late U-turn after \"unprecedented levels of concern raised by victims' groups\".",
-        "bullets": [
-          "The broadcaster makes a late U-turn after \"unprecedented levels of concern raised by victims' groups\"."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-01T22:56:51.000Z"
-      },
-      {
-        "id": "top-906f2e37",
-        "title": "Why did Channel 4 pull the Huw Edwards doc at the last minute?",
-        "summary": "BBC special correspondent Lucy Manning analyses what led to the broadcaster stopping the airing of Huw Edwards - Guilty documentary.",
-        "bullets": [
-          "BBC special correspondent Lucy Manning analyses what led to the broadcaster stopping the airing of Huw Edwards - Guilty documentary."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cr8948g0xe2no?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-01T21:40:26.000Z"
-      },
-      {
-        "id": "top-683dc71c",
-        "title": "England's waste mountains are growing. Why are they so hard to stop?",
-        "summary": "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?",
-        "bullets": [
-          "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?"
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-02T01:19:35.000Z"
-      },
-      {
-        "id": "top-1b966357",
-        "title": "Thousands of one-year-olds invited for flu vaccine across England",
-        "summary": "Some one-year-olds are being offered the nasal flu vaccine this winter to see if it could be offered to all young toddlers across the UK.",
-        "bullets": [
-          "Some one-year-olds are being offered the nasal flu vaccine this winter to see if it could be offered to all young toddlers across the UK."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-02T01:24:37.000Z"
-      },
-      {
-        "id": "top-f94022da",
-        "title": "Judges to be legally required to dispel rape myths under government plans",
-        "summary": "Ministers are bringing forward a proposal after a barrister was accused of using rape myths during Russell Brand's trial.",
-        "bullets": [
-          "Ministers are bringing forward a proposal after a barrister was accused of using rape myths during Russell Brand's trial."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cj752v3zvdxpo?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2026-12-02T01:22:20.000Z"
-      },
-      {
-        "id": "tech-d1da04a2",
-        "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
-        "summary": "The FAA head flagged a tech issue without committing to a better process.",
-        "bullets": [
-          "The FAA head flagged a tech issue without committing to a better process."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-12-01T22:51:08.000Z"
-      },
-      {
-        "id": "tech-aa3eed83",
-        "title": "German company sets its sights on super heavy rocket after historic launch",
-        "summary": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
-        "bullets": [
-          "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-12-01T21:21:33.000Z"
-      },
-      {
-        "id": "tech-be7b56cb",
-        "title": "Xerox printers’ QR codes send UK users to Chinese porn",
-        "summary": "Xerox is making new QR code stickers for the affected devices in the UK.",
-        "bullets": [
-          "Xerox is making new QR code stickers for the affected devices in the UK."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-12-01T21:10:04.000Z"
-      },
-      {
-        "id": "tech-2c6033f2",
-        "title": "Making cement in seconds just needs a really big microwave",
-        "summary": "Approach can also recycle material from ground-up concrete.",
-        "bullets": [
-          "Approach can also recycle material from ground-up concrete."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-12-01T21:01:18.000Z"
-      },
-      {
-        "id": "tech-e15680a3",
-        "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-        "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
-        "bullets": [
-          "New algorithm is wildly impractical.",
-          "Here's why it matters anyway."
-        ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-        "category": "tech",
-        "imageUrl": null,
-        "publishedAt": "2026-12-01T19:17:08.000Z"
-      },
-      {
-        "id": "ai-36b80159",
-        "title": "The unfolding Jensen Huang scandal: a timeline",
-        "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-        "bullets": [
-          "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-12-01T23:45:58.000Z"
-      },
-      {
-        "id": "ai-631a50fd",
-        "title": "You can now use Claude by talking to your Apple Watch",
-        "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-        "bullets": [
-          "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-12-01T23:25:16.000Z"
-      },
-      {
-        "id": "ai-06bd83b3",
-        "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-        "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-        "bullets": [
-          "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-12-01T21:31:12.000Z"
-      },
-      {
-        "id": "ai-d8318be4",
-        "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-        "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-        "bullets": [
-          "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the..."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-12-01T21:21:29.000Z"
-      },
-      {
-        "id": "ai-bcc35a55",
-        "title": "There’s a lot of open-source robotics data all of a sudden",
-        "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-        "bullets": [
-          "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-12-01T20:50:04.000Z"
-      },
-      {
-        "id": "world-4b271cf6",
-        "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-        "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-        "bullets": [
-          "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-01T21:10:26.000Z"
-      },
-      {
-        "id": "world-35642ea3",
-        "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-        "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
-        "bullets": [
-          "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\"."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-01T13:46:27.000Z"
-      },
-      {
-        "id": "world-b424dc45",
-        "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
-        "summary": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
-        "bullets": [
-          "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-01T15:36:57.000Z"
-      },
-      {
-        "id": "world-a7c20d39",
-        "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-        "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
-        "bullets": [
-          "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-01T17:47:29.000Z"
-      },
-      {
-        "id": "world-8acff232",
-        "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
-        "summary": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
-        "bullets": [
-          "Many of the defendants have been held for years in prison without charge and without evidence being presented against them."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2026-12-01T22:32:29.000Z"
-      }
-    ]
-  },
-  {
     "date": "2026-12-03",
     "generatedAt": "2026-12-03T02:26:49.899Z",
     "articles": [
@@ -7997,6 +7730,272 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2026-12-31T12:33:17.000Z"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "generatedAt": "2027-01-01T07:01:26.277Z",
+    "articles": [
+      {
+        "id": "top-b52b361d",
+        "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+        "summary": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
+        "bullets": [
+          "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2026-12-31T22:01:34.000Z"
+      },
+      {
+        "id": "top-29860bc8",
+        "title": "Energy bills rise for millions as new price cap kicks in",
+        "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+        "bullets": [
+          "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2027-01-01T00:03:35.000Z"
+      },
+      {
+        "id": "top-fd352566",
+        "title": "Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day",
+        "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+        "bullets": [
+          "Some snow, ice and strong winds are in the forecast as people celebrate the new year."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2027-01-01T06:56:01.000Z"
+      },
+      {
+        "id": "top-bf645476",
+        "title": "Two arrested after man dies in Slough triple stabbing",
+        "summary": "Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.",
+        "bullets": [
+          "Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2027-01-01T06:39:10.000Z"
+      },
+      {
+        "id": "top-82de91a0",
+        "title": "Lifelong smoking ban for under-18s starts in UK",
+        "summary": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.",
+        "bullets": [
+          "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2027-01-01T00:03:29.000Z"
+      },
+      {
+        "id": "tech-fa39a199",
+        "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+        "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+        "bullets": [
+          "Misidentified as fungus, humans apparently prepared them and stored them in the soil."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-31T13:00:55.000Z"
+      },
+      {
+        "id": "tech-88c2cf7c",
+        "title": "The best cars Ars Technica drove in 2026",
+        "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
+        "bullets": [
+          "Here are the vehicles that pushed our buttons this year—in a good way."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-31T12:00:03.000Z"
+      },
+      {
+        "id": "tech-52900eb7",
+        "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+        "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+        "bullets": [
+          "\"Dozens of people spontaneously combust each year; it's just not widely reported.\""
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-30T21:07:58.000Z"
+      },
+      {
+        "id": "tech-0b31513e",
+        "title": "The Trump Administration doesn't have a science policy; it has four",
+        "summary": "The administration's approach to science is even more confused than it needs to be.",
+        "bullets": [
+          "The administration's approach to science is even more confused than it needs to be."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-30T20:12:33.000Z"
+      },
+      {
+        "id": "tech-e1f50457",
+        "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+        "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
+        "bullets": [
+          "Op-ed: A fridge should keep food cold, even without the latest software."
+        ],
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+        "category": "tech",
+        "imageUrl": null,
+        "publishedAt": "2026-12-30T13:00:27.000Z"
+      },
+      {
+        "id": "ai-702611da",
+        "title": "AI is coming up with math that even experts find strange",
+        "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+        "bullets": [
+          "AI may be coming up with ideas of its own now, including a strange new kind of math."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-31T19:27:58.000Z"
+      },
+      {
+        "id": "ai-713f4681",
+        "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+        "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+        "bullets": [
+          "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-31T18:30:00.000Z"
+      },
+      {
+        "id": "ai-07870bbf",
+        "title": "How to get the AI pop-ups in your Google Docs to go away",
+        "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+        "bullets": [
+          "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-30T15:27:00.000Z"
+      },
+      {
+        "id": "ai-f9917c26",
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+        "bullets": [
+          "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-30T00:02:26.000Z"
+      },
+      {
+        "id": "ai-be9b665e",
+        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+        "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+        "bullets": [
+          "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
+        ],
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+        "category": "ai",
+        "imageUrl": null,
+        "publishedAt": "2026-12-29T23:23:56.000Z"
+      },
+      {
+        "id": "world-8197a47e",
+        "title": "At least 60 dead after avalanche buries Kashmir village",
+        "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+        "bullets": [
+          "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2027-01-01T01:43:18.000Z"
+      },
+      {
+        "id": "world-41583a91",
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+        "bullets": [
+          "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2027-01-01T04:10:27.000Z"
+      },
+      {
+        "id": "world-1a77b0b8",
+        "title": "'The toughest year for Cubans' - BBC reports from Havana",
+        "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+        "bullets": [
+          "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-31T21:09:02.000Z"
+      },
+      {
+        "id": "world-54db7522",
+        "title": "Trump says US working to get stranded Americans out of Cuba",
+        "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+        "bullets": [
+          "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister..."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2026-12-31T21:46:27.000Z"
+      },
+      {
+        "id": "world-56bc2275",
+        "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+        "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+        "bullets": [
+          "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2027-01-01T02:52:11.000Z"
       }
     ]
   }
