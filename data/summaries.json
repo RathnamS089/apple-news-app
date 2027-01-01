@@ -7735,8 +7735,34 @@
   },
   {
     "date": "2027-01-01",
-    "generatedAt": "2027-01-01T17:30:29.569Z",
+    "generatedAt": "2027-01-01T23:45:47.451Z",
     "articles": [
+      {
+        "id": "top-67828ede",
+        "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+        "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+        "bullets": [
+          "BBC News has been told British bases were not used in the US strikes on Friday evening."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2027-01-01T23:42:46.000Z"
+      },
+      {
+        "id": "top-af821c84",
+        "title": "Storm Eric brings snow and ice for parts of the UK",
+        "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
+        "bullets": [
+          "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "imageUrl": null,
+        "publishedAt": "2027-01-01T19:31:21.000Z"
+      },
       {
         "id": "top-8f02c101",
         "title": "Energy bills rise for millions as price cap jumps by 26%",
@@ -7751,8 +7777,8 @@
         "publishedAt": "2027-01-01T10:43:50.000Z"
       },
       {
-        "id": "top-29eb79c4",
-        "title": "Watch: BBC reports from inside Havana shipyard targeted by US strikes",
+        "id": "top-2585ab4f",
+        "title": "Inside the Havana shipyard targeted by US strikes",
         "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
         "bullets": [
           "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike."
@@ -7764,43 +7790,30 @@
         "publishedAt": "2027-01-01T17:12:38.000Z"
       },
       {
-        "id": "top-8118f143",
-        "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-        "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+        "id": "top-1d96286f",
+        "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+        "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
         "bullets": [
-          "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
+          "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use."
         ],
         "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
         "category": "top",
         "imageUrl": null,
-        "publishedAt": "2027-01-01T13:10:09.000Z"
+        "publishedAt": "2027-01-01T18:18:02.000Z"
       },
       {
-        "id": "top-2f0414ef",
-        "title": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
-        "summary": "The Ukrainian military says six civilians have been killed since the 48-hour truce began on Wednesday evening.",
+        "id": "tech-b06a145f",
+        "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+        "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
         "bullets": [
-          "The Ukrainian military says six civilians have been killed since the 48-hour truce began on Wednesday evening."
+          "Math describing a soap solution flowing past an obstacle matches quantum behavior."
         ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+        "category": "tech",
         "imageUrl": null,
-        "publishedAt": "2027-01-01T14:22:43.000Z"
-      },
-      {
-        "id": "top-bddb191e",
-        "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-        "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-        "bullets": [
-          "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-        "category": "top",
-        "imageUrl": null,
-        "publishedAt": "2027-01-01T15:21:46.000Z"
+        "publishedAt": "2027-01-01T19:01:50.000Z"
       },
       {
         "id": "tech-218d6a75",
@@ -7855,17 +7868,18 @@
         "publishedAt": "2027-01-01T13:00:00.000Z"
       },
       {
-        "id": "tech-3c0d2a63",
-        "title": "Physical AI’s big year came with warning signs of a possible slowdown",
-        "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+        "id": "ai-9d6f9b26",
+        "title": "How to regain control of your feed if you’re sticking with social media",
+        "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
         "bullets": [
-          "Physical AI trends to watch are remaking work, war, and robotics supply chains."
+          "Quitting social media is easier said than done.",
+          "But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for..."
         ],
-        "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-        "category": "tech",
+        "source": "AI News & Artificial Intelligence | TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+        "category": "ai",
         "imageUrl": null,
-        "publishedAt": "2027-01-01T12:00:59.000Z"
+        "publishedAt": "2027-01-01T18:00:00.000Z"
       },
       {
         "id": "ai-702611da",
@@ -7920,32 +7934,6 @@
         "publishedAt": "2026-12-30T00:02:26.000Z"
       },
       {
-        "id": "ai-be9b665e",
-        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-        "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-        "bullets": [
-          "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
-        ],
-        "source": "AI News & Artificial Intelligence | TechCrunch",
-        "sourceUrl": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-        "category": "ai",
-        "imageUrl": null,
-        "publishedAt": "2026-12-29T23:23:56.000Z"
-      },
-      {
-        "id": "world-88a957ae",
-        "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-        "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-        "bullets": [
-          "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2027-01-01T10:41:37.000Z"
-      },
-      {
         "id": "world-8118f143",
         "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
         "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
@@ -7956,11 +7944,37 @@
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2027-01-01T13:10:09.000Z"
+        "publishedAt": "2027-01-01T17:37:50.000Z"
       },
       {
-        "id": "world-0d61e615",
-        "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+        "id": "world-5107d88f",
+        "title": "Inside Havana shipyard targeted by US strikes",
+        "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+        "bullets": [
+          "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2027-01-01T17:12:38.000Z"
+      },
+      {
+        "id": "world-1d96286f",
+        "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+        "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+        "bullets": [
+          "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use."
+        ],
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "imageUrl": null,
+        "publishedAt": "2027-01-01T18:18:02.000Z"
+      },
+      {
+        "id": "world-c0c58de0",
+        "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
         "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
         "bullets": [
           "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
@@ -7969,7 +7983,7 @@
         "sourceUrl": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
         "category": "world",
         "imageUrl": null,
-        "publishedAt": "2027-01-01T16:22:45.000Z"
+        "publishedAt": "2027-01-01T22:20:53.000Z"
       },
       {
         "id": "world-bddb191e",
@@ -7983,19 +7997,6 @@
         "category": "world",
         "imageUrl": null,
         "publishedAt": "2027-01-01T15:21:46.000Z"
-      },
-      {
-        "id": "world-1973d912",
-        "title": "In pictures: World rings in new year with spectacular celebrations",
-        "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-        "bullets": [
-          "People around the world ushered in 2027 with a riot of colour - see some of the best pictures."
-        ],
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-        "category": "world",
-        "imageUrl": null,
-        "publishedAt": "2027-01-01T11:47:07.000Z"
       }
     ]
   }
